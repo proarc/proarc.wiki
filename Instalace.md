@@ -13,13 +13,13 @@ Instalační balík je k dispozici [zde](https://drive.google.com/folderview?id=
 Před instalací aplikace je nutné instalovat následující komponenty:
 
   * [Java](http://www.java.com) Sun/Oracle JDK 1.6 nejnovější verzi
-  * Databáze [PostgreSQL 8.4](#PostgreSQL) nebo novější
-  * Úložiště [Fedora Commons 3.5](#Fedora_Commons)
-  * Aplikační server [Apache Tomcat](#Tomcat) (volitelné)
+  * Databáze [PostgreSQL 8.4](#postgresql) nebo novější
+  * Úložiště [Fedora Commons 3.5](#fedora-commons)
+  * Aplikační server [Apache Tomcat](#tomcat) (volitelné)
 
 a vytvořit systémového uživatele pod kterým poběží aplikační server.
 
-Do připraveného aplikačního serveru se nainstaluje [ProArc](#ProArc).
+Do připraveného aplikačního serveru se nainstaluje [ProArc](#proarc).
 
 ## PostgreSQL ##
 
