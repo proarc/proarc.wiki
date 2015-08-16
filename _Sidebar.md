@@ -1,4 +1,4 @@
-* [ProArc](ProArc)
+* [ProArc](.)
 * [Uživatelská dokumentace](Manual)
 * [Ke stažení](Downloads)
 * [Instalace](Instalace)
