@@ -2,7 +2,7 @@
 
 # Požadavky na server #
 
-  * OS `*`NIX 64 bit, případně MS Windows
+  * OS *NIX 64 bit, případně MS Windows
   * RAM doporučeno 8 GB
   * Disk min. OS + aplikace + RDBMS data + uživatelský prostor pro import digitalizovaných dat a exporty
 
@@ -13,13 +13,13 @@ Instalační balík je k dispozici [zde](https://drive.google.com/folderview?id=
 Před instalací aplikace je nutné instalovat následující komponenty:
 
   * [Java](http://www.java.com) Sun/Oracle JDK 1.6 nejnovější verzi
-  * Databáze [PostgreSQL 8.4](#PostgreSQL.md) nebo novější
-  * Úložiště [Fedora Commons 3.5](#Fedora_Commons.md)
-  * Aplikační server [Apache Tomcat](#Tomcat.md) (volitelné)
+  * Databáze [PostgreSQL 8.4](#PostgreSQL) nebo novější
+  * Úložiště [Fedora Commons 3.5](#Fedora_Commons)
+  * Aplikační server [Apache Tomcat](#Tomcat) (volitelné)
 
 a vytvořit systémového uživatele pod kterým poběží aplikační server.
 
-Do připraveného aplikačního serveru se nainstaluje [ProArc](#ProArc.md).
+Do připraveného aplikačního serveru se nainstaluje [ProArc](#ProArc).
 
 ## PostgreSQL ##
 
@@ -90,12 +90,12 @@ export PROARC_HOME=$HOME/.proarc
   1. Zpřístupnit adresář `$PROARC_HOME/users`, do kterého se budou ukládat data uživatelů (exporty, dávkové importy). Adresář by měl být dostupný jak pro systémového uživatele, pod kterým poběží Tomcat, tak pro uživatele ProArcu (např. pomocí Samba, FTP, ...). Adresář je vytvořen při prvním spuštění.
   1. Do adresáře `$CATALINA_HOME/endorsed` zkopírovat obsah `proarc-version-release.zip/tomcat/endorsed/*`.
   1. `proarc.war` uložit do `$CATALINA_HOME/webapps`
-  1. V `$PROARC_HOME/proarc.cfg` aktualizovat nastavení podle provedené instalace. Více [zde](Konfigurace.md).
+  1. V `$PROARC_HOME/proarc.cfg` aktualizovat nastavení podle provedené instalace. Více [zde](Konfigurace).
 
 Login administrátora po instalaci je proarc/proarcAdmin. Heslo lze změnit v aplikaci https://server/proarc v sekci Uživatelé nebo ve formuláři po kliknutí na jméno uživatele na začátku stránky.
 
-# Upgrade z verze 1.`*` #
+# Upgrade z verze 1.* #
 
   1. Nový `proarc.war` uložit do `$CATALINA_HOME/webapps`. Pokud se původní war rozbalil do adresáře, tak smazat adresář.
-  1. V `$PROARC_HOME/proarc.cfg` aktualizovat nastavení podle provedené instalace. Více [zde](Konfigurace.md).
+  1. V `$PROARC_HOME/proarc.cfg` aktualizovat nastavení podle provedené instalace. Více [zde](Konfigurace).
   1. Po prvním úspěšném spuštění nové verze je možno odstranit `<Realm className="org.apache.catalina.realm.JDBCRealm" .../>` v souboru `$CATALINA_HOME/conf/server.xml`. Nadále se nevyužívá.
