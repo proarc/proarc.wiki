@@ -11,4 +11,4 @@
 
 ## Dokumentace k opravným programům ##
 
-[Dokumentace ke korekčnímu nástroji pro NDK export (issue 280, 290, 291)](DokumentaceMetsCorrector.md)
+[Dokumentace ke korekčnímu nástroji pro NDK export (issue 280, 290, 291)](DokumentaceMetsCorrector)
