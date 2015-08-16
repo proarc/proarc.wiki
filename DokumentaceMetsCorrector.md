@@ -1,12 +1,9 @@
 # Mets Corrector #
 
 Nástroj pro opravu issues:
-> [280 - chybně generované soubory md5 a info.xml](https://code.google.com/p/archivacni-system/issues/detail?id=280)
-
-> [290 -Spatny ty METS baliku - namisto Monograph je monograph](https://code.google.com/p/archivacni-system/issues/detail?id=290)
-
-> [291 - AMD Mets - chybi typ fyzicke mapy](https://code.google.com/p/archivacni-system/issues/detail?id=291)
-
+* [280 - chybně generované soubory md5 a info.xml](https://github.com/proarc/proarc/issues/280)
+* [290 -Spatny ty METS baliku - namisto Monograph je monograph](https://github.com/proarc/proarc/issues/290)
+* [291 - AMD Mets - chybi typ fyzicke mapy](https://github.com/proarc/proarc/issues/291)
 
 Opravný nástroj je určen pro balíčky, které již v info.xml obsahují md5 sum
 
@@ -15,7 +12,6 @@ Opravný nástroj je určen pro balíčky, které již v info.xml obsahují md5 
 
 Nástroj je napsaný v jazyku Java a je spustitelný přímo z jar souboru
 ```
-
 java -jar metsCorrector.jar [sourceDirectory] [backupDirectory]
 ```
 
