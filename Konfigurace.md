@@ -2,7 +2,7 @@
 
 # Konfigurace systému #
 
-Po spuštění aplikačního serveru se v adresáři `$PROARC_HOME` vytvoří soubor [proarc.cfg.template](http://archivacni-system.googlecode.com/git/proarc-common/src/main/resources/cz/cas/lib/proarc/common/config/proarc.properties) s přednastavenými parametry systému. Pro vlastní nastavení vytvořte soubor `proarc.cfg` s parametry, které chcete změnit. Případné změny souboru `proarc.cfg.template` budou přepsány.
+Po spuštění aplikačního serveru se v adresáři `$PROARC_HOME` vytvoří soubor [proarc.cfg.template](https://github.com/proarc/proarc/blob/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/config/proarc.properties) s přednastavenými parametry systému. Pro vlastní nastavení vytvořte soubor `proarc.cfg` s parametry, které chcete změnit. Případné změny souboru `proarc.cfg.template` budou přepsány.
 
 **Číslo v závorkách** znamená verzi, od které lze nastavení použít.
 
@@ -131,7 +131,7 @@ import.ndk_archival.file.suffix=.ac.jp2
 import.ndk_user.file.suffix=.uc.jp2
 ```
 
-Pro generování kopií ve formátu JPEG2000, lze použít externí aplikaci [www.kakadusoftware.com Kakadu] doporučenou NDK (i s parametry) pro převod TIFF/JP2.
+Pro generování kopií ve formátu JPEG2000, lze použít externí aplikaci [Kakadu](www.kakadusoftware.com) doporučenou NDK (i s parametry) pro převod TIFF/JP2.
 ```
 # (2.0) ID profilu externího procesu pro vytvoření archivní kopie.
 import.ndk_archival.processor=kdu_ac
