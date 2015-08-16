@@ -1,5 +1,3 @@
-#podpora systému ProArc
-
 # Podpora systému ProArc #
 Systém ProArc je opensource řešení. SW podporu poskytuje vývojový tým. Pro garantované termíny musí mít instituce uzavřenu samostatnou smlouvu o podpoře.
 
