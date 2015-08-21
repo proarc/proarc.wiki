@@ -24,11 +24,10 @@ Koordinátorem současného vývoje je Knihovna Akademie věd ČR zastoupená ř
 Kontakt:
 Ing. Martin Lhoták,
 Knihovna AV ČR, v. v. i.,
-Národní 3, 115 22 Praha 1
-
+Národní 3, 115 22 Praha 1,
 lhotak@knav.cz
 
-
+Mailová skupina: https://groups.google.com/d/forum/proarc-users
 
 **Financování:**
 
