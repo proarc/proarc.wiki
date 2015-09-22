@@ -22,7 +22,7 @@ Po spuštění aplikačního serveru se v adresáři `$PROARC_HOME` vytvoří so
 ## Úložiště Fedora Commons ##
 
 Parametry pro připojení k úložišti Fedora.
-```
+```properties
 fedora.client.url=http://localhost:8080/fedora
 fedora.client.username=fedoraAdmin
 fedora.client.password=fedoraAdmin
@@ -33,7 +33,7 @@ fedora.client.password=fedoraAdmin
 Při vytváření nových digitálních objektů lze využít existující popisná metadata z různých katalogů.
 
 Seznam ID deklarovaných katalogů oddělených čárkou.
-```
+```properties
 ## Bibliographic metadata catalogs
 catalogs=aleph_nkp,rdcz,z3950,oai
 ```
@@ -41,7 +41,7 @@ catalogs=aleph_nkp,rdcz,z3950,oai
 Deklarace daného katalogu je prefixovaná pomocí `catalog.<ID>`. Názvy katalogů (parametr `name`) se zobrazí uživateli.
 
 #### Registr digitalizace ####
-```
+```properties
 catalog.rdcz.url=http://registrdigitalizace.cz/soapservices
 catalog.rdcz.name=registrdigitalizace.cz
 catalog.rdcz.user=
@@ -54,7 +54,7 @@ catalog.rdcz.field.isbn.title=International Standard Book Number
 ```
 
 #### Aleph - XServer ####
-```
+```properties
 # Aleph NKP
 catalog.aleph_nkp.url=http://aleph.nkp.cz/X?base=nkc
 catalog.aleph_nkp.name=Aleph NKP
@@ -62,7 +62,7 @@ catalog.aleph_nkp.type=AlephXServer
 ```
 
 #### Aleph - Z39.50 ####
-```
+```properties
 # Z39.50
 # <port> is mandatory!
 catalog.z3950.url=<hostname>:<port>
@@ -85,7 +85,7 @@ catalog.z3950.field.isbn.query=@attrset bib-1 @attr 1=7 "%s"
 
 #### OAI ####
 OAI katalog umožňuje převzít popisná metadata pomocí protokolu [OAIPMH](http://www.openarchives.org/OAI/openarchivesprotocol.html).
-```
+```properties
 # (2.1) povinné URL OAI serveru
 catalog.oai.url=http://arXiv.org/oai2
 # (2.1) povinné označení katalogu
@@ -105,7 +105,7 @@ catalog.oai.field.id.title=Identifikátor
 ## Import skenů ##
 ### Kopie JPEG ###
 Metoda použitá pro zmenšování obrázků. Metodu lze nastavit pro náhled i ikonu zvlášť viz. níže.
-```
+```properties
 # Algorithm to scale an image with java.image.
 # Supported values:
 #   AREA_AVERAGING, BICUBIC_STEPPED, BILINEAR, BICUBIC, BILINEAR_STEPPED,
@@ -114,7 +114,7 @@ import.image.java.scalingMethod=BICUBIC_STEPPED
 ```
 
 Parametry pro vytvoření náhledu z původního skenu.
-```
+```properties
 ## PREVIEW datastream
 # max width to scale origin scan
 #import.image.preview.maxWidth=
@@ -125,7 +125,7 @@ import.image.preview.java.scalingMethod=${import.image.java.scalingMethod}
 ```
 
 Parametry pro vytvoření ikony z původního skenu.
-```
+```properties
 ## THUMBNAIL datastream
 # max width to scale origin scan
 import.image.thumbnail.maxWidth=120
@@ -137,7 +137,7 @@ import.image.thumbnail.java.scalingMethod=${import.image.java.scalingMethod}
 
 ### Kopie JPEG2000 ###
 Parametry pro načtení externě připravených kopií skenu ve formátu JPEG2000 pro standard NDK.
-```
+```properties
 # (2.0) Koncovka archivní kopie.
 import.ndk_archival.file.suffix=.ac.jp2
 # (2.0) Koncovka uživatelské kopie.
@@ -145,7 +145,7 @@ import.ndk_user.file.suffix=.uc.jp2
 ```
 
 Pro generování kopií ve formátu JPEG2000, lze použít externí aplikaci [Kakadu](www.kakadusoftware.com) doporučenou NDK (i s parametry) pro převod TIFF/JP2.
-```
+```properties
 # (2.0) ID profilu externího procesu pro vytvoření archivní kopie.
 import.ndk_archival.processor=kdu_ac
 # (2.0) ID profilu externího procesu pro vytvoření uživatelské kopie.
@@ -153,7 +153,7 @@ import.ndk_user.processor=kdu_uc
 ```
 
 Profily externího procesu lze definovat následovně:
-```
+```properties
 KDU_HOME=<KAKADU_HOME>
 KDU_EXEC=${KDU_HOME}/kdu_compress
 KDU_LIBPATH=${KDU_HOME}/lib
@@ -184,10 +184,9 @@ processor.kdu_uc.exec=${KDU_EXEC}
 processor.kdu_uc.environment.LD_LIBRARY_PATH=${KDU_LIBPATH}
 processor.kdu_uc.type=kdu_compress
 ...
-```
 
 Při testech na platformě Windows se výjimečně stávalo, že proces `kdu_compress.exe` náhodně zamrzl nebo skončil předčasně. Proto byly přidány následující parametry:
-```
+```properties
 # (2.0) Maximální očekávaná doba běhu procesu v ms; 0 - znamená že se čeká věčně; standardně se čeká 2 min.
 processor.<id>.timeout=120000
 # (2.0) počet pokusů opětovného spuštění procesu, pokud skončil neočekávaně; standardně 0
@@ -197,7 +196,7 @@ processor.<id>.retry=1
 ## OCR ##
 
 Při importu skenů lze k nově vytvářeným digitálním objektům přiřadit předem připravené OCR jako neformátovaný text nebo [ALTO](http://www.loc.gov/alto). Pro správné spárování skenu a OCR je potřeba dodržet formát `<název_skenu>.tif` a `<název_skenu>.<ocr_koncovka>`, kde koncovka OCR je konfigurovatelná.
-```
+```properties
 # Koncovka pro textový obsah.
 import.text_ocr.file.suffix=.ocr.txt
 # (2.0) Koncovka pro obsah s ALTO.
@@ -205,14 +204,14 @@ import.alto.file.suffix=.ocr.xml
 ```
 
 Pokud předem připravené OCR je v jiném kódování než UTF-8, je potřeba změnit následující parametr. Do úložiště je OCR uloženo vždy v kódování UTF-8. Popis možných hodnot na [zde](http://docs.oracle.com/javase/6/docs/api/java/nio/charset/Charset.html).
-```
+```properties
 import.text_ocr.file.charset=UTF-8
 ```
 
 ## URN:NBN ##
 
 Pro tvorbu NDK balíčků je nutné získávat identifikátory URN:NBN. Identifikátory přiděluje služba [CZIDLO](https://resolver.nkp.cz), kde se producent balíčků zaregistruje.
-```
+```properties
 # (2.0) Čárkou oddělený seznam profilů. Zatím se využívá jen první.
 urnnbn.resolvers=knav
 
@@ -234,7 +233,7 @@ urnnbn.resolver.knav.passwd=***
 ### K4 export ###
 
 Při exportu hierarchie digitálních lze nastavit přístup k daným objektům.
-```
+```properties
 # default access policy used for exported object. Values: policy:private|policy:public|<empty>
 export.kramerius4.policy=policy:private
 ```
