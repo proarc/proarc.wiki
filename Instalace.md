@@ -30,7 +30,7 @@ Do připraveného aplikačního serveru se nainstaluje [ProArc](#proarc).
 
 Postup instalace viz. https://wiki.duraspace.org/display/FEDORA35/Installation+and+Configuration.
 
-Parametry:
+Parametry instalace:
 
   * typ instalace custom
   * bez SSL
@@ -40,6 +40,14 @@ Parametry:
   * standardní resource index Mulgara
 
 Po instalaci je nutné změnit nebo zrušit pravidlo `$FEDORA_HOME/data/fedora-xacml-policies/repository-policies/default/deny-unallowed-file-resolution.xml` tak, aby Fedora umožnila import FOXML souborů z uživatelského prostoru ProArcu. Deaktivaci lze provést buď editací XACML pravidel v souboru nebo jeho prostým odstraněním. Editace XACML pravidel je popsána v dokumentaci úložiště Fedora Commons.
+
+Dále zkontrolovat, jestli `$FEDORA_HOME/server/config/mime-to-extensions.xml` obsahuje MIME registraci Vámi používaných souborů. Registrace ovlivňuje pouze přidání správné koncovky názvu souboru, v případě stažení  a uložení obsahu prohlížečem. Nutno doplnit např. `image/jp2` pro JPEG2000:
+```xml
+<mime-mapping>
+  <mime-type>image/jp2</mime-type>
+  <extension>jp2</extension>
+</mime-mapping>
+```
 
 ## Tomcat ##
 
