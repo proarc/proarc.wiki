@@ -1,11 +1,11 @@
 # Obsah #
-* [Požadavky na server](#Požadavky na server)
-* [Instalace](#Instalace)
- * [PostgreSQL](#PostgreSQL)
- * [Fedora Commons](#Fedora Commons)
- * [Tomcat](#Tomcat)
- * [ProArc](#ProArc)
-* [Upgrade z verze 1.*](#Upgrade z verze 1.*)
+* [Požadavky na server](#po%C5%BEadavky-na-server)
+* [Instalace](#instalace)
+ * [PostgreSQL](#postgresql)
+ * [Fedora Commons](#fedora-commons)
+ * [Tomcat](#tomcat)
+ * [ProArc](#proarc)
+* [Upgrade z verze 1.*](#upgrade-z-verze-1)
 
 # Požadavky na server #
 
