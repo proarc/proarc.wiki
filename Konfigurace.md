@@ -9,6 +9,7 @@
 * [Import skenů](#import-sken%C5%AF)
  * [JPEG](#kopie-jpeg)
  * [JPEG2000](#kopie-jpeg2000)
+* [Importní profily](#importn%C3%AD-profily)
 * [OCR](#ocr)
 * [URN:NBN](#urnnbn)
 * [Exporty](#exporty)
@@ -193,7 +194,7 @@ processor.<id>.timeout=120000
 processor.<id>.retry=1
 ```
 
-# Importní profily #
+## Importní profily ##
 
 Importní profily od verze 2.1 umožňují spustit dávkový import se samostatnou konfigurací. Profily se aktivují přidáním  identifikátoru do `import.profiles`
 ```properties
@@ -212,7 +213,7 @@ profile.name.file=profile-name.cfg
 ```
 Definice ostatních profilů jsou uloženy v samostatných souborech.
 
-## Ukázka profilu ##
+### Ukázka profilu ###
 Ukázka definice profilu pro staré tisky. Do `proarc.cfg` přidat
 ```properties
 import.profiles=profile.default, profile.oldprint
