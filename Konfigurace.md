@@ -193,6 +193,44 @@ processor.<id>.timeout=120000
 processor.<id>.retry=1
 ```
 
+# Importní profily #
+
+Importní profily od verze 2.1 umožňují spustit dávkový import se samostatnou konfigurací. Profily se aktivují přidáním  identifikátoru do `import.profiles`
+```properties
+# (2.1) seznam identifikátorů profilů
+import.profiles=profile.name, profile.name2
+```
+Přednastavený základní profil je `profile.default` a obsahuje vše co je definováno v souboru `proarc.cfg`. Každý profil má název a krátký popis.
+
+```properties
+# (2.1) název profilu
+profile.name.label=Default
+# (2.1) popis profilu
+profile.name.description=Default profile
+# (2.1) cesta k souboru s definicí profilu. Syntaxe podle URI. Cesta může být absolutní nebo relativní k proarc.cfg
+profile.name.file=profile-name.cfg
+```
+Definice ostatních profilů jsou uloženy v samostatných souborech.
+
+## Ukázka profilu ##
+Ukázka definice profilu pro staré tisky. Do `proarc.cfg` přidat
+```properties
+import.profiles=profile.default, profile.oldprint
+profile.oldprint.label=Staré tisky
+profile.oldprint.description=Profil pro staré tisky. Nevyžaduje OCR ani ALTO.
+profile.oldprint.file=profile.oldprint.cfg
+```
+V souboru `profile.oldprint.cfg`
+```properties
+# model ID stránek starých tisků
+import.page.modelId=model:oldprintpage
+import.requiredDatastreamId=NDK_ARCHIVAL, NDK_USER
+import.text_ocr.file.suffix=.txt
+import.text_ocr.file.charset=UTF-8
+import.alto.file.suffix=.xml
+# ... a další nastavení jako obvykle ...
+```
+
 ## OCR ##
 
 Při importu skenů lze k nově vytvářeným digitálním objektům přiřadit předem připravené OCR jako neformátovaný text nebo [ALTO](http://www.loc.gov/alto). Pro správné spárování skenu a OCR je potřeba dodržet formát `<název_skenu>.tif` a `<název_skenu>.<ocr_koncovka>`, kde koncovka OCR je konfigurovatelná.
