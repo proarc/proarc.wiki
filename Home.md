@@ -1,6 +1,6 @@
 ### Novinky ###
 
-**Listopad 2014 - verze systému ProArc s označením 2.0 NDK je zveřejněna!**
+**Říjen 15 : Verze obsahující Staré tisky a CEJSH je připravena k vydání**
 
 
 ---
