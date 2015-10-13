@@ -4,4 +4,4 @@ Navazuje na Registr Digitalizace.
 
 RdFlow umožňuje evidovat digitalizační Záměry a sledovat jednotlivé realizované úkoly na základě připraveného profilu.
 
-Odkaz na dokument bude doplněn
+Budou doplněny odkazy na dokumenty specifikace - 
