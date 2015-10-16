@@ -7,7 +7,7 @@ Přidána podpora pro CEJSH a staré tisky.
 [Seznam](https://github.com/proarc/proarc/issues?q=label%3ARelease-2.1) všech změn.
 
 Známé problémy:
-* [#368](https://github.com/proarc/proarc/issues/365): Blikání stránky. Pro Firefox verze 41 a novější je potřeba upravit konfiguraci.
+* [#365](https://github.com/proarc/proarc/issues/365): Blikání stránky. Pro Firefox verze 41 a novější je potřeba upravit konfiguraci.
 
 # verze 2.0 ([ee761558a3c0](https://github.com/proarc/proarc/tree/v2.0-p1)) #
 
