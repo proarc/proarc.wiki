@@ -1,5 +1,14 @@
 # Přehled změn #
 
+# verze 2.1 ([3ac7f7ce696e](https://github.com/proarc/proarc/tree/v2.1)) #
+
+Přidána podpora pro CEJSH a staré tisky.
+
+[Seznam](https://github.com/proarc/proarc/issues?q=label%3ARelease-2.1) všech změn.
+
+Známé problémy:
+* [#368](https://github.com/proarc/proarc/issues/365): Blikání stránky. Pro Firefox verze 41 a novější je potřeba upravit konfiguraci.
+
 # verze 2.0 ([ee761558a3c0](https://github.com/proarc/proarc/tree/v2.0-p1)) #
 
 Verze zaměřená na přípravu metadat ve formátu NDK periodika 1.5 a monografie 1.1.1.
