@@ -1,6 +1,8 @@
 ### Novinky ###
 
-**Říjen 15 : Verze obsahující Staré tisky a CEJSH je připravena k vydání**
+**Říjen 15 : Verze [ProArc 2.1](https://github.com/proarc/proarc/releases/tag/v2.1) obsahující Staré tisky a CEJSH je vydána**
+
+Říjen 15 : Verze obsahující Staré tisky a CEJSH je připravena k vydání
 
 
 ---
