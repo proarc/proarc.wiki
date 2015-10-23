@@ -2,7 +2,7 @@
 
 # verze 2.1 ([3ac7f7ce696e](https://github.com/proarc/proarc/tree/v2.1)) #
 
-Přidána podpora pro CEJSH a starých tisků.
+Přidána podpora pro CEJSH a staré tisky.
 
 [Seznam](https://github.com/proarc/proarc/issues?q=label%3ARelease-2.1) všech změn.
 
