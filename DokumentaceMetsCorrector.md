@@ -12,7 +12,7 @@ Opravný nástroj je určen pro balíčky, které již v info.xml obsahují md5 
 
 Nástroj je napsaný v jazyku Java a je spustitelný přímo z jar souboru
 ```
-java -jar metsCorrector.jar [sourceDirectory] [backupDirectory]
+java -Dfile.encoding=UTF-8 -jar metsCorrector.jar [sourceDirectory] [backupDirectory]
 ```
 
   * sourceDirectory - kořenový adresář, který je třeba opravit
