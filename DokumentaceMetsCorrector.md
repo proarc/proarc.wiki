@@ -5,8 +5,7 @@ Nástroj pro opravu issues:
 * [290 -Spatny ty METS baliku - namisto Monograph je monograph](https://github.com/proarc/proarc/issues/290)
 * [291 - AMD Mets - chybi typ fyzicke mapy](https://github.com/proarc/proarc/issues/291)
 
-Opravný nástroj je určen pro balíčky, které již v info.xml obsahují md5 sum
-
+Opravný nástroj je určen pro balíčky, které již v info.xml obsahují md5 sum. Lze jej stáhnout [zde](https://drive.google.com/folderview?id=0B5jmv1ZaUMw8RVR0NTQwQXpxZmc&usp=sharing).
 
 # Spouštění #
 
