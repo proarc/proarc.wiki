@@ -1,5 +1,5 @@
 Stránka obsahuje popis exportního balíčku určeného pro Archivaci. 
-Balíček je identifikován pomocí UUID. 
+Balíček je identifikován pomocí UUID, odpovídá NDK. 
 V případě více objektů představují podadresáře, každému odpovídá tato adresářová struktura. Například u Periodika.
 
 **proarc_expor_status.log** - xml soubor s informacemi o průběhu archivace
