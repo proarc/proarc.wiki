@@ -19,7 +19,8 @@ Materiál má 3 typy:
 * FOLDER
 
 Příklad:
-`<material name="material.physicalObject" type="PHYSICAL_DOCUMENT">
+```xml
+<material name="material.physicalObject" type="PHYSICAL_DOCUMENT">
         <title lang="cs">Fyzická jednotka</title>
 </material>
 <material name="material.folder.rawScan" type="FOLDER">
@@ -33,7 +34,8 @@ Příklad:
 </material>
 <material name="material.digitalDocument" type="DIGITAL_OBJECT">
         <title lang="cs">Digitální dokument</title>
-</material>`
+</material>
+```
 
 Definovaný materiál může být použit při definice konkrétního typu práce (task) v elementu "setMaterial", viz. Definice typů práce (task).
 
