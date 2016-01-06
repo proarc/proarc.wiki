@@ -1,5 +1,6 @@
 Stránka obsahuje popis exportního balíčku určeného pro Archivaci. 
-Balíček je identifikován pomocí UUID, odpovídá NDK. 
+Výsledný formát vychází z NDK PSP, ale není totožný. 
+Balíček je popsán souborem mets.xml ve formátu METS. Pro identifikaci slouží identifikátory UUID. Fedora datastreamy jsou kopírovány do samostatných adresářů pojmenovaných podle DS ID a referencovány ze sekce mets:fileSec. Popisná metadata (DC, MODS) jsou v sekci mets:dmdSec. Hierarchie digitálních objektů je rozdělena do samostatných balíků podle pravidel NDK. Vazby mezi objekty jsou popsány v sekci mets:structMap. 
 V případě více objektů představují podadresáře, každému odpovídá tato adresářová struktura. Například u Periodika.
 
 **proarc_expor_status.log** - xml soubor s informacemi o průběhu archivace
