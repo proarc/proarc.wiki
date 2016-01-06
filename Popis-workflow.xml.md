@@ -19,7 +19,8 @@ Materiál má 3 typy:
 * FOLDER
 
 Příklad:
-`<material name="material.physicalObject" type="PHYSICAL_DOCUMENT">
+`
+<material name="material.physicalObject" type="PHYSICAL_DOCUMENT">
         <title lang="cs">Fyzická jednotka</title>
 </material>
 <material name="material.folder.rawScan" type="FOLDER">
@@ -34,6 +35,7 @@ Příklad:
 <material name="material.digitalDocument" type="DIGITAL_OBJECT">
         <title lang="cs">Digitální dokument</title>
 </material>
+
 `
 
 Definovaný materiál může být použit při definice konkrétního typu práce (task) v elementu "setMaterial", viz. Definice typů práce (task).
@@ -45,6 +47,7 @@ Systémový název seznamu je uveden v atributu "name". Položky seznamu mohou b
 
 Příklad:
 `
+
 <valuemap name="proarc.device.scanner" source="PROARC" ></valuemap>
 <valuemap name="wf.valuemap.boolean"  >
         <value key="0">Ne</value>
@@ -59,6 +62,7 @@ Příklad:
         <value>pdf</value>
         <value>jpeg</value>
 </valuemap>
+
 `
 
 Definované seznamy hodnot mohou být použity při definici parametrů, viz. Definice typů práce (task)
