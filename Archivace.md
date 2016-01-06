@@ -1,0 +1,1 @@
+Stránka obsahuje popis exportního balíčku určeného pro Archivaci
