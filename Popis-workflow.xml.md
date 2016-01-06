@@ -1,4 +1,5 @@
 Definice RDFlow (workflow.xml)
+
 `<?xml version="1.0" encoding="UTF-8"?>
 <!--
 Pro pojmenování (name) elementů používat prefix podle druhu elementu,
