@@ -4,5 +4,3 @@ RDFlow je pracovní prostředí určené pro sledování průběhu digitalizace.
 Pro každou instalaci ProArc je možné nakonfigurovat workflow podle specifických potřeb jednotlivých digitalizačních linek pomocí XML. 
 
 Ukázkové workflow.xml naleznete zde https://github.com/proarc/proarc/wiki/Popis-workflow.xml
-
-[Sdílený adresář](https://drive.google.com/drive/folders/0B5jmv1ZaUMw8fkhzek1kUlJ4YThqZVRNZlJMUGZ2aU56LWlDWGR1bk11VU8zbllQS2pPSzg)
