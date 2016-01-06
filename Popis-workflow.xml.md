@@ -1,6 +1,7 @@
-Definice RDFlow (workflow.xml)
+# Definice RDFlow (workflow.xml)
 
-`<?xml version="1.0" encoding="UTF-8"?>
+`
+<?xml version="1.0" encoding="UTF-8"?>
 <!--
 Pro pojmenování (name) elementů používat prefix podle druhu elementu,
 např: job.ndk,  material.physicalObject, task.checkIn
