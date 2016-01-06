@@ -1,8 +1,6 @@
-Stránka obsahuje popis exportního balíčku určeného pro Archivaci
+Stránka obsahuje popis exportního balíčku určeného pro Archivaci. Balíček je identifikován pomocí UUID.
 
-balíček je identifikován pomocí UUID
-
-proarc_expor_status.log - xml soubor s informacemi o průběhu archivace
+*proarc_expor_status.log* - xml soubor s informacemi o průběhu archivace
 
 Adresáře obsahující data
 - ALTO (METS ALTO soubory)
