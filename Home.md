@@ -15,7 +15,7 @@
 
 ProArc je systém pro produkci digitálních dokumentů a jejich archivaci založený na Fedora Commons repository. Využití stejného produkčního a archivačního nástroje pomůže rozšířit interoperabilitu a sdílení dat mezi jednotlivými digitalizačními projekty. ProArc umožní rychlou částečně automatizovanou produkci digitálních dokumentů zahrnující popisná, strukturální a archivační metadata i OCR.
 
-ProArc produkuje data kompatibilní se systémem **Kramerius 4** a podporuje standardy Národní knihovny ČR pro digitalizaci http://www.ndk.cz/standardy-digitalizace/metadata.
+ProArc produkuje data kompatibilní se systémem **Kramerius** a podporuje standardy Národní knihovny ČR pro digitalizaci http://www.ndk.cz/standardy-digitalizace/metadata.
 
 Archivační část řešení je vytvářena s ohledem na standardy pro dlouhodobou archivaci. Bude implementován OAIS model a archivační ISO standardy.
 
@@ -43,7 +43,7 @@ Financování vývoje je na roky 2012 - 2015 zajištěno díky projektu "Česká
 
 **Funkcionalita systému:**
 
-  * Podporuje stavající datové modely systému Kramerius 4.
+  * Podporuje stavající datové modely systému Kramerius.
   * Umožňuje editaci metadat.
   * Podporuje dávkové/hromadné úpravy.
   * Umožňuje vytváření zcela nových objektů.
