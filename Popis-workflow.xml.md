@@ -173,7 +173,7 @@ Příklad:
 # Celé ukázkové xml
 
 
-`
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 
 <workflow xmlns="http://proarc.lib.cas.cz/xml/common/workflow/v1">
@@ -951,5 +951,6 @@ Příklad:
                                 
     </job>
    
-</workflow>`
+</workflow>
+```
 
