@@ -44,8 +44,8 @@ Element <valuemap> umožnuje definovat seznam hodnot, který je pak používán 
 Systémový název seznamu je uveden v atributu "name". Položky seznamu mohou být definovány buď přímo v XML pomocí elementu "value" nebo  odkazem na externí zdroj pomocí atributu "source". 
 
 Příklad:
-`<valuemap name="proarc.device.scanner" source="PROARC" ></valuemap>
-
+`
+<valuemap name="proarc.device.scanner" source="PROARC" ></valuemap>
 <valuemap name="wf.valuemap.boolean"  >
         <value key="0">Ne</value>
         <value key="1">Ano</value>
