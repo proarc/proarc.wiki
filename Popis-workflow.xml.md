@@ -115,50 +115,50 @@ Jednotlivé kroky, resp. úkoly jsou poté popsány pomocí elementu "step", jeh
 Pomocí elementu "blocker" jsou definovány závislosti mezi kroky, resp. typy prací. V případě, že jsou předem známy hodnoty některých parametrů, je možé je nastavit pomocí elementu "setParam".
 
 Příklad:
-`
-<job name="job.testJob" priority="2">
-        <worker>novakJan</worker>
-        
-        <title lang="cs">Testovací profil</title>
-        <title lang="en">Test</title>
-        <hint lang="cs">Testovací profil slouží k předvedení základních vlastností.</hint>
-        <hint lang="en">Test</hint>
+
+`<job name="job.testJob" priority="2">`
+        `<worker>novakJan</worker>`
+`        `
+        `<title lang="cs">Testovací profil</title>`
+        `<title lang="en">Test</title>`
+        `<hint lang="cs">Testovací profil slouží k předvedení základních vlastností.</hint>`
+        `<hint lang="en">Test</hint>`
        
-        <step taskRef="task.pageCutting" optional="true"></step>
-        <step taskRef="task.scan">
-            <blocker taskRef="task.pageCutting"/>
-            <setParam paramRef="param.scan.dpi">300</setParam>
-            <setParam paramRef="param.scan.imageColor">greyscale</setParam>
-            <setParam paramRef="param.scan.fileFormat">tiff</setParam>
-        </step>
-        <step taskRef="task.scanOfCover">
-            <setParam paramRef="param.scanOfCover.dpi">300</setParam>
-            <setParam paramRef="param.scanOfCover.imageColor">color</setParam>
-            <setParam paramRef="param.scanOfCover.fileFormat">tiff</setParam>
-        </step>
-        <step taskRef="task.kontrolaSkenovani">
-            <blocker taskRef="task.scan"/>
-            <blocker taskRef="task.scanOfCover"/>
-        </step>
-        <step taskRef="task.importFolderToProArc">
-            <blocker taskRef="task.scan"/>
-        </step>
-        <step taskRef="task.pageMetadata">
-            <blocker taskRef="task.importFolderToProArc"/>
-        </step>
-        <step taskRef="task.linkingToDigitalObject">
-            <blocker taskRef="task.pageMetadata"/>
-        </step>
-        <step taskRef="task.exportK4">
-            <blocker taskRef="task.linkingToDigitalObject"/>
-        </step>
-        <step taskRef="task.importDigitLibrary">
-            <blocker taskRef="task.exportK4"/>
-        </step>
+        `<step taskRef="task.pageCutting" optional="true"></step>`
+        `<step taskRef="task.scan">`
+            `<blocker taskRef="task.pageCutting"/>`
+            `<setParam paramRef="param.scan.dpi">300</setParam>`
+            `<setParam paramRef="param.scan.imageColor">greyscale</setParam>`
+            `<setParam paramRef="param.scan.fileFormat">tiff</setParam>`
+        `</step>`
+        `<step taskRef="task.scanOfCover">`
+            `<setParam paramRef="param.scanOfCover.dpi">300</setParam>`
+            `<setParam paramRef="param.scanOfCover.imageColor">color</setParam>`
+            `<setParam paramRef="param.scanOfCover.fileFormat">tiff</setParam>`
+        `</step>`
+        `<step taskRef="task.kontrolaSkenovani">`
+            `<blocker taskRef="task.scan"/>`
+            `<blocker taskRef="task.scanOfCover"/>`
+        `</step>`
+        `<step taskRef="task.importFolderToProArc">`
+            `<blocker taskRef="task.scan"/>`
+        `</step>`
+        `<step taskRef="task.pageMetadata">`
+            `<blocker taskRef="task.importFolderToProArc"/>`
+        `</step>`
+        `<step taskRef="task.linkingToDigitalObject">`
+            `<blocker taskRef="task.pageMetadata"/>`
+        `</step>`
+        `<step taskRef="task.exportK4">`
+            `<blocker taskRef="task.linkingToDigitalObject"/>`
+        `</step>`
+        `<step taskRef="task.importDigitLibrary">`
+            `<blocker taskRef="task.exportK4"/>`
+        `</step>`
         
         
-</job>
-`
+`</job>`
+
 
 
 # Celé ukázkové xml
