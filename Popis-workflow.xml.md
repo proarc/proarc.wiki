@@ -2,10 +2,7 @@
 
 `
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-Pro pojmenování (name) elementů používat prefix podle druhu elementu,
-např: job.ndk,  material.physicalObject, task.checkIn
--->
+
 <workflow xmlns="http://proarc.lib.cas.cz/xml/common/workflow/v1">
 
     
