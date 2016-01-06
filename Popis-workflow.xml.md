@@ -45,7 +45,8 @@ Element <valuemap> umožnuje definovat seznam hodnot, který je pak používán 
 Systémový název seznamu je uveden v atributu "name". Položky seznamu mohou být definovány buď přímo v XML pomocí elementu "value" nebo  odkazem na externí zdroj pomocí atributu "source". 
 
 Příklad:
-`<valuemap name="proarc.device.scanner" source="PROARC" ></valuemap>
+```xml
+<valuemap name="proarc.device.scanner" source="PROARC" ></valuemap>
 <valuemap name="wf.valuemap.boolean"  >
         <value key="0">Ne</value>
         <value key="1">Ano</value>
@@ -58,7 +59,8 @@ Příklad:
         <value>txt</value>
         <value>pdf</value>
         <value>jpeg</value>
-</valuemap>`
+</valuemap>
+```
 
 Definované seznamy hodnot mohou být použity při definici parametrů, viz. Definice typů práce (task)
 
@@ -72,7 +74,8 @@ Jazykové varianty názvu parametu a nápovědy jsou definovány pomocí element
 
 
 Příklad:
-`<task name = "task.scan">
+```xml
+<task name = "task.scan">
         <title lang="cs">Skenování</title>
         <hint lang="cs">Skenování.</hint>
         <hint lang="en">Scanning</hint>
@@ -108,7 +111,8 @@ Příklad:
             <title lang="en">dpi</title>
             <hint lang="en">Dots per inch.</hint>
         </param>
-        </task>`
+        </task>
+```
 
 ## Definice profilu zpracování (job)
 
@@ -118,49 +122,52 @@ Pomocí elementu "blocker" jsou definovány závislosti mezi kroky, resp. typy p
 
 Příklad:
 
-`<job name="job.testJob" priority="2">`
-        `<worker>novakJan</worker>`
-`        `
-        `<title lang="cs">Testovací profil</title>`
-        `<title lang="en">Test</title>`
-        `<hint lang="cs">Testovací profil slouží k předvedení základních vlastností.</hint>`
-        `<hint lang="en">Test</hint>`
-       
-        `<step taskRef="task.pageCutting" optional="true"></step>`
-        `<step taskRef="task.scan">`
-            `<blocker taskRef="task.pageCutting"/>`
-            `<setParam paramRef="param.scan.dpi">300</setParam>`
-            `<setParam paramRef="param.scan.imageColor">greyscale</setParam>`
-            `<setParam paramRef="param.scan.fileFormat">tiff</setParam>`
-        `</step>`
-        `<step taskRef="task.scanOfCover">`
-            `<setParam paramRef="param.scanOfCover.dpi">300</setParam>`
-            `<setParam paramRef="param.scanOfCover.imageColor">color</setParam>`
-            `<setParam paramRef="param.scanOfCover.fileFormat">tiff</setParam>`
-        `</step>`
-        `<step taskRef="task.kontrolaSkenovani">`
-            `<blocker taskRef="task.scan"/>`
-            `<blocker taskRef="task.scanOfCover"/>`
-        `</step>`
-        `<step taskRef="task.importFolderToProArc">`
-            `<blocker taskRef="task.scan"/>`
-        `</step>`
-        `<step taskRef="task.pageMetadata">`
-            `<blocker taskRef="task.importFolderToProArc"/>`
-        `</step>`
-        `<step taskRef="task.linkingToDigitalObject">`
-            `<blocker taskRef="task.pageMetadata"/>`
-        `</step>`
-        `<step taskRef="task.exportK4">`
-            `<blocker taskRef="task.linkingToDigitalObject"/>`
-        `</step>`
-        `<step taskRef="task.importDigitLibrary">`
-            `<blocker taskRef="task.exportK4"/>`
-        `</step>`
-        
-        
-`</job>`
+```xml
 
+<job name="job.testJob" priority="2">
+        <worker>novakJan</worker>
+        
+        <title lang="cs">Testovací profil</title>
+        <title lang="en">Test</title>
+        <hint lang="cs">Testovací profil slouží k předvedení základních vlastností.</hint>
+        <hint lang="en">Test</hint>
+       
+        <step taskRef="task.pageCutting" optional="true"></step>
+        <step taskRef="task.scan">
+            <blocker taskRef="task.pageCutting"/>
+            <setParam paramRef="param.scan.dpi">300</setParam>
+            <setParam paramRef="param.scan.imageColor">greyscale</setParam>
+            <setParam paramRef="param.scan.fileFormat">tiff</setParam>
+        </step>
+        <step taskRef="task.scanOfCover">
+            <setParam paramRef="param.scanOfCover.dpi">300</setParam>
+            <setParam paramRef="param.scanOfCover.imageColor">color</setParam>
+            <setParam paramRef="param.scanOfCover.fileFormat">tiff</setParam>
+        </step>
+        <step taskRef="task.kontrolaSkenovani">
+            <blocker taskRef="task.scan"/>
+            <blocker taskRef="task.scanOfCover"/>
+        </step>
+        <step taskRef="task.importFolderToProArc">
+            <blocker taskRef="task.scan"/>
+        </step>
+        <step taskRef="task.pageMetadata">
+            <blocker taskRef="task.importFolderToProArc"/>
+        </step>
+        <step taskRef="task.linkingToDigitalObject">
+            <blocker taskRef="task.pageMetadata"/>
+        </step>
+        <step taskRef="task.exportK4">
+            <blocker taskRef="task.linkingToDigitalObject"/>
+        </step>
+        <step taskRef="task.importDigitLibrary">
+            <blocker taskRef="task.exportK4"/>
+        </step>
+        
+        
+</job>
+
+```
 
 
 # Celé ukázkové xml
