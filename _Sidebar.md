@@ -1,6 +1,6 @@
 * [ProArc](.)
 * [Uživatelská dokumentace](Manual)
-* [Komponenta RdFlow](RDFlow)
+* [Komponenta Rdflow](RDflow)
 * [Ke stažení](Downloads)
 * [Instalace](Instalace)
 * [Konfigurace systému](Konfigurace)
