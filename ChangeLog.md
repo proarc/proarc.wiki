@@ -1,10 +1,10 @@
 # Přehled změn #
 
-# verze 3.0 RDFlow () #
+# verze 3.0 ([39a55f420f4f](https://github.com/proarc/proarc/tree/v3.0)) #
 
-Verze obsahuje komponentu RDFlow pro řízení digitalizačního workflow a exportní/iportní funkce pro Archivaci.
+Verze obsahuje komponentu RDFlow pro řízení digitalizačního workflow a funkce pro archivaci.
 
-[Seznam]() všech změn.
+[Seznam](https://github.com/proarc/proarc/issues?q=label%3ARelease-3.0) všech změn.
 
 # verze 2.1 ([3ac7f7ce696e](https://github.com/proarc/proarc/tree/v2.1)) #
 
