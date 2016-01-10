@@ -1,5 +1,5 @@
 ### Novinky ###
-**Prosinec 15 : Verze [ProArc 3.0 (https://github.com/proarc/proarc/releases/tag/v3.0)] RDflow**
+**Prosinec 15 : Verze [ProArc 3.0 RDflow](https://github.com/proarc/proarc/releases/tag/v3.0)**
 
 Říjen 15 : Verze [ProArc 2.1](https://github.com/proarc/proarc/releases/tag/v2.1) obsahující Staré tisky a CEJSH je vydána
 
