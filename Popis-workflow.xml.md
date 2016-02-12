@@ -1,6 +1,6 @@
 # Definice RDFlow (workflow.xml)
 
-Popis struktury workflow a logiky procházení jednotlivých úkolů je definován pomocí XML dokumentu workflow.xml. 
+Popis struktury workflow a logiky procházení jednotlivých úkolů je definován pomocí XML dokumentu workflow.xml. Na GitHub je dispozici [XML schema](https://gist.github.com/pokorsky/0d1caf687a1268d19db7) a [příklad workflow.xml](https://gist.github.com/lucka-pavlova/8c0ea7629d970b11c969)
 
 Definice se skládá ze čtyř základních oblastí.
 * 1. Definice předmětů zpracování (material)
