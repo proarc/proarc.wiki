@@ -1,9 +1,9 @@
 ### Novinky ###
-**Únor 16: Vydána verze [ProArc 3.0.1](https://github.com/proarc/proarc/releases/tag/v3.0.1)**
+**Červenec 1: Vydána verze [ProArc 3.1](https://github.com/proarc/proarc/releases/tag/v3.1)**
+
+Únor 16: Vydána verze [ProArc 3.0.1](https://github.com/proarc/proarc/releases/tag/v3.0.1)
 
 Prosinec 15 : Verze [ProArc 3.0](https://github.com/proarc/proarc/releases/tag/v3.0) s podporou RDflow a archivace vydána
-
-Říjen 15 : Verze [ProArc 2.1](https://github.com/proarc/proarc/releases/tag/v2.1) obsahující Staré tisky a CEJSH je vydána
 
 ---
 
