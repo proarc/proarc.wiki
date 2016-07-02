@@ -1,5 +1,11 @@
 # Přehled změn #
 
+# verze 3.1 ([6336d460f58c](https://github.com/proarc/proarc/tree/v3.1)) #
+
+Přidána podpora CrossRef a DOI.
+
+[Seznam](https://github.com/proarc/proarc/issues?q=label%3ARelease-3.1) všech změn.
+
 # verze 3.0.1 ([b7112518d3a0](https://github.com/proarc/proarc/tree/v3.0.1)) #
 
 Opravy verze 3.0. [Seznam](https://github.com/proarc/proarc/issues?q=label%3ARelease-3.0.1) všech změn.
