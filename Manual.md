@@ -2,6 +2,7 @@
 
 ## Dokumentace verze 3.1 ##
 [HTML](https://docs.google.com/document/d/1o8Y32pQ-1dnYGbLwBwiEINoMBFSPgYJJ0s4ubyCeJKo/pub), [dokument](https://docs.google.com/document/d/1o8Y32pQ-1dnYGbLwBwiEINoMBFSPgYJJ0s4ubyCeJKo) (lze stáhnout v různých formátech PDF, ... v menu Soubor/Stáhnout jako)
+[Zpracování článků z periodik](https://drive.google.com/open?id=0B5jmv1ZaUMw8RW9nNjVlZWxyN1lXZkFlekN3OXBqY1pjdjhr)
 
 ## Dokumentace verze 3.0 ##
 [HTML](https://docs.google.com/document/d/1dx_ecdq3rPbotJgxfkhqLB34nLGaj1dsiBsgQimwwTs/pub), [dokument](https://docs.google.com/document/d/1dx_ecdq3rPbotJgxfkhqLB34nLGaj1dsiBsgQimwwTs) (lze stáhnout v různých formátech PDF, ... v menu Soubor/Stáhnout jako)
