@@ -10,6 +10,7 @@
  * [JPEG](#kopie-jpeg)
  * [JPEG2000](#kopie-jpeg2000)
 * [Importní profily](#importn%C3%AD-profily)
+* [Pluginy](#pluginy)
 * [OCR](#ocr)
 * [URN:NBN](#urnnbn)
 * [Exporty](#exporty)
@@ -231,6 +232,36 @@ import.text_ocr.file.charset=UTF-8
 import.alto.file.suffix=.xml
 # ... a další nastavení jako obvykle ...
 ```
+
+Pro staré tisky je nutné aktivovat také příslušný [plugin](#plugin-star%C3%A9-tisky).
+
+## Pluginy ##
+
+Funkcionalitu systému lze ovlivnit aktivací pluginů. Pluginy přidávají do systému
+nové typy digitálních objektů. Pořadí pluginů ovlivní pořadí seznamu dostupných typů objektů v UI.
+Nastavení v `proarc.cfg`:
+
+```properties
+# seznam aktivních ID pluginů
+digobject.plugins=ndk, k4
+```
+
+Dostupné pluginy:
+
+### Plugin NDK ###
+Plugin s id `ndk` je určen pro zpracování dat podle standardu NDK.
+
+### Plugin K4 ###
+Plugin s id `k4` je určen pro zpracování dat podle formátu, který používal Kramerius před standardem NDK.
+
+### Plugin staré tisky ###
+Plugin s id `oldprint` je určen pro zpracování starých tisků.
+
+### Plugin elektronické dokumenty ###
+Plugin s id `bdm` je určen pro zpracování born-digital materiálů.
+
+### Plugin DESA ###
+Pluginy s id `desa-der` a `desa-des` aktivují podporu dokumentů určených pro úložiště DESA.
 
 ## OCR ##
 
