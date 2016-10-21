@@ -145,7 +145,7 @@ import.ndk_archival.file.suffix=.ac.jp2
 import.ndk_user.file.suffix=.uc.jp2
 ```
 
-Pro generování kopií ve formátu JPEG2000, lze použít externí aplikaci [Kakadu](www.kakadusoftware.com) doporučenou NDK (i s parametry) pro převod TIFF/JP2.
+Pro generování kopií ve formátu JPEG2000, lze použít externí aplikaci [Kakadu](http://kakadusoftware.com) doporučenou NDK (i s parametry) pro převod TIFF/JP2.
 ```properties
 # (2.0) ID profilu externího procesu pro vytvoření archivní kopie.
 import.ndk_archival.processor=kdu_ac
@@ -271,7 +271,7 @@ urnnbn.resolver.knav.passwd=***
 ## Exporty ##
 ### K4 export ###
 
-Při exportu hierarchie digitálních lze nastavit přístup k daným objektům.
+Při exportu hierarchie digitálních objektů lze nastavit přístup k daným objektům.
 ```properties
 # default access policy used for exported object. Values: policy:private|policy:public|<empty>
 export.kramerius4.policy=policy:private
