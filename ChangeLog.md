@@ -1,5 +1,9 @@
 # Přehled změn #
 
+# verze 3.2.1 ([6b3639393ca8](https://github.com/proarc/proarc/tree/v3.2.1)) #
+
+[Seznam](https://github.com/proarc/proarc/issues?q=label%3ARelease-3.2.1) všech změn.
+
 # verze 3.2 ([7cc130187ddd](https://github.com/proarc/proarc/tree/v3.2)) #
 Upgrade technologií, na kterých je ProArc postaven Java 8, Fedora Commons 3.8.1, GWT 2.8, SmartGWT 6.0 a dalších. Editovatelné XML. Lepší podpora prohlížečů.
 
