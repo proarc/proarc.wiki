@@ -1,11 +1,11 @@
 ### Novinky ###
-**Listopad 21: Vydána verze [ProArc 3.2](https://github.com/proarc/proarc/releases/tag/v3.2)**
+**Listopad 28: Vydána verze [ProArc 3.2.1](https://github.com/proarc/proarc/releases/tag/v3.2.1)**
+
+Listopad 21: Vydána verze [ProArc 3.2](https://github.com/proarc/proarc/releases/tag/v3.2)
 
 Červenec 1: Vydána verze [ProArc 3.1](https://github.com/proarc/proarc/releases/tag/v3.1)
 
 Únor 16: Vydána verze [ProArc 3.0.1](https://github.com/proarc/proarc/releases/tag/v3.0.1)
-
-Prosinec 15 : Verze [ProArc 3.0](https://github.com/proarc/proarc/releases/tag/v3.0) s podporou RDflow a archivace vydána
 
 ---
 
