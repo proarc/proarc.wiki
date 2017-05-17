@@ -1,6 +1,6 @@
 # Přehled změn #
 
-# verze 3.3 ([2e64e24d7bde](https://github.com/proarc/proarc/tree/v3.3)) #
+# verze 3.3 ([fd6149e39492](https://github.com/proarc/proarc/tree/v3.3)) #
 
 RDFlow rozšířeno o podporu periodik. Hromadné vytváření objektů v úložišti.
 
