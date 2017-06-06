@@ -14,6 +14,7 @@
 * [OCR](#ocr)
 * [URN:NBN](#urnnbn)
 * [Exporty](#exporty)
+* [Konverze vstupních obrazových dat](#konverze-vstupních-obrazových-dat)
 
 # Konfigurace systému #
 
@@ -306,4 +307,66 @@ Při exportu hierarchie digitálních objektů lze nastavit přístup k daným o
 ```properties
 # default access policy used for exported object. Values: policy:private|policy:public|<empty>
 export.kramerius4.policy=policy:private
+```
+
+## Konverze vstupních obrazových dat ##
+### JPG small ###
+Pro konverzi lze použít nástroj [GraphicsMagick](http://www.graphicsmagick.org/download.html#download-sites).
+
+Nástroj je třeba zkompilovat pomocí GNU make:
+
+```properties
+#je možné že budou chybět některé knihovny - následující příkaz provede jejich instalaci na CentOS
+yum install libpng libjpeg libpng-devel libjpeg-devel ghostscript libtiff libtiff-devel freetype freetype-devel jasper jasper-devel -y
+
+./configure
+make install
+```
+
+Do **proarc.cfg** přidáme:
+
+```properties
+import.jpg_small_convertor.processor=conv_sjpg
+
+processor.conv_sjpg.type=gm
+processor.conv_sjpg.exec=gm
+processor.conv_sjpg.arg=convert
+processor.conv_sjpg.arg=-compress
+processor.conv_sjpg.arg=none
+```
+
+### JPG large ###
+Pro konverzi lze použít nástroj [VIPS](http://www.vips.ecs.soton.ac.uk/index.php?title=Supported).
+
+
+```properties
+#je možné že budou chybět některé knihovny - následující příkaz provede jejich instalaci na CentOS
+yum install glib2-devel libexif-devel -y
+
+./configure
+make
+make install
+```
+
+Do **proarc.cfg** přidáme:
+
+```properties
+import.jpg_large_convertor.processor=conv_ljpg
+
+processor.conv_ljpg.type=batch_image_convert
+processor.conv_ljpg.exec=batch_image_convert
+processor.conv_ljpg.arg=tiff
+```
+
+### JP2000 ###
+
+Pro konverzi je možné použít nástroj Kakadu - základní konfigurace je popsána [výše](#kopie-jpeg2000).
+
+Do **proarc.cfg** přidáme:
+
+```properties
+import.jp2_convertor.processor=conv_jp2
+
+processor.conv_jp2.type=kdu_expand
+processor.conv_jp2.exec=kdu_expand
 ```
