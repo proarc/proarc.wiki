@@ -63,6 +63,29 @@ catalog.aleph_nkp.url=http://aleph.nkp.cz/X?base=nkc
 catalog.aleph_nkp.name=Aleph NKP
 catalog.aleph_nkp.type=AlephXServer
 ```
+Volitelné rozšíření katalogu s vlastním definováním polí:
+
+```properties
+catalog.aleph_nkp.fields=bar, cnb, ssn, sbn, sg, sig
+catalog.aleph_nkp.field.sig.query=sig
+catalog.aleph_nkp.field.sig.title=Signatura
+catalog.aleph_nkp.field.bar.query=bar
+catalog.aleph_nkp.field.bar.title=\u010C\u00E1rov\u00FD k\u00F3d
+catalog.aleph_nkp.field.cnb.query=cnb
+catalog.aleph_nkp.field.cnb.title=CCNB
+catalog.aleph_nkp.field.ssn.query=ssn
+catalog.aleph_nkp.field.ssn.title=ISSN
+catalog.aleph_nkp.field.sbn.query=sbn
+catalog.aleph_nkp.field.sbn.title=ISBN
+catalog.aleph_nkp.field.sg.query=sg
+catalog.aleph_nkp.field.sg.title=Zkr\u00E1cen\u00E1 signatura
+```
+
+Poslední pole "Zkrácená signatura" (sg) označuje: 
+
+> část signatury bez prefixu označujícího lokaci podle formátu a bez části označující doplňky jako pořadí dílů, rozmezí let atd., které jsou za ní - napřl 1. díl publikace: 2-1250.175,1 - zkrácená sig. 1250.175. Příklad celé signatury 2-1300.905, zkrácená pouze 1300.905. Umožňuje vyhledání tam, kde lokaci neznáme. Úplný přehled lokací je uveden v příloze číslo 2 směrnice Sm NŘ 01/2015 Doplňování a zpracování fondu na intranetu.
+
+
 
 #### Aleph - Z39.50 ####
 ```properties
