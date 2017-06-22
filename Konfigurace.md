@@ -9,12 +9,15 @@
 * [Import skenů](#import-sken%C5%AF)
   * [JPEG](#kopie-jpeg)
   * [JPEG2000](#kopie-jpeg2000)
+  * [Konverze vstupních obrazových dat bez originálu TIFF](#konverze-vstupn%C3%ADch-obrazov%C3%BDch-dat-bez-origin%C3%A1lu-tiff)
+    * [JPEG malé soubory](#jpg-small)
+    * [JPEG velké soubory](#jpg-large)
+    * [JPEG2000](#jp2000)
 * [Importní profily](#importn%C3%AD-profily)
 * [Pluginy](#pluginy)
 * [OCR](#ocr)
 * [URN:NBN](#urnnbn)
 * [Exporty](#exporty)
-* [Konverze vstupních obrazových dat](#konverze-vstupních-obrazových-dat)
 
 # Konfigurace systému #
 
@@ -66,6 +69,7 @@ catalog.aleph_nkp.type=AlephXServer
 Volitelné rozšíření katalogu s vlastním definováním polí:
 
 ```properties
+# (3.4)
 catalog.aleph_nkp.fields=bar, cnb, ssn, sbn, sg, sig
 catalog.aleph_nkp.field.sig.query=sig
 catalog.aleph_nkp.field.sig.title=Signatura
@@ -129,6 +133,8 @@ catalog.oai.field.id.title=Identifikátor
 ```
 
 ## Import skenů ##
+Import v základním nastavení předpokládá skeny ve formátu TIFF. Z těchto skenů se vytváří kopie, jejichž parametry lze nastavit v následujících odstavcích.
+
 ### Kopie JPEG ###
 Metoda použitá pro zmenšování obrázků. Metodu lze nastavit pro náhled i ikonu zvlášť viz. níže.
 ```properties
@@ -217,6 +223,73 @@ Při testech na platformě Windows se výjimečně stávalo, že proces `kdu_com
 processor.<id>.timeout=120000
 # (2.0) počet pokusů opětovného spuštění procesu, pokud skončil neočekávaně; standardně 0
 processor.<id>.retry=1
+```
+
+### Konverze vstupních obrazových dat bez originálu TIFF ###
+Následující možnosti Lze použít v případě kdy chybí původní skeny ve formátu TIFF. Vstupní formát se převede na TIFF a ten se následně zpracuje podle NDK pravidel a [nastavení](#kopie-jpeg2000). Vstupní formát *není* součástí importu a do systému se *neuloží*.
+
+#### JPG small ####
+Pro konverzi lze použít nástroj [GraphicsMagick](http://www.graphicsmagick.org/download.html#download-sites).
+
+Nástroj je třeba zkompilovat pomocí GNU make:
+
+```properties
+#je možné že budou chybět některé knihovny - následující příkaz provede jejich instalaci na CentOS
+yum install libpng libjpeg libpng-devel libjpeg-devel ghostscript libtiff libtiff-devel freetype freetype-devel jasper jasper-devel -y
+
+./configure
+make install
+```
+
+Do **proarc.cfg** přidáme:
+
+```properties
+# (3.4)
+import.jpg_small_convertor.processor=conv_sjpg
+
+processor.conv_sjpg.type=gm
+processor.conv_sjpg.exec=gm
+processor.conv_sjpg.arg=convert
+processor.conv_sjpg.arg=-compress
+processor.conv_sjpg.arg=none
+```
+
+#### JPG large ####
+Pro konverzi lze použít nástroj [VIPS](http://www.vips.ecs.soton.ac.uk/index.php?title=Supported).
+
+
+```properties
+#je možné že budou chybět některé knihovny - následující příkaz provede jejich instalaci na CentOS
+yum install glib2-devel libexif-devel -y
+
+./configure
+make
+make install
+```
+
+Do **proarc.cfg** přidáme:
+
+```properties
+# (3.4)
+import.jpg_large_convertor.processor=conv_ljpg
+
+processor.conv_ljpg.type=batch_image_convert
+processor.conv_ljpg.exec=batch_image_convert
+processor.conv_ljpg.arg=tiff
+```
+
+#### JP2000 ####
+
+Pro konverzi je možné použít nástroj Kakadu - základní konfigurace je popsána [výše](#kopie-jpeg2000).
+
+Do **proarc.cfg** přidáme:
+
+```properties
+# (3.4)
+import.jp2_convertor.processor=conv_jp2
+
+processor.conv_jp2.type=kdu_expand
+processor.conv_jp2.exec=kdu_expand
 ```
 
 ## Importní profily ##
@@ -330,66 +403,4 @@ Při exportu hierarchie digitálních objektů lze nastavit přístup k daným o
 ```properties
 # default access policy used for exported object. Values: policy:private|policy:public|<empty>
 export.kramerius4.policy=policy:private
-```
-
-## Konverze vstupních obrazových dat ##
-### JPG small ###
-Pro konverzi lze použít nástroj [GraphicsMagick](http://www.graphicsmagick.org/download.html#download-sites).
-
-Nástroj je třeba zkompilovat pomocí GNU make:
-
-```properties
-#je možné že budou chybět některé knihovny - následující příkaz provede jejich instalaci na CentOS
-yum install libpng libjpeg libpng-devel libjpeg-devel ghostscript libtiff libtiff-devel freetype freetype-devel jasper jasper-devel -y
-
-./configure
-make install
-```
-
-Do **proarc.cfg** přidáme:
-
-```properties
-import.jpg_small_convertor.processor=conv_sjpg
-
-processor.conv_sjpg.type=gm
-processor.conv_sjpg.exec=gm
-processor.conv_sjpg.arg=convert
-processor.conv_sjpg.arg=-compress
-processor.conv_sjpg.arg=none
-```
-
-### JPG large ###
-Pro konverzi lze použít nástroj [VIPS](http://www.vips.ecs.soton.ac.uk/index.php?title=Supported).
-
-
-```properties
-#je možné že budou chybět některé knihovny - následující příkaz provede jejich instalaci na CentOS
-yum install glib2-devel libexif-devel -y
-
-./configure
-make
-make install
-```
-
-Do **proarc.cfg** přidáme:
-
-```properties
-import.jpg_large_convertor.processor=conv_ljpg
-
-processor.conv_ljpg.type=batch_image_convert
-processor.conv_ljpg.exec=batch_image_convert
-processor.conv_ljpg.arg=tiff
-```
-
-### JP2000 ###
-
-Pro konverzi je možné použít nástroj Kakadu - základní konfigurace je popsána [výše](#kopie-jpeg2000).
-
-Do **proarc.cfg** přidáme:
-
-```properties
-import.jp2_convertor.processor=conv_jp2
-
-processor.conv_jp2.type=kdu_expand
-processor.conv_jp2.exec=kdu_expand
 ```
