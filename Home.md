@@ -21,7 +21,7 @@ Archivační část řešení je vytvářena s ohledem na standardy pro dlouhodo
 Systém je produkčně nasazen v **Digitalizačním centru Knihovny AV ČR** a ve Studijní a vědecké knihovně v Hradci Králové .
 
 
-Koordinátorem současného vývoje je Knihovna Akademie věd ČR zastoupená ředitelem Ing. Martinem Lhotákem.
+Koordinátorem současného vývoje je Knihovna Akademie věd ČR zastoupená Ing. Martinem Lhotákem.
 
 Kontakt:
 Ing. Martin Lhoták,
