@@ -404,3 +404,7 @@ Při exportu hierarchie digitálních objektů lze nastavit přístup k daným o
 # default access policy used for exported object. Values: policy:private|policy:public|<empty>
 export.kramerius4.policy=policy:private
 ```
+
+## NDK export ##
+
+Pro tvorbu NDK balíčků je nutné doplnit hotnoty NDK_Creator a NDK_Archivist. 
