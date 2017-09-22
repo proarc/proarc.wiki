@@ -405,6 +405,13 @@ Při exportu hierarchie digitálních objektů lze nastavit přístup k daným o
 export.kramerius4.policy=policy:private
 ```
 
-## NDK export ##
+### NDK export ###
 
-Pro tvorbu NDK balíčků je nutné doplnit hotnoty NDK_Creator a NDK_Archivist. 
+Pro tvorbu NDK balíčků je nutné doplnit hotnoty NDK_Creator a NDK_Archivist.
+```properties
+#subject (person or company) that create (scan, submite)
+export.ndk.agent.creator=ABA001
+
+#subject (person or company) that own a record
+export.ndk.agent.archivist=ABA001
+```
