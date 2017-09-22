@@ -410,8 +410,8 @@ export.kramerius4.policy=policy:private
 Pro tvorbu NDK balíčků je nutné doplnit hotnoty NDK_Creator a NDK_Archivist.
 ```properties
 # A name of the subject that creates the package. The sigla recommended.
-export.ndk.agent.creator=ABA001
+export.ndk.agent.creator=
 
 # A name of the subject that owns the package. The sigla recommended.
-export.ndk.agent.archivist=ABA001
+export.ndk.agent.archivist=
 ```
