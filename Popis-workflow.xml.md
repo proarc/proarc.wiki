@@ -117,7 +117,11 @@ Příklad:
 ## Definice profilu zpracování (job)
 
 Profil zpracování je sada úkolů, které mají být zpracovány v rámci jednoho záměru. Profil je definován v rámci elementu "job". V atributu "name" je definován systémový název profilu a priorita zpracování  v atributu "priority"  (1-4). Jazykové varianty názvu a nápovědy jsou definované pomocí elementů "title" a "hint". Pomocí elementu "worker" může být nastaven implicitní pracovník. 
+
+Ze záměru je možné vytvořit objekt v úložišti. Konkrétní modely, které je možné vytvořit se definují opakovatelným elementem "model", jehož atribut "pid" určuje model.
+
 Jednotlivé kroky, resp. úkoly jsou poté popsány pomocí elementu "step", jehož  atribut "taskRef" odkazuje na typ práce (task). Pokud je atribut "optional" roven "true", jedná se o nepovinný krok, který není implicitně v záměru vytvořen, ale je nabízen jako volitelný krok v kontextovém menu. 
+
 Pomocí elementu "blocker" jsou definovány závislosti mezi kroky, resp. typy prací. V případě, že jsou předem známy hodnoty některých parametrů, je možé je nastavit pomocí elementu "setParam".
 
 Příklad:
@@ -125,6 +129,8 @@ Příklad:
 ```xml
 
 <job name="job.testJob" priority="2">
+       <model pid="model:monograph" />
+
         <worker>novakJan</worker>
         
         <title lang="cs">Testovací profil</title>
