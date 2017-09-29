@@ -129,7 +129,7 @@ Příklad:
 ```xml
 
 <job name="job.testJob" priority="2">
-       <model pid="model:monograph" />
+        <model pid="model:monograph" />
 
         <worker>novakJan</worker>
         
