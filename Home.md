@@ -1,5 +1,5 @@
 ### Novinky ###
-**Listopad17: Vydána testovací verze [ProArc 3.4](https://github.com/proarc/proarc/releases/tag/v3.4)**
+**Listopad 7: Vydána testovací verze [ProArc 3.4](https://github.com/proarc/proarc/releases/tag/v3.4)**
 
 **Květen 17: Vydána verze [ProArc 3.3](https://github.com/proarc/proarc/releases/tag/v3.3)**
 
