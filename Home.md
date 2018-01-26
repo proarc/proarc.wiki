@@ -1,5 +1,5 @@
 ### Novinky ###
-**Leden 18:  [ProArc 3.4 Gama] (pracovní označní Ovidius)
+**Leden 18:  [ProArc 3.4 Gama] (pracovní označní Ovidius)**
 
 **Listopad 17: Vydána testovací verze [ProArc 3.4](https://github.com/proarc/proarc/releases/tag/v3.4-beta)**
 
