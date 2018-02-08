@@ -14,10 +14,12 @@
     * [JPEG velké soubory](#jpg-large)
     * [JPEG2000](#jp2000)
 * [Importní profily](#importn%C3%AD-profily)
+* [Automatizace importu](#automatizace-importu)
 * [Pluginy](#pluginy)
 * [OCR](#ocr)
 * [URN:NBN](#urnnbn)
 * [Exporty](#exporty)
+
 
 # Konfigurace systému #
 
@@ -331,6 +333,67 @@ import.alto.file.suffix=.xml
 ```
 
 Pro staré tisky je nutné aktivovat také příslušný [plugin](#plugin-star%C3%A9-tisky).
+
+## Automatizace importu ##
+
+V konfiguračním souboru `proarc.cfg` je možné nastavit automatické spouštění importních procesů v určenou dobu. Konfigurace musí obsahovat definici skenerů a seznam povolených profilů pro provedení importu.
+
+V `proarc.cfg` je třeba nastavit skenery (kde **`uuid` musí odpovídat UUID již založeného skeneru** v ProArc-u), které budou v rámci automatického importu rozpoznávány.
+
+Příklad nastavení 2 skenerů:
+```properties
+job.devices=supra, atiz
+
+job.device.supra.dirname=supraScan
+job.device.supra.uuid=device:1111111
+
+job.device.atiz.dirname=atiz
+job.device.atiz.uuid=device:2222222
+```
+
+Dále je třeba specifikovat samotnou automatickou úlohu:
+
+```properties
+job.list=batch1
+
+job.batch1.type=BatchImportJob
+job.batch1.schedule=0 0 0 * * ?
+job.batch1.path=.proarc/users/autoimport
+job.batch1.profiles=default, oldprint
+```
+
+kde:
+- `type`
+
+určuje typ automatické úlohy, pro import je typ `BatchImportJob`
+- `schedule` 
+
+určuje dobu a interval spuštění úlohy (syntaxe je podobná CRON-u, pouze první pozice označuje vteřiny, nikoli minuty - viz [dokumentace](http://www.quartz-scheduler.org/documentation/quartz-2.x/tutorials/crontrigger.html))
+- `path`
+
+určuje relativní cestu importního adresáře z pracovního adresáře aplikačního serveru
+
+- `profiles`
+
+určuje seznam povolených importních profilů, **jména musí odpovídat tagům jednotlivých importních profilů** v `import.profiles`
+
+Adresářová struktura pro automatické importy vypadá následovně:
+```
+path 1. jobu
+├── dirname 1. skeneru
+│   ├── 1. položka profiles 1. jobu
+│   │   └── složka se skeny A
+│   └── 2. položka profiles 1. jobu
+└── dirname 2. skeneru
+    ├── 1. položka profiles 1. jobu
+    │   ├── složka se skeny B
+    │   ├── složka se skeny C
+    │   └── složka se skeny D
+    └── 2. položka profiles 1. jobu
+```
+
+Uživatel provádí "výběr" skeneru a importního profilu umístěním složky se skeny do výše zmíněné stromové struktury.
+(skenům je nastaven importní profil a skener podle adresářů ve kterých jsou umístěny)
 
 ## Pluginy ##
 
