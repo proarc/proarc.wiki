@@ -4,7 +4,7 @@
 
 ProArc rozšířen o podporu pravidel RDA a o propojení RDFlow s uložištěm.
 
-[Seznam](https://github.com/proarc/proarc/issues?q=label%3ARelease-3.4)
+[Seznam](https://github.com/proarc/proarc/issues?q=label%3ARelease-3.4) všech změn.
 
 # verze 3.3 ([fd6149e39492](https://github.com/proarc/proarc/tree/v3.3)) #
 
