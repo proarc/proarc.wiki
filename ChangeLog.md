@@ -1,5 +1,11 @@
 # Přehled změn #
 
+# verze 3.4 - Gama ([46f035827c32]https://github.com/proarc/proarc/tree/v3.4-gama)) #
+
+ProArc rozšířen o podporu pravidel RDA a o propojení RDFlow s uložištěm.
+
+[Seznam](https://github.com/proarc/proarc/issues?q=label%3ARelease-3.4)
+
 # verze 3.3 ([fd6149e39492](https://github.com/proarc/proarc/tree/v3.3)) #
 
 RDFlow rozšířeno o podporu periodik. Hromadné vytváření objektů v úložišti.
