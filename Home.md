@@ -1,15 +1,11 @@
 ### Novinky ###
-**Únor 12: Vydána verze [ProArc 3.5] (Validní NDK PSP balíky)
+Únor 12: Vydána verze [ProArc 3.5] (Validní NDK PSP balíky)
 
 **Únor 6: Vydána testovací verze [ProArc 3.4 Gama](https://github.com/proarc/proarc/releases/tag/v3.4-gama)**
 
 Listopad 17: Vydána testovací verze [ProArc 3.4 Beta](https://github.com/proarc/proarc/releases/tag/v3.4-beta)
 
 **Květen 17: Vydána verze [ProArc 3.3](https://github.com/proarc/proarc/releases/tag/v3.3)**
-
-Listopad 28: Vydána verze [ProArc 3.2.1](https://github.com/proarc/proarc/releases/tag/v3.2.1)
-
-Listopad 21: Vydána verze [ProArc 3.2](https://github.com/proarc/proarc/releases/tag/v3.2)
 
 ---
 
