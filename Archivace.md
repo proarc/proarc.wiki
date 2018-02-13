@@ -21,3 +21,7 @@ Adresáře obsahující data
 - **THUMBNAIL** (Img)
 
 **mets.xml** (metadatový popis objektu)
+
+
+Ukázka archivačního balíčku pro monografie:
+
