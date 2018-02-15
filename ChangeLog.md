@@ -1,6 +1,6 @@
 # Přehled změn #
 
-# verze 3.4 ([46f035827c32](https://github.com/proarc/proarc/tree/v3.4-gama)) #
+# verze 3.4 ([076af0c3d4a3](https://github.com/proarc/proarc/tree/v3.4)) #
 
 ProArc rozšířen o podporu pravidel RDA a o propojení RDFlow s uložištěm.
 
