@@ -2,8 +2,7 @@
 
 # verze 3.4.1 ([9109d32ac3e6](https://github.com/proarc/proarc/releases/tag/v3.4.1)) #
 
-[Seznam](https://github.com/proarc/proarc/issues?q=label%3ARelease-3.4.1) všech změn.
-
+[Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.4.1+is%3Aissue) všech změn.
 
 # verze 3.4 ([076af0c3d4a3](https://github.com/proarc/proarc/tree/v3.4)) #
 
