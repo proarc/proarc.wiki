@@ -1,4 +1,4 @@
-# Přehled změn #0
+# Přehled změn #
 
 # verze 3.4.2 ([c3dfbaaccc43](https://github.com/proarc/proarc/releases/tag/v3.4.2)) #
 
