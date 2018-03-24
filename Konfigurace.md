@@ -19,6 +19,7 @@
 * [OCR](#ocr)
 * [URN:NBN](#urnnbn)
 * [Exporty](#exporty)
+* [Metadata](#metadata)
 
 
 # Konfigurace systému #
