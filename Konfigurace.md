@@ -482,7 +482,7 @@ export.ndk.agent.archivist=
 ## Metadata ##
 ### Mods ###
 
-Defaultně je nastavená hodnota *<RecordInfo:DescriptionStandard>* na hodnotu *RDA*. Pokud má ale instituce zájem, je možné změnit defualtní hodnotu na hodnotu *AACR*.
+Defaultně je nastavená hodnota v elementu *<RecordInfo:DescriptionStandard>* na *RDA*. Pokud má ale instituce zájem, je možné změnit defualtní hodnotu na hodnotu *AACR*.
 ```properties
 # Default value of DescriptionStandard in element RecordInfo.
 # Supported values are aacr, rda.
