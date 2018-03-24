@@ -1,4 +1,9 @@
-# Přehled změn #
+# Přehled změn #0
+
+# verze 3.4.2 ([c3dfbaaccc43](https://github.com/proarc/proarc/releases/tag/v3.4.2)) #
+
+[Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.4.2+is%3Aissue) všech změn.
+
 
 # verze 3.4.1 ([9109d32ac3e6](https://github.com/proarc/proarc/releases/tag/v3.4.1)) #
 
