@@ -478,3 +478,13 @@ export.ndk.agent.creator=
 # A name of the subject that owns the package. The sigla recommended.
 export.ndk.agent.archivist=
 ```
+
+## Metadata ##
+### Mods ###
+
+Defaultně je nastavená hodnota *<RecordInfo:DescriptionStandard>* na hodnotu *RDA*. Pokud má ale instituce zájem, je možné změnit defualtní hodnotu na hodnotu *AACR*.
+```properties
+# Default value of DescriptionStandard in element RecordInfo.
+# Supported values are aacr, rda.
+metadata.mods.rules=rda
+```
