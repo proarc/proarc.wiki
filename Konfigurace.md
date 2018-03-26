@@ -170,6 +170,18 @@ import.image.thumbnail.maxHeight=128
 import.image.thumbnail.java.scalingMethod=${import.image.java.scalingMethod}
 ```
 
+Konverze do formátu JPEG probíhají ve výchozím nastavení interním nástrojem ProArc-u. Je možné definovat vlastní externí nástroj pro konverzi. Pro nastavení je třeba do `proarc.cfg` přidat:
+
+```properties
+import.tiff_to_jpg_convertor.processor=conv_jpg_tiff
+
+processor.conv_jpg_tiff.type=gm
+processor.conv_jpg_tiff.exec=gm
+processor.conv_jpg_tiff.arg=convert
+processor.conv_jpg_tiff.timeout=600000
+```
+(ukázka je pro nástroj GraphicsMagick, instalace je popsána  [zde](#jpg-small))
+
 ### Kopie JPEG2000 ###
 Parametry pro načtení externě připravených kopií skenu ve formátu JPEG2000 pro standard NDK.
 ```properties
