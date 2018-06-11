@@ -1,5 +1,15 @@
 # Přehled změn #
 
+# verze 3.4.4 ([7af45d47de64](https://github.com/proarc/proarc/releases/tag/v3.4.4)) #
+
+[Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.4.4+is%3Aissue) všech změn.
+
+
+# verze 3.4.3 ([7ec46c46c6a9](https://github.com/proarc/proarc/releases/tag/v3.4.3)) #
+
+[Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.4.3+is%3Aissue) všech změn.
+
+
 # verze 3.4.2 ([c3dfbaaccc43](https://github.com/proarc/proarc/releases/tag/v3.4.2)) #
 
 [Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.4.2+is%3Aissue) všech změn.
