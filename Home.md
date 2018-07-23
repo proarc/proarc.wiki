@@ -1,4 +1,6 @@
 ### Novinky ###
+Červenec 23: Vydána verze [ProArc 3.5-beta](https://github.com/proarc/proarc/releases/tag/v3.5-beta)
+
 **Červen 11: Vydána verze [ProArc 3.4.4](https://github.com/proarc/proarc/releases/tag/v3.4.4)**
 
 Únor 15: Vydána verze [ProArc 3.4](https://github.com/proarc/proarc/releases/tag/v3.4)
