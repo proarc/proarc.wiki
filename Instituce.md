@@ -9,7 +9,7 @@ Následující seznam zahrnuje organizace, které systém využívají
   * Krajská digitalizace Zlín (ICZ)
   * Moravská zemská knihovna v Brně
   * Městská knihovna v Praze
-  * INCAD - instalace poskytovaná pro projekty formou SAAS
+  * instalace poskytovaná pro projekty formou SAAS
   * ...
 
 
