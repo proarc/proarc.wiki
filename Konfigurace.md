@@ -492,6 +492,14 @@ export.ndk.agent.creator=
 export.ndk.agent.archivist=
 ```
 
+V případě selhání NDK balíčku z důvodu chybějícího URN:NBN se balíček maže, pokud nechcete, aby se mazal, musí se změnit hodnota na *false*
+
+```properties
+# Deleting package if URN:NBN is missing
+# Supported values are false, true
+export.ndk.deletePackageIfUrnNbnIsMissing=false
+```
+
 ## Metadata ##
 ### Mods - Description Standard ###
 
