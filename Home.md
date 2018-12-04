@@ -1,7 +1,6 @@
 ### Novinky ###
-**Listopad 2: Vydána verze [ProArc 3.5.1](https://github.com/proarc/proarc/releases/tag/v3.5.1)**
 
-Červenec 23: Vydána testovací verze [ProArc 3.5-beta](https://github.com/proarc/proarc/releases/tag/v3.5-beta) s podporou E-dokumentů
+**Prosinec 4: Vydána verze [ProArc 3.5.2](https://github.com/proarc/proarc/releases/tag/v3.5.2)**
 
 ---
 
