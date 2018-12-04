@@ -1,4 +1,13 @@
+
+
+
+
+
 # Přehled změn #
+
+# verze 3.5.2 ([20be90b715a3](https://github.com/proarc/proarc/releases/tag/v3.5.2)) #
+
+[Seznam](https://github.com/proarc/proarc/issues?q=is%3Aissue+label%3ARelease-3.5.2+is%3Aclosed) všech změn.
 
 # verze 3.5.1 ([a9155edcc996](https://github.com/proarc/proarc/releases/tag/v3.5.1)) #
 
