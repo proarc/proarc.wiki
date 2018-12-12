@@ -1,6 +1,6 @@
 ### Novinky ###
 
-**Prosinec 4: Vydána verze [ProArc 3.5.2](https://github.com/proarc/proarc/releases/tag/v3.5.2)**
+**Prosinec 12: Vydána verze [ProArc 3.5.3](https://github.com/proarc/proarc/releases)**
 
 ---
 
