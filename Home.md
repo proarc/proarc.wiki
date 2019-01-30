@@ -1,6 +1,6 @@
 ### Novinky ###
 
-**Leden 19: Verze [ProArc 3.5.3](https://github.com/proarc/proarc/releases)**
+**Leden 19: k testu je publikována verze [ProArc 3.5.4](https://github.com/proarc/proarc/releases)**
 
 ---
 
