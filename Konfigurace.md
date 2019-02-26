@@ -347,6 +347,15 @@ import.alto.file.suffix=.xml
 
 Pro staré tisky je nutné aktivovat také příslušný [plugin](#plugin-star%C3%A9-tisky).
 
+### Reimport Kramerius Importu ###
+Ukázka definice profilu pro import kramerius exportů. Do `proarc.cfg` přidat
+```properties
+# profile.default_kramerius_import is an ID of the default kramerius import profile
+# that is based on proarc.cfg
+profile.default_kramerius_import.label=Kramerius
+profile.default_kramerius_import.description=Kramerius  import profile
+```
+
 ## Automatizace importu ##
 
 V konfiguračním souboru `proarc.cfg` je možné nastavit automatické spouštění importních procesů v určenou dobu. Konfigurace musí obsahovat definici skenerů a seznam povolených profilů pro provedení importu.
