@@ -347,7 +347,7 @@ import.alto.file.suffix=.xml
 
 Pro staré tisky je nutné aktivovat také příslušný [plugin](#plugin-star%C3%A9-tisky).
 
-### Reimport Kramerius Importu ###
+###Reimport Kramerius Importu###
 Ukázka definice profilu pro import kramerius exportů. Do `proarc.cfg` přidat
 ```properties
 # profile.default_kramerius_import is an ID of the default kramerius import profile
