@@ -786,6 +786,10 @@ Příklad:
 
     <!-- ******************** JOB: NDK ******************************* -->
     <job name="job.ndk">
+
+        <!-- *** Model *** -->
+        <model pid="model:ndkmonographvolume"/>
+
         <!-- *** Vlastník *** -->
         
         <!-- *** Lokalizace *** -->
