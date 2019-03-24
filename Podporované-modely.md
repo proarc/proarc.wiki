@@ -1,0 +1,1 @@
+Mezi podporované modely patří:
