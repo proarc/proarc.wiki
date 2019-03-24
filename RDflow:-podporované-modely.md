@@ -2,9 +2,13 @@
 
 ## NDK Monografie
 Vícesvazková monografie: `model:ndkmonographtitle`
+
 Svazek monografie: `model:ndkmonographvolume`
+
 Příloha monografie: `model:ndkmonographsupplement`
+
 Mapa: `model:ndkmap`
+
 Notový zápis: `model:ndksheetmusic`
 Článek: `model:ndkarticle`
 Kapitola: `model:ndkchapter`
