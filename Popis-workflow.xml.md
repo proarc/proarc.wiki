@@ -720,6 +720,10 @@ Příklad:
 
     <!-- ******************** JOB: KNAVStareTisky ******************************* -->
     <job name="job.KNAVstareTisky" priority="2">
+
+        <!-- *** Vytvarene modely *** -->
+        <model pid="model:oldprintvolume" />
+
         <!-- *** Vlastník *** -->
         
         <!-- *** Lokalizace *** -->
@@ -805,6 +809,10 @@ Příklad:
 
     <!-- ******************** JOB: KNAV Monografie ******************************* -->
     <job name="KNAVMonografie">
+
+        <!-- *** Vytvarene modely *** -->
+        <model pid="model:oldprintvolume" />
+
         <!-- *** Lokalizace *** -->
         <title lang="cs">KNAV monografie</title>
         <title lang="en">KNAV Monograph</title>
@@ -872,6 +880,11 @@ Příklad:
 
     <!-- ******************** JOB: Hradec - monografie ******************************* -->
     <job name="job.Hradec.monografie" priority="2">
+
+        <!-- *** Vytvarene modely *** -->
+        <model pid="model:ndkmonographvolume" />
+        <model pid="model:oldprintvolume" />
+
         <!-- *** Vlastník *** -->
         
         <!-- *** Lokalizace *** -->
