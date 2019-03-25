@@ -9,13 +9,14 @@
 
 **Stručný popis:**
 
-ProArc je systém pro produkci digitálních dokumentů a jejich archivaci založený na Fedora Commons repository. Využití stejného produkčního a archivačního nástroje pomůže rozšířit interoperabilitu a sdílení dat mezi jednotlivými digitalizačními projekty. ProArc umožní rychlou částečně automatizovanou produkci digitálních dokumentů zahrnující popisná, strukturální a archivační metadata i OCR.
+ProArc je systém pro produkci digitálních dokumentů a jejich archivaci. 
+Využití stejného produkčního a archivačního nástroje pomůže rozšířit interoperabilitu a sdílení dat mezi jednotlivými digitalizačními projekty. ProArc umožní rychlou částečně automatizovanou produkci digitálních dokumentů zahrnující popisná, strukturální a archivační metadata i OCR/ALTO.
 
-ProArc produkuje data kompatibilní se systémem **Kramerius** a podporuje standardy Národní knihovny ČR pro digitalizaci http://www.ndk.cz/standardy-digitalizace/metadata.
+ProArc produkuje data kompatibilní se systémem **Kramerius** a podporuje publikované standardy Národní knihovny ČR pro digitalizaci http://www.ndk.cz/standardy-digitalizace/metadata.
 
 Archivační část řešení je vytvářena s ohledem na standardy pro dlouhodobou archivaci. Bude implementován OAIS model a archivační ISO standardy.
 
-Systém je produkčně nasazen v **Digitalizačním centru Knihovny AV ČR** a ve Studijní a vědecké knihovně v Hradci Králové .
+Systém je produkčně nasazen v **Digitalizačním centru Knihovny AV ČR**, v Moravské zemské knihovně, ve Studijní a vědecké knihovně v Hradci Králové, v Městské knihovně v Praze, Národním Muzeu a dalších institucích .
 
 
 Koordinátorem současného vývoje je Knihovna Akademie věd ČR zastoupená Ing. Martinem Lhotákem.
@@ -43,8 +44,8 @@ Financování vývoje je na roky 2012 - 2015 zajištěno díky projektu "Česká
   * Umožňuje editaci metadat.
   * Podporuje dávkové/hromadné úpravy.
   * Umožňuje vytváření zcela nových objektů.
-  * Podporuje přebírání dat z externích systémů (Aleph/RDCZ).
-  * Fedora objekt integruje metadata a digitalni obsah (sken, …)
+  * Podporuje přebírání dat z externích systémů (Aleph/RDCZ/...).
+  * Fedora objekt integruje metadata a digitalni obsah
   * Generuje UUID.
   * Umožňuje vyhledávání v metadatech.
   * Umožňuje rozšíření o dalších datové modely.
@@ -53,7 +54,7 @@ Financování vývoje je na roky 2012 - 2015 zajištěno díky projektu "Česká
 **Technologie**
 
   * open source code
-  * Fedora Commons repository
+  * Fedora Commons repository / Akubra
   * Java
   * PostgreSQL
 
