@@ -32,11 +32,11 @@ Mailová skupina: https://groups.google.com/d/forum/proarc-users
 
 **Financování:**
 
-Financování vývoje je na roky 2012 - 2015 zajištěno díky projektu "Česká digitální knihovna a nástroje pro zajištění komplexních digitalizačních procesů" - DF12P01OVV002 z Programu aplikovaného výzkumu a vývoje národní a kulturní identity (NAKI) Ministerstva kultury ČR
+Financování vývoje je průběžně hrazeno zejména díky podpoře z dotačních programů Ministerstva kultury ČR NAKI a VISK.
 
 
 **ProArc je systém pro**
-  * vznik a editaci záznamů kompatibilních se standardy Národní digitální knihovny a s digitální knihovnou v systému Kramerius 4
+  * vznik a editaci záznamů kompatibilních se standardy Národní digitální knihovny a s digitální knihovnou v systému Kramerius
   * vytváření a archivaci záznamů a digitálních objektů
 
 **Funkcionalita systému:**
