@@ -1,6 +1,7 @@
 ### Novinky ###
 
-**Březen 24: Publikována verze [ProArc 3.5.7](https://github.com/proarc/proarc/releases/tag/v3.5.7)**
+**Duben 17: Publikována verze [ProArc 3.5.8](https://github.com/proarc/proarc/releases/tag/v3.5.8)**
+Obsahuje Autority a další opravy.
 
 ---
 
