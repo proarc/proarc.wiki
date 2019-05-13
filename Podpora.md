@@ -1,15 +1,16 @@
 # Podpora systému ProArc #
-Systém ProArc je opensource řešení. SW podporu poskytuje vývojový tým. Pro garantované termíny musí mít instituce uzavřenu samostatnou smlouvu o podpoře.
+Systém ProArc je opensource řešení. SW podporu poskytuje vývojový tým, zahrnujícího jak uživatele, tak vývojový tým. Pro garantované termíny musí mít instituce uzavřenu samostatnou smlouvu o podpoře.
 
 # Instalace ProArc #
 Instalační postup a konfigurace jsou popsány na Wiki.
 
-Službu instalace lze také objednat u společnosti INCAD, která zajišťuje vývoj systému ProArc a K4 http://www.incad.cz
+Službu instalace lze také objednat u dodavatele, který zajišťuje vývoj systému ProArc a systému Krameriua
 Rozsah standardní instalace a nakonfigurování systému jsou 2-3 člověkodny.
 Správa a dohled systému může být zajištěna na základě individuální smlouvy.
 
 # Hlášení a opravy chyb #
-Hlášení o chybách a požadavky na novou funkcionalitu zadávejte pomocí Issue.
+Hlášení o chybách a požadavky na novou funkcionalitu zadávejte pomocí Issue na Github. Do 3 pracovních dnů by mělo býtIssue zařazeno/odpovězeno.
+Urgentní záležitosti pošlete na proarcusers email, případně telefonicky.
 Prosíme o stručnost, věcnost a správné zařazení.
 
 Typ
@@ -43,5 +44,4 @@ Při práci s digitalizovanými dokumenty mohou vyplynout problémy k řešení,
 V takovém případě nejsou testování dat a případné opravy dat předmětem podpory systému ProArc.
 
 # Vývojové práce #
-Úkoly pro dané období domlouvá realizační tým projektu ČDK. V případě specifického požadavku, lze podmínky vývoje dohodnout individuálně.
-Přejímání kódu třetí strany, podléhá schválení zařazení funkcinality realizační skupinou a revizi kódu programátory.
+Úkoly pro dané období domlouvá realizační tým projektu. V případě specifického požadavku, lze podmínky vývoje dohodnout individuálně. Přejímání kódu třetí strany, podléhá schválení zařazení funkcinality realizační skupinou a revizi kódu programátory.
