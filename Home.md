@@ -1,23 +1,18 @@
 ### Novinky ###
 
-**Duben 17: Publikována verze [ProArc 3.5.8](https://github.com/proarc/proarc/releases/tag/v3.5.8)**
-Obsahuje Autority a další opravy.
-
+**Květen 24: Publikována verze [ProArc 3.5.9](https://github.com/proarc/proarc/releases/tag/v3.5.9)**
 ---
-
 
 ## ProArc - produkční a archivační systém ##
 
 **Stručný popis:**
-
 ProArc je systém pro produkci digitálních dokumentů a jejich archivaci. 
 Využití stejného produkčního a archivačního nástroje pomůže rozšířit interoperabilitu a sdílení dat mezi jednotlivými digitalizačními projekty. ProArc umožní rychlou částečně automatizovanou produkci digitálních dokumentů zahrnující popisná, strukturální a archivační metadata i OCR/ALTO.
 
 ProArc produkuje data kompatibilní se systémem **Kramerius** a podporuje publikované standardy Národní knihovny ČR pro digitalizaci http://www.ndk.cz/standardy-digitalizace/metadata.
 
-Archivační část řešení je vytvářena s ohledem na standardy pro dlouhodobou archivaci. Bude implementován OAIS model a archivační ISO standardy.
-
-Systém je produkčně nasazen v **Digitalizačním centru Knihovny AV ČR**, v Moravské zemské knihovně, ve Studijní a vědecké knihovně v Hradci Králové, v Městské knihovně v Praze, Národním Muzeu a dalších institucích .
+Archivační část řešení je vytvářena s ohledem na standardy pro dlouhodobou archivaci. 
+Systém je produkčně nasazen v **Digitalizačním centru Knihovny AV ČR**, v Moravské zemské knihovně, ve Studijní a vědecké knihovně v Hradci Králové, v Městské knihovně v Praze, Národním Muzeu a dalších institucích.
 
 
 Koordinátorem současného vývoje je Knihovna Akademie věd ČR zastoupená Ing. Martinem Lhotákem.
@@ -31,7 +26,6 @@ lhotak@knav.cz
 Mailová skupina: https://groups.google.com/d/forum/proarc-users
 
 **Financování:**
-
 Financování vývoje je průběžně hrazeno zejména díky podpoře z dotačních programů Ministerstva kultury ČR NAKI a VISK.
 
 
@@ -55,7 +49,7 @@ Financování vývoje je průběžně hrazeno zejména díky podpoře z dotačn�
 **Technologie**
 
   * open source code
-  * Fedora Commons repository / Akubra
+  * Fedora Commons repository >> Akubra
   * Java
   * PostgreSQL
 
