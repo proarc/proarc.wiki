@@ -7,7 +7,7 @@
 
 # verze 3.5.10 ([bdf52bfa4cd8](https://github.com/proarc/proarc/releases/tag/v3.5.10)) #
 
-[Seznam](https://github.com/proarc/proarc/issues?q=is%3Aissue+label%3ARelease-3.5.10+is%3Aclosed) všech změn.
+[Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.5.10+is%3Aclosed) všech změn.
 
 # verze 3.5.7 ([bdf52bfa4cd8](https://github.com/proarc/proarc/releases/tag/v3.5.7)) #
 
