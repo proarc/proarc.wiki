@@ -4,7 +4,7 @@
 
 
 # Přehled změn #
-# verze 3.5.13 ([0374707624e1](https://github.com/proarc/proarc/releases/tag/v3.5.13)) #
+# verze 3.5.13 ([cc0d58463375cc](https://github.com/proarc/proarc/releases/tag/v3.5.13)) #
 
 [Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.5.13+is%3Aclosed) všech změn.
 
