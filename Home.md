@@ -1,8 +1,6 @@
 ### Novinky ###
 Říjen 22: Publikována verze [ProArc 3.5.13](https://github.com/proarc/proarc/releases/tag/v3.5.13)
 
-Říjen 6: Publikována verze [ProArc 3.5.12](https://github.com/proarc/proarc/releases/tag/v3.5.12)
-
 
 ## ProArc - produkční a archivační systém ##
 
