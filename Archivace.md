@@ -5,7 +5,7 @@ NDK. Vazby mezi objekty jsou popsány v sekci mets:structMap.
 
 V případě více objektů v exportu představují podadresáře NDK balíčky (např. u periodika jednotlivá čísla vydání). Každému odpovídá tato adresářová struktura. 
 
-**proarc_expor_status.log** - xml soubor s informacemi o průběhu archivace
+**proarc_export_status.log** - xml soubor s informacemi o průběhu archivace
 
 Adresáře obsahující data
 - **ALTO** (METS ALTO soubory)
