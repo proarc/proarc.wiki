@@ -10,12 +10,15 @@ V případě více objektů v exportu představují podadresáře NDK balíčky 
 Adresáře obsahující data
 - **ALTO** (METS ALTO soubory)
 - **AUDIT** (Historie změn)
+- **DESCRIPTION** (MIX)
 - **FOXML** (Kopie FOXML z úložiště Fedora)
 - **FULL** (Img)
 - **NDK_ARCHIVAL** (Img)
+- **NDK_ARCHIVAL_MIX** 
 - **NDK_USER** (Img)
 - **PREVIEW** (Img)
 - **RAW** (Img -  původní skeny)
+- **RAW_MIX**
 - **RELS-EXT** (popis vazeb RDF)
 - **TEXT_OCR** (Txt)
 - **THUMBNAIL** (Img)
