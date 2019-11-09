@@ -482,21 +482,35 @@ import.text_ocr.file.charset=UTF-8
 
 Pro tvorbu NDK balíčků je nutné získávat identifikátory URN:NBN. Identifikátory přiděluje služba [CZIDLO](https://resolver.nkp.cz), kde se producent balíčků zaregistruje.
 ```properties
-# (2.0) Čárkou oddělený seznam profilů. Zatím se využívá jen první.
-urnnbn.resolvers=knav
+# (2.0) Čárkou oddělený seznam profilů.
+urnnbn.resolvers=knav, knav-test
 
 # (2.0) ID registrátora
 urnnbn.resolver.knav.registrar=aba007
 # (2.0) Nepovinné ID archivátora.
 urnnbn.resolver.knav.archiver=18
 # (2.0) Uživatelský popis profilu.
-urnnbn.resolver.knav.title=KNAV Test
+urnnbn.resolver.knav.title=KNAV
 # (2.0) URL kde běží služba resolveru.
 urnnbn.resolver.knav.url=https://resolver-test.nkp.cz/api/v3
 # (2.0) Uživatelské jméno pro přihlášení k resolveru.
 urnnbn.resolver.knav.user=<username>
 # (2.0) Heslo pro přihlášení k resolveru.
 urnnbn.resolver.knav.passwd=***
+
+# (2.0) ID registrátora
+urnnbn.resolver.knav-test.registrar=aba007
+# (2.0) Nepovinné ID archivátora.
+urnnbn.resolver.knav-test.archiver=18
+# (2.0) Uživatelský popis profilu.
+urnnbn.resolver.knav-test.title=KNAV Test
+# (2.0) URL kde běží služba resolveru.
+urnnbn.resolver.knav-test.url=https://resolver-test.nkp.cz/api/v3
+# (2.0) Uživatelské jméno pro přihlášení k resolveru.
+urnnbn.resolver.knav-test.user=<username>
+# (2.0) Heslo pro přihlášení k resolveru.
+urnnbn.resolver.knav-test.passwd=***
+
 ```
 
 ## Exporty ##
