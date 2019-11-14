@@ -380,11 +380,11 @@ A mezi `import.profiles` je nutné doplnit příslušnou hodnotu `default_kramer
 Ukázka definice profilu pro import yvukových dokumentů. Do `proarc.cfg` přidat
 ```properties
 profile.soundrecording_import.label=Zvukove nahravky
-profile.soundrecording_import.description= Profil pro zvukové dokumenty. Požaduje NDK_ARCHIVAL a NDK_USER.
+profile.soundrecording_import.description= Profil pro zvukové dokumenty.
 profile.soundrecording_import.file=profile.soundrecording.cfg
 ```
 
-V souboru `profile.soundrecording.cfg` je komletní definice nového importu. Ukázka tohoto dokumentu je přebrána z Národního Muzea.
+V souboru `profile.soundrecording.cfg` je komletní definice nového importu. Ukázka tohoto dokumentu je přebrána z Národního Muzea. 
 ```
 import.requiredDatastreamId=NDK_AUDIO_ARCHIVAL, NDK_AUDIO_USER
 import.ndkaudiopage.modelId=model:ndkaudiopage
@@ -397,6 +397,39 @@ import.alto.file.suffix=.xml
 import.alto.file.version=3.0
 import.text_ocr.file.suffix=.txt
 import.create.models_hierarchy=true
+```
+Pokud chcete vztvářet usercopy (.uc.jp2) a mastercopy (.mc.jp2) až v ProArcu, je nutné do souboru `profile.soundrecording.cfg` definovat parametry pro kakadu, obdobně jako to je v souboru `proarc.cfg`
+
+U zvukových dokumentů je možné využít funkcionality automatického vytváření hierarchie objektů. Pro její aktivaci se musí do souboru `profile.soundrecording.cfg` přidat řádka import.create.models_hierarchy=true (defualtně je hodnota false).
+
+####Automatická struktura####
+Automaticky vytvořená hierarchie se zakládá na pojmenování souborů. Automatická hierarchie funguje pouze u wav a mp3 souborů. Pro vytvoření je nutné, aby soubor obsahoval číselný kód (například 01-02-03), který je těsně před příponou souboru. 
+
+Číselný kód pro 01-02-03.wav znamená 01 = číslo desky, 02 = číslo skladby, 03 = část skladby. Číselný kód musí obsahovat 6 číslic oddělených pomlčkou vždy po dvou znacích.
+
+Soubory
+```
+01-01-01.wav
+01-01-02.wav
+01-02-01.wav
+01-02-02.wav
+01-02-03.wav
+```
+Vytvoří následující strukturu:
+```
+Zvukový dokument (na který se struktura napojuje)
+├── Skladba 01
+│   ├── Část skladby 01
+│   │   └── Zvuková nahrávka
+│   └── Část skladby 02
+│       └── Zvuková nahrávka
+└── Skladba 02
+    ├── Část skladby 01
+    │   └── Zvuková nahrávka
+    ├── Část skladby 02
+    │   └── Zvuková nahrávka
+    └── Část skladby 03
+        └── Zvuková nahrávka
 ```
 
 ## Automatizace importu ##
