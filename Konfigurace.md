@@ -14,7 +14,7 @@
     * [JPEG velké soubory](#jpg-large)
     * [JPEG2000](#jp2000)
 * [Importní profily](#importn%C3%AD-profily)
-  * [Zvuk import](#kramerius-reimport)
+  * [Zvuk import](#zvuk-import)
   * [Kramerius reimport](#kramerius-reimport)
 * [Automatizace importu](#automatizace-importu)
 * [Pluginy](#pluginy)
@@ -398,11 +398,11 @@ import.alto.file.version=3.0
 import.text_ocr.file.suffix=.txt
 import.create.models_hierarchy=true
 ```
-Pokud chcete vztvářet usercopy (.uc.jp2) a mastercopy (.mc.jp2) až v ProArcu, je nutné do souboru `profile.soundrecording.cfg` definovat parametry pro kakadu, obdobně jako to je v souboru `proarc.cfg`
+Pokud chcete vytvářet usercopy (.uc.jp2) a mastercopy (.mc.jp2) až v ProArcu, je nutné do souboru `profile.soundrecording.cfg` definovat parametry pro kakadu, obdobně jako to je v souboru `proarc.cfg`
 
 U zvukových dokumentů je možné využít funkcionality automatického vytváření hierarchie objektů. Pro její aktivaci se musí do souboru `profile.soundrecording.cfg` přidat řádka import.create.models_hierarchy=true (defualtně je hodnota false).
 
-####Automatická struktura####
+#### Automatická struktura ####
 Automaticky vytvořená hierarchie se zakládá na pojmenování souborů. Automatická hierarchie funguje pouze u wav a mp3 souborů. Pro vytvoření je nutné, aby soubor obsahoval číselný kód (například 01-02-03), který je těsně před příponou souboru. 
 
 Číselný kód pro 01-02-03.wav znamená 01 = číslo desky, 02 = číslo skladby, 03 = část skladby. Číselný kód musí obsahovat 6 číslic oddělených pomlčkou vždy po dvou znacích.
