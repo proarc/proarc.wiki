@@ -463,6 +463,9 @@ Plugin s id `bdm` je určen pro zpracování born-digital materiálů.
 ### Plugin DESA ###
 Pluginy s id `desa-der` a `desa-des` aktivují podporu dokumentů určených pro úložiště DESA.
 
+### Plugin SoundRecording ###
+Pluginy s id `soundrecording_import` je určen pro zpracování zvukových dokumentů.
+
 ## OCR ##
 
 Při importu skenů lze k nově vytvářeným digitálním objektům přiřadit předem připravené OCR jako neformátovaný text nebo [ALTO](http://www.loc.gov/alto). Pro správné spárování skenu a OCR je potřeba dodržet formát `<název_skenu>.tif` a `<název_skenu>.<ocr_koncovka>`, kde koncovka OCR je konfigurovatelná.
