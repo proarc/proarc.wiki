@@ -15,6 +15,7 @@
     * [JPEG2000](#jp2000)
 * [Importní profily](#importn%C3%AD-profily)
   * [Zvuk import](#zvuk-import)
+    * [Automatická struktura](#Automatická-struktura)
   * [Kramerius reimport](#kramerius-reimport)
 * [Automatizace importu](#automatizace-importu)
 * [Pluginy](#pluginy)
