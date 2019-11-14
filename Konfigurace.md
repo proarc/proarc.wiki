@@ -375,6 +375,30 @@ profile.ndk_periodical_kramerius_import.description= Profil pro Kramerius NDK Pe
 
 A mezi `import.profiles` je nutné doplnit příslušnou hodnotu `default_kramerius_import, ndk_monograph_kramerius_import, ndk_periodical_kramerius_import`
 
+
+### Zvuk import ###
+Ukázka definice profilu pro import yvukových dokumentů. Do `proarc.cfg` přidat
+```properties
+profile.soundrecording_import.label=Zvukove nahravky
+profile.soundrecording_import.description= Profil pro zvukové dokumenty. Požaduje NDK_ARCHIVAL a NDK_USER.
+profile.soundrecording_import.file=profile.soundrecording.cfg
+```
+
+V souboru `profile.soundrecording.cfg` je komletní definice nového importu. Ukázka tohoto dokumentu je přebrána z Národního Muzea.
+```
+import.requiredDatastreamId=NDK_AUDIO_ARCHIVAL, NDK_AUDIO_USER
+import.ndkaudiopage.modelId=model:ndkaudiopage
+import.page.modelId=model:page
+import.ndk_audio_archival.file.suffix=.wav
+import.ndk_audio_user.file.suffix=.mp3
+import.ndk_archival.file.suffix=.mc.jp2
+import.ndk_user.file.suffix=.uc.jp2
+import.alto.file.suffix=.xml
+import.alto.file.version=3.0
+import.text_ocr.file.suffix=.txt
+import.create.models_hierarchy=true
+```
+
 ## Automatizace importu ##
 
 V konfiguračním souboru `proarc.cfg` je možné nastavit automatické spouštění importních procesů v určenou dobu. Konfigurace musí obsahovat definici skenerů a seznam povolených profilů pro provedení importu.
