@@ -463,8 +463,8 @@ Plugin s id `bdm` je určen pro zpracování born-digital materiálů.
 ### Plugin DESA ###
 Pluginy s id `desa-der` a `desa-des` aktivují podporu dokumentů určených pro úložiště DESA.
 
-### Plugin SoundRecording ###
-Pluginy s id `soundrecording_import` je určen pro zpracování zvukových dokumentů.
+### Plugin ndkAudio ###
+Pluginy s id `ndkAudio` je určen pro zpracování zvukových dokumentů.
 
 ## OCR ##
 
