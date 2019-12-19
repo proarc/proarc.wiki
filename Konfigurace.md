@@ -222,7 +222,7 @@ processor.kdu_ac.arg=Corder\=RPCL
 processor.kdu_ac.arg=Stiles\={4096\,4096}
 processor.kdu_ac.arg=Cprecincts\={256\,256}\,{256\,256}\,{128\,128}
 processor.kdu_ac.arg=ORGtparts\=R
-processor.kdu_ac.arg=Creversible\=no
+processor.kdu_ac.arg=Creversible\=yes
 processor.kdu_ac.arg=Clayers\=1
 processor.kdu_ac.arg=Clevels\=5
 processor.kdu_ac.arg=Cmodes\={BYPASS}
