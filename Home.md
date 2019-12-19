@@ -1,5 +1,5 @@
 ### Pozor změna konfigurace ###
-Změnila se konfigurace Kakadu - nová hodnota pro element 'processor.kdu_ac.arg=Creversible\=' na hodnotu 'yes'
+Změnila se konfigurace Kakadu - nová hodnota pro element ```processor.kdu_ac.arg=Creversible\=``` na hodnotu ```yes```
 
 
 
