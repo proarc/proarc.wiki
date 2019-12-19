@@ -1,3 +1,8 @@
+### Pozor změna konfigurace ###
+Změnila se konfigurace Kakadu - nová hodnota pro element 'processor.kdu_ac.arg=Creversible\=' na hodnotu 'yes'
+
+
+
 ### Novinky ###
 Říjen 22: Publikována verze [ProArc 3.5.13](https://github.com/proarc/proarc/releases/tag/v3.5.13)
 
