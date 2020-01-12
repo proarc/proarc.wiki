@@ -14,7 +14,7 @@
     * [JPEG velké soubory](#jpg-large)
     * [JPEG2000](#jp2000)
 * [Importní profily](#importn%C3%AD-profily)
-  * [Staré tisky](#zvuk-import)
+  * [Staré tisky](#staré-tisky)
   * [Zvuk import](#zvuk-import)
     * [Automatická struktura](#Automatická-struktura)
   * [Kramerius reimport](#kramerius-reimport)
