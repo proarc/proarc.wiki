@@ -139,6 +139,12 @@ catalog.oai.fields=id
 # (2.1) název pole zobrazený uživateli
 catalog.oai.field.id.title=Identifikátor
 ```
+#Import#
+K nastavení importů je nutné nastavit import skenů a importní profily. Kromě toho, je možné nastavit několik dalších věcí.
+
+Po úspěšném importu je možné nastavit, aby se automaticky mazala složka proarc_import. Toho se docílí tím, že se do konfiguračního souboru jednotlivých importních profilů přidá položka 
+```import.delete_package=true```
+Defaultní hodnota je na false, tedy se složky nesmažou.
 
 ## Import skenů ##
 Import v základním nastavení předpokládá skeny ve formátu TIFF. Z těchto skenů se vytváří kopie, jejichž parametry lze nastavit v následujících odstavcích.
