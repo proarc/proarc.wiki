@@ -14,6 +14,7 @@
     * [JPEG velké soubory](#jpg-large)
     * [JPEG2000](#jp2000)
 * [Importní profily](#importn%C3%AD-profily)
+  * [Staré tisky](#zvuk-import)
   * [Zvuk import](#zvuk-import)
     * [Automatická struktura](#Automatická-struktura)
   * [Kramerius reimport](#kramerius-reimport)
@@ -329,7 +330,7 @@ profile.name.file=profile-name.cfg
 ```
 Definice ostatních profilů jsou uloženy v samostatných souborech.
 
-### Ukázka profilu ###
+### Staré tisky ###
 Ukázka definice profilu pro staré tisky. Do `proarc.cfg` přidat
 ```properties
 import.profiles=profile.default, profile.oldprint
@@ -349,33 +350,6 @@ import.alto.file.suffix=.xml
 ```
 
 Pro staré tisky je nutné aktivovat také příslušný [plugin](#plugin-star%C3%A9-tisky).
-
-### Kramerius reimport ###
-Ukázka definice profilu pro import kramerius exportů. Do `proarc.cfg` přidat
-Pro import modelů K4:
-```properties
-# profile.default_kramerius_import is an ID of the default kramerius import profile
-# that is based on proarc.cfg
-profile.default_kramerius_import.label=Kramerius
-profile.default_kramerius_import.description=Kramerius  import profile
-```
-Pro import modelů NDK monografie:
-```properties
-# profile.ndk_monograph_kramerius_import is an ID of the NDK monografie import profile
-# that is based on proarc.cfg
-profile.ndk_monograph_kramerius_import.label=Kramerius NDK Monografie
-profile.ndk_monograph_kramerius_import.description= Profil pro Kramerius NDK Monografii
-```
-Pro import modelů NDK Periodika:
-```properties
-# profile.ndk_periodical_kramerius_import is an ID of the NDK Periodikum import profile
-# that is based on proarc.cfg
-profile.ndk_periodical_kramerius_import.label=Kramerius NDK Periodikum
-profile.ndk_periodical_kramerius_import.description= Profil pro Kramerius NDK Periodikum
-```
-
-A mezi `import.profiles` je nutné doplnit příslušnou hodnotu `default_kramerius_import, ndk_monograph_kramerius_import, ndk_periodical_kramerius_import`
-
 
 ### Zvuk import ###
 Ukázka definice profilu pro import yvukových dokumentů. Do `proarc.cfg` přidat
@@ -434,6 +408,34 @@ Zvukový dokument (na který se struktura napojuje)
     └── Část skladby 03
         └── Zvuková nahrávka
 ```
+
+
+### Kramerius reimport ###
+Ukázka definice profilu pro import kramerius exportů. Do `proarc.cfg` přidat
+Pro import modelů K4:
+```properties
+# profile.default_kramerius_import is an ID of the default kramerius import profile
+# that is based on proarc.cfg
+profile.default_kramerius_import.label=Kramerius
+profile.default_kramerius_import.description=Kramerius  import profile
+```
+Pro import modelů NDK monografie:
+```properties
+# profile.ndk_monograph_kramerius_import is an ID of the NDK monografie import profile
+# that is based on proarc.cfg
+profile.ndk_monograph_kramerius_import.label=Kramerius NDK Monografie
+profile.ndk_monograph_kramerius_import.description= Profil pro Kramerius NDK Monografii
+```
+Pro import modelů NDK Periodika:
+```properties
+# profile.ndk_periodical_kramerius_import is an ID of the NDK Periodikum import profile
+# that is based on proarc.cfg
+profile.ndk_periodical_kramerius_import.label=Kramerius NDK Periodikum
+profile.ndk_periodical_kramerius_import.description= Profil pro Kramerius NDK Periodikum
+```
+
+A mezi `import.profiles` je nutné doplnit příslušnou hodnotu `default_kramerius_import, ndk_monograph_kramerius_import, ndk_periodical_kramerius_import`
+
 
 ## Automatizace importu ##
 
