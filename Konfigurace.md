@@ -139,7 +139,7 @@ catalog.oai.fields=id
 # (2.1) název pole zobrazený uživateli
 catalog.oai.field.id.title=Identifikátor
 ```
-#Import#
+# Import #
 K nastavení importů je nutné nastavit import skenů a importní profily. Kromě toho, je možné nastavit několik dalších věcí.
 
 Po úspěšném importu je možné nastavit, aby se automaticky mazala složka proarc_import. Toho se docílí tím, že se do konfiguračního souboru jednotlivých importních profilů přidá položka 
