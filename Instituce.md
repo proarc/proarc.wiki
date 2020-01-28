@@ -1,4 +1,4 @@
-# Přehled #
+# Přehled instalací#
 
 Následující seznam zahrnuje organizace, které systém využívají
 
@@ -8,7 +8,12 @@ Následující seznam zahrnuje organizace, které systém využívají
   * Krajská digitalizace Zlín (ICZ)
   * Moravská zemská knihovna v Brně
   * Městská knihovna v Praze
-  * instalace poskytovaná pro projekty formou SAAS
+  * Nakladatelství Silvarium
+  * Knihovna Českého Rozhlasu
+  * Národní Muzeum
+  * Národní pedagogické muzeum a knihovna J. A. Komenského
+
+  * Instalace poskytovaná pro projekty formou SAAS (archlife)
   * ...
 
 
