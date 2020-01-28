@@ -1,4 +1,4 @@
-# Přehled instalací#
+# Přehled instalací #
 
 Následující seznam zahrnuje organizace, které systém využívají
 
@@ -8,8 +8,9 @@ Následující seznam zahrnuje organizace, které systém využívají
   * Krajská digitalizace Zlín (ICZ)
   * Moravská zemská knihovna v Brně
   * Městská knihovna v Praze
+  * Univerzita Karlova
   * Nakladatelství Silvarium
-  * Knihovna Českého Rozhlasu
+  * Český Rozhlas - Knihovna
   * Národní Muzeum
   * Národní pedagogické muzeum a knihovna J. A. Komenského
 
