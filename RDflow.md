@@ -1,3 +1,6 @@
+28.1.2020 : Komponenta bude doplňována o chybějící funkcionalitu. K testování bude v únorovém buildu.
+
+
 RDflow je součástí systému ProArc. 
 Jeho využití je volitelné. Záleží na rozhodnutí každého digitalizačního pracoviště, zda má zájem tento modul používat.
 RDFlow je pracovní prostředí určené pro sledování průběhu digitalizace. Umožňuje nejen sledování všech naplánových prací na jednotlivých předlohách určených k digitalizaci, ale i jednotlivých probíhajících prací napříč všemi předlohami.
