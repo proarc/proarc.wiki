@@ -4,6 +4,16 @@
 
 
 # Přehled změn #
+# verze 3.5.15 ([0bf91652094ab](https://github.com/proarc/proarc/releases/tag/v3.5.15)) #
+
+[Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.5.15) všech změn.
+
+
+# verze 3.5.14 ([0bf91652094ab](https://github.com/proarc/proarc/releases/tag/v3.5.14)) #
+
+[Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.5.14) všech změn.
+
+
 # verze 3.5.13 ([cc0d58463375cc](https://github.com/proarc/proarc/releases/tag/v3.5.13)) #
 
 [Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.5.13+is%3Aclosed) všech změn.
