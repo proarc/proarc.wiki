@@ -32,6 +32,8 @@ Mailová skupina: https://groups.google.com/d/forum/proarc-users
 **Financování:**
 Financování vývoje je průběžně hrazeno zejména díky podpoře z dotačních programů Ministerstva kultury ČR NAKI a VISK.
 
+**Zapojení:**
+V případě, že bude mít některá organizace zájem o rozšíření ProArcu/Krameria a začlenění nové funkcionality do hlavní vývojové větve systému,  musí se specifikací zadání souhlasit vývojový tým.  
 
 **ProArc je systém pro**
   * vznik a editaci záznamů kompatibilních se standardy Národní digitální knihovny a s digitální knihovnou v systému Kramerius
