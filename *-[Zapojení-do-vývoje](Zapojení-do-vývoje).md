@@ -1,1 +1,0 @@
-Zapojení do vývoje
