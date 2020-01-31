@@ -8,4 +8,3 @@
 * [Pracovní materiály](PracovniMaterialy)
 * [Instituce a projekty využívající ProArc](Instituce)
 * [Podpora pro uživatele](Podpora)
-* [Zapojení do vývoje](Zapojení do vývoje)
