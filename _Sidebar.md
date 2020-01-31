@@ -7,5 +7,4 @@
 * [Přehled změn](ChangeLog)
 * [Pracovní materiály](PracovniMaterialy)
 * [Instituce a projekty využívající ProArc](Instituce)
-* [Zapojení do vývoje](Zapojení do vývoje)
 * [Podpora pro uživatele](Podpora)
