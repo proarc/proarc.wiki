@@ -623,3 +623,23 @@ Defaultně je nastavená hodnota v elementu *<RecordInfo:DescriptionStandard>* n
 # Supported values are aacr, rda.
 metadata.mods.rules=rda
 ```
+
+
+## Workflow ##
+### Material - cesty ###
+
+K nastavení defaultních cest materiálů složí následující property:
+## (3.5.18) Konfigurace pro cesty materialu ve workflow.xml
+## (3.5.18) Cesta pro adresar surovych skenu
+workflow.material.folder.rawScan=./rawScan
+## (3.5.18) Cesta pro adresar upravenych skenu
+workflow.material.folder.masterCopy=./masterCopy
+## (3.5.18) Cesta pro adresar souboru OCR
+workflow.material.folder.ocr=./ocr
+## (3.5.18) Cesta pro adresar upravenych skenu a OCR
+workflow.material.folder.OcrAndProcessedImages=./ocrAndProcessedImages
+
+## Vyhledávání objektů ##
+POkud uživatel (brigádník) má vidět pouze objekty které má popsat, je nutné zapnout následující propertu.
+Objekt uvidí jak uživatel (role use), tak uživatelé s rolí admin a superAdmin. Roel se nastavují ve správě uživatelů.
+# search.filter.processor=false 
