@@ -26,7 +26,8 @@
 * [Exporty](#exporty)
 * [Metadata](#metadata)
 * [Workflow](#workflow)
-
+  * [Material - cesty](#Material-cesty)
+* [Vyhledavání objektů](#Vyhledávání-objektů)
 
 # Konfigurace systému #
 
@@ -627,7 +628,7 @@ metadata.mods.rules=rda
 
 
 ## Workflow ##
-### Material - cesty ###
+### Material cesty ###
 
 K nastavení defaultních cest materiálů složí následující property:
 ```properties
