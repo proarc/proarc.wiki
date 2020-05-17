@@ -25,6 +25,7 @@
 * [URN:NBN](#urnnbn)
 * [Exporty](#exporty)
 * [Metadata](#metadata)
+* [Workflow](#workflow)
 
 
 # Konfigurace systému #
@@ -630,7 +631,7 @@ metadata.mods.rules=rda
 
 K nastavení defaultních cest materiálů složí následující property:
 ```properties
-(3.5.18) Konfigurace pro cesty materialu ve workflow.xml
+## (3.5.18) Konfigurace pro cesty materialu ve workflow.xml
 ## (3.5.18) Cesta pro adresar surovych skenu
 workflow.material.folder.rawScan=./rawScan
 ## (3.5.18) Cesta pro adresar upravenych skenu
