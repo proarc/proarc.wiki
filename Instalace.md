@@ -141,7 +141,7 @@ Vzhledem k tomu, že od verze `3.5.18` jsou v náhledu vyhledávání nové info
 
 1. Spustit aplikaci
 2. Přihlásit se do aplikace pod uživatelem `proarc`
-3. Ve správě uživatelů přiřadit role (user, admin a superAdmin) a organizaci všem uživatelům.
+3. Ve [správě uživatelů](https://github.com/proarc/proarc/wiki/U%C5%BEivatel%C3%A9-spr%C3%A1va) přiřadit role (user, admin a superAdmin) a organizaci všem uživatelům.
 4. Pod uživatelem `proarc` vytvořit jakýkoli objekt (není potřeba u něj cokoli vyplňovat).
 5. Přepnout se do obrazovky `Hledat` (zde by nyní nemělo být nic k vyhledání kromě nově vytvořeného objektu).
 6. Najít nově vytvořený objekt, kliknout na liště na tlačítko `Administrace` a vybrat možnost `Update všech objektů`.
