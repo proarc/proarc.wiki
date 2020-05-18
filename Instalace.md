@@ -135,3 +135,17 @@ Login administrátora po instalaci je `proarc/proarcAdmin`. Heslo lze změnit v 
 4. Nový `proarc.war` uložit do `$CATALINA_HOME/webapps`. Pokud se původní war rozbalil do adresáře, tak smazat adresář.
 5. V `$PROARC_HOME/proarc.cfg` aktualizovat nastavení podle provedené instalace. Více [zde](Konfigurace).
 6. V případě upgrade z verze 1.* je možno po prvním úspěšném spuštění nové verze odstranit `<Realm className="org.apache.catalina.realm.JDBCRealm" .../>` v souboru `$CATALINA_HOME/conf/server.xml`. Nadále se nevyužívá.
+
+# Upgrade z verze 3.5.17 a starší #
+Vzhledem k tomu, že od verze `3.5.18` jsou v náhledu vyhledávání nové informace (stavy jednotlivých exportů, status objektu, organizace) je nutné provést update všech objektů, který doplní do objektů elementy, které v nižších verzích nejsou.
+
+1. Spustit aplikaci
+2. Přihlásit se do aplikace pod uživatelem `proarc`
+3. Ve správě uživatelů přiřadit role (user, admin a superAdmin) a organizaci všem uživatelům.
+4. Pod uživatelem `proarc` vytvořit jakýkoli objekt (není potřeba u něj cokoli vyplňovat).
+5. Přepnout se do obrazovky `Hledat` (zde by nyní nemělo být nic k vyhledání kromě nově vytvořeného objektu).
+6. Najít nově vytvořený objekt, kliknout na liště na tlačítko `Administrace` a vybrat možnost `Update všech objektů`.
+   * Updatuje se rychlostí přibližně 100 000 objektů/hodinu. 
+7. Během updatu se postupně zobrazují již updatované objekty objekty.
+
+V případě vypnutí/spadnutí serveru/aplikace během updatu je možné po opětovném stratu serveru/aplikace pokračovat od bodu 1. 
