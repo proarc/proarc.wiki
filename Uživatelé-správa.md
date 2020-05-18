@@ -33,4 +33,17 @@ Smí pouze editovat metadata, nemůže editovat v záložce `ATM` organizaci obj
 
 
 
+### ATM - zpracovatel objektu ###
+Pokud je v konfiguraci zapnuté filtrování objektů podle zpracovatele:
+`search.filter.processor=true`
+Vyhledá mu proarc jen objekty, které má přiřazené ke zpracování (přiřazení probíhá v záložce `ATM` vybráním příslušného uživatel v poli `Zpracovatel`) a objekty, které mají všichni nastavený ke zpracování (defaultní hodnot). 
+
+Ostatní uživatelé s rolí `User` nevidí ve vyhledávání objekty, které má přiřazený jiný uživatel.
+Uživatelé s rolí `SuperAdmin` a `Admin` vidí všechny objekty bez ohledu na to, kdo je má přiřazené na zpracování.
+
+
+Defaulně je toto filtrování vypnuté. Pokud je nastaveno:
+`search.filter.processor=false`
+nebo pokud se používá defaulní hodnota, vidí všichni uživatelé s rolí `User` to samé jako uživatel s rolí `Admin`.
+
 
