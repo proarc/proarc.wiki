@@ -144,6 +144,23 @@ catalog.oai.field.id.title=Identifikátor
 # Import #
 K nastavení importů je nutné nastavit import skenů a importní profily. Kromě toho, je možné nastavit několik dalších věcí.
 
+Nejprve je nutné vybrat, zda se importují strany (starší nastavení) nebo Ndk strany dle standardu NDK.
+Od verze 3.5.15 je doporučeno importovat jako NDK strany.
+```properties
+# The model ID of new pages created with the batch import.
+# Supported values: model:page and model:ndkpage
+import.page.modelId=model:ndkpage
+```
+Pokud chtete v jiných profilech (např. Staré tisky) využívat stále pro import model strana, je nutné v konfiguračním souboru daného profilu přenastavit tuto hodnotu na požadovaný model.
+
+Pro import je také možné nastavit, zda se u modelů zobrazuje pouze název souboru nebo název včetně cesty k danému souboru.
+```properties
+# Moznost zvolit, zda se ma do ATM zapisovat jen nazev souboru (v tom pripade zvolit moznost - false)
+# nebo nazev vcetne cesty (zvolit moznost true)
+# Pokud neni nic vyplnene, pouziva se jen nazev souboru.
+import.page.path=false
+```
+
 Po úspěšném importu je možné nastavit, aby se automaticky mazala složka proarc_import. Toho se docílí tím, že se do konfiguračního souboru jednotlivých importních profilů přidá položka 
 ```import.delete_package=true```
 Defaultní hodnota je na false, tedy se složky nesmažou.
