@@ -15,3 +15,5 @@ Funkcionalita
 * cue sheet time code dle standardu NDK
 * hierarchická struktura podle názvů souborů
 * export NDK balíčku
+
+Modul je součástí verze ProArc 3.6.x vydané v listopadu 2020
