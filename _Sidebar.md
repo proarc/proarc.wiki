@@ -1,7 +1,5 @@
 * [ProArc](.)
 * [Uživatelská dokumentace](Manual)
-* [Komponenta Rdflow](RDflow)
-* [Komponenta Fonoválečky](fonovalecky)
 * [Ke stažení](Downloads)
 * [Instalace](Instalace)
 * [Konfigurace systému](Konfigurace)
@@ -9,3 +7,8 @@
 * [Pracovní materiály](PracovniMaterialy)
 * [Instituce a projekty využívající ProArc](Instituce)
 * [Podpora pro uživatele](Podpora)
+
+***
+
+* [Komponenta Rdflow](RDflow)
+* [Komponenta Fonoválečky](fonovalecky)
