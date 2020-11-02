@@ -1,1 +1,17 @@
-text
+Modul Fonoválečky pro ProArc slouží pro vytváření a archivaci NDK balíčku digitalizovaných kopií fonografických
+válečků. Komponenta zahrnuje specifické importní a exportní profily pro zvukové dokumenty a specifickou editaci technických metadat.
+Popis odpovídá standardu NDK pro Fonoválečky.
+Funkcionalita je integrována do prostředí ProArc
+
+Importní profily
+* zvukových souborů ve formátech (wav, flac, ogg, mp3) včetně uživatelských kopií
+* standardních obrazových souborů (tif, jp2)
+* textových souborů (txt, altoXML)
+* technických metadat z hlavičky BWF 
+
+Funkcionalita
+* přehrávání zvukového souboru
+* zobrazení nosiče
+* cue sheet time code dle standardu NDK
+* hierarchická struktura podle názvů souborů
+* export NDK balíčku
