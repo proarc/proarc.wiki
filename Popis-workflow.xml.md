@@ -973,7 +973,111 @@ Příklad:
         </step>
                                 
     </job>
-   
+    
+    <!-- ************************************************************************ 
+	******************** DEFINICE PROFILŮ ************************************** ************************************************************************ -->
+	<!-- ******************** JOB: Periodika ******************************* -->
+	<job name="job.periodical" priority="2">
+		<model pid="model:ndkperiodical" />
+		<!-- *** Vlastník *** -->
+		<!-- *** Lokalizace *** -->
+		<title lang="cs">Periodika</title>
+		<title lang="en">Periodical</title>
+		<hint lang="cs">Periodika</hint>
+		<hint lang="en">Periodical</hint>
+		<!-- ***** Seznam úkolů ***** -->
+		<step taskRef="task.recatalog" optional="true"/>
+		<step taskRef="task.numberCnb" optional="true"/>
+		<step taskRef="task.pageCutting" optional="true"/>
+		<step taskRef="task.unbindItem" optional="true"/>
+		<step taskRef="task.scan">
+			<setParam paramRef="param.scan.numberOfScans"/>
+			<setParam paramRef="param.scan.imageColor">Barevně</setParam>
+			<setParam paramRef="param.scan.dpi">400</setParam>
+			<setParam paramRef="param.scan.fileFormat">tif s lzw</setParam>
+			<setParam paramRef="param.scan.scanner">Plustek</setParam>
+			<setParam paramRef="param.scan.underlay">Bez podložení</setParam>
+		</step>
+		<step taskRef="task.scanOfCover" optional="true">
+			<setParam paramRef="param.scanOfCover.numberOfScans"/>
+			<setParam paramRef="param.scanOfCover.imageColor">Barevně</setParam>
+			<setParam paramRef="param.scanOfCover.dpi">400</setParam>
+			<setParam paramRef="param.scanOfCover.fileFormat">tif s lzw</setParam>
+			<setParam paramRef="param.scanOfCover.scanner"/>
+			<setParam paramRef="param.scanOfCover.underlay">Podložení černou</setParam>
+		</step>
+		<step taskRef="task.imageProcessing">
+			<setParam paramRef="param.imageProcessing.numberOfScans"/></step>
+		<step taskRef="task.scanRepaired" optional="true"></step>	
+		<step taskRef="task.metadataDescriptionInProArc"></step>
+		<step taskRef="task.exportK4"></step>
+		<step taskRef="task.importTestKramerius"></step>
+		<step taskRef="task.correction" optional="true"></step>
+		<step taskRef="task.rebindItem" optional="true"></step>
+		<step taskRef="task.DigitKnihovnaImport"></step>
+		<step taskRef="task.exportArchive"></step>
+		<step taskRef= "task.kontrolaArchiveBalicku"></step>
+		<step taskRef="task.archivaceArchive">
+			<worker>UživatelXYZ</worker>
+		</step>
+		<step taskRef="task.RdImportFinished">
+			<blocker taskRef="task.archivaceArchive"/>
+		</step>
+		<subjob jobRef="job.periodicalvolume"/>
+	</job>	
+	
+	
+	<!-- ************************************************************************ 
+	******************** DEFINICE PROFILŮ ************************************** ************************************************************************ -->
+	<!-- ******************** JOB: Ročník Periodika ******************************* -->
+	<job name="job.periodicalvolume" priority="2">
+		<model pid="model:ndkperiodicalvolume" />
+		<!-- *** Vlastník *** -->
+		<!-- *** Lokalizace *** -->
+		<title lang="cs">Ročník periodika</title>
+		<title lang="en">Periodical volume</title>
+		<hint lang="cs">Ročník</hint>
+		<hint lang="en">Periodical</hint>
+		<!-- ***** Seznam úkolů ***** -->
+		<step taskRef="task.recatalog" optional="true"/>
+		<step taskRef="task.numberCnb" optional="true"/>
+		<step taskRef="task.pageCutting" optional="true"/>
+		<step taskRef="task.unbindItem" optional="true"/>
+		<step taskRef="task.scan">
+			<setParam paramRef="param.scan.numberOfScans"/>
+			<setParam paramRef="param.scan.imageColor">Barevně</setParam>
+			<setParam paramRef="param.scan.dpi">400</setParam>
+			<setParam paramRef="param.scan.fileFormat">tif s lzw</setParam>
+			<setParam paramRef="param.scan.scanner">Plustek</setParam>
+			<setParam paramRef="param.scan.underlay">Bez podložení</setParam>
+		</step>
+		<step taskRef="task.scanOfCover" optional="true">
+			<setParam paramRef="param.scanOfCover.numberOfScans"/>
+			<setParam paramRef="param.scanOfCover.imageColor">Barevně</setParam>
+			<setParam paramRef="param.scanOfCover.dpi">400</setParam>
+			<setParam paramRef="param.scanOfCover.fileFormat">tif s lzw</setParam>
+			<setParam paramRef="param.scanOfCover.scanner"/>
+			<setParam paramRef="param.scanOfCover.underlay">Podložení černou</setParam>
+		</step>
+		<step taskRef="task.imageProcessing">
+			<setParam paramRef="param.imageProcessing.numberOfScans"/></step>
+		<step taskRef="task.scanRepaired" optional="true"></step>	
+		<step taskRef="task.metadataDescriptionInProArc"></step>
+		<step taskRef="task.exportK4"></step>
+		<step taskRef="task.importTestKramerius"></step>
+		<step taskRef="task.correction" optional="true"></step>
+		<step taskRef="task.rebindItem" optional="true"></step>
+		<step taskRef="task.DigitKnihovnaImport"></step>
+		<step taskRef="task.exportArchive"></step>
+		<step taskRef= "task.kontrolaArchiveBalicku"></step>
+		<step taskRef="task.archivaceArchive">
+			<worker>UživatelXYZ</worker>
+		</step>
+		<step taskRef="task.RdImportFinished">
+			<blocker taskRef="task.archivaceArchive"/>
+		</step>
+	</job>	
+ 
 </workflow>
 ```
 
