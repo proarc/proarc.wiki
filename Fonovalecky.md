@@ -16,4 +16,6 @@ Funkcionalita
 * hierarchická struktura podle názvů souborů
 * export NDK balíčku
 
+Dokumentace je dostupná na https://docs.google.com/document/d/1qCKZPIgwxZzhPlpnzQwUpIES84nGku_iJopPpU9vieo/edit#heading=h.gjdgxs 
+
 Modul je součástí verze ProArc 3.6.x vydané v listopadu 2020
