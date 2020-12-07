@@ -1,5 +1,8 @@
 # Uživatelská dokumentace ProArc #
 
+## Dokumentace Importy verze 3.6.* / nový klient ##
+Dokumentace dávkových importů v [HTML](---)
+
 ## Dokumentace komponenta Fonoválečky verze 3.6.2 ##
 Dokumentace Fonoválečky v [HTML](https://docs.google.com/document/d/1qCKZPIgwxZzhPlpnzQwUpIES84nGku_iJopPpU9vieo/edit#heading=h.gjdgxs)
 
