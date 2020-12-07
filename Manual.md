@@ -1,7 +1,7 @@
 # Uživatelská dokumentace ProArc #
 
 ## Dokumentace komponenta Fonoválečky verze 3.6.2 ##
-Dokumentace Fonoválečky v [HTML](___), [dokument](---) (lze stáhnout v různých formátech PDF,... v menu Soubor/Stáhnout jako)
+Dokumentace Fonoválečky v [HTML](https://docs.google.com/document/d/1qCKZPIgwxZzhPlpnzQwUpIES84nGku_iJopPpU9vieo/edit#heading=h.gjdgxs)
 
 ## Dokumentace verze 3.5.3 ##
 Dokumentace 3.5.3 v [HTML](https://docs.google.com/document/d/e/2PACX-1vSa1dHEEql2k0j-darzO0yZ2dWFDKoEFZWIv4t8p165JPB9bH3Ag3YES4_re6h67dtdE3V0hzOxKlbN/pub), [dokument](https://docs.google.com/document/d/1ON_w8zh7msaeDdFLjaScGMdqfrr0kH46TRv7MXtxcf8/edit?usp=sharing) (lze stáhnout v různých formátech PDF,... v menu Soubor/Stáhnout jako)
