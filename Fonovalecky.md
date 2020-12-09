@@ -18,7 +18,7 @@ Funkcionalita
 
 Dokumentace je dostupná na https://docs.google.com/document/d/1qCKZPIgwxZzhPlpnzQwUpIES84nGku_iJopPpU9vieo/edit#heading=h.gjdgxs 
 
-Technická dokumentace importního profily (zde)[https://github.com/proarc/proarc/wiki/Konfigurace#zvuk-import]
+Technická dokumentace importního profily [zde](https://github.com/proarc/proarc/wiki/Konfigurace#zvuk-import)
 
 Modul je součástí verze ProArc 3.6.x vydané v listopadu 2020
 
