@@ -19,3 +19,5 @@ Funkcionalita
 Dokumentace je dostupná na https://docs.google.com/document/d/1qCKZPIgwxZzhPlpnzQwUpIES84nGku_iJopPpU9vieo/edit#heading=h.gjdgxs 
 
 Modul je součástí verze ProArc 3.6.x vydané v listopadu 2020
+
+Vytvoření modulu Fonoválečky bylo zajištěno díky projektu DG18P02OVV032 Nový fonograf: naslouchejme zvuku historie, který je financován v rámci Programu na podporu aplikovaného výzkumu a vývoje národní a kulturní identity na léta 2018-2022 (NAKI II).
