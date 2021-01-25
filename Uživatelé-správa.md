@@ -1,11 +1,9 @@
 V ProArcu ve Správě uživatelů, je možné pro každého uživatele vyplnit pole `Organizace` a `Role`.
-
 Obě pole slouží k filtrování objektů v Hledání.
 
 ## Pole Organizace ##
 ### Vyplnění hodnoty ###
-V nabídce je seznam organizací, které systém používají. Pokud zde vaše organizace není uvedena, je možné doplnit název, který neobsahuje bílé znaky a pomlčku. 
-
+V nabídce je seznam organizací, které systém používají. Pokud organizace není uvedena, je možné doplnit název, který neobsahuje bílé znaky a pomlčku. 
 Při tvorbě objektů se automaticky každému objektu nastaví organizace, dle uživatele, který tento objekt vytvořil.
 
 ### Filtrování objektů dle Organizace ###
