@@ -5,7 +5,7 @@ Změnila se konfigurace Kakadu - nová hodnota pro element ```processor.kdu_ac.a
 
 ### Novinky ###
 Únor 16 : Vydána verze Jádra ProArcu
-[Jádro 3.6.3](https://github.com/proarc/proarc/releases/tag/v3.6.3) // 
+[Jádro 3.6.3](https://github.com/proarc/proarc/releases/tag/v3.6.3)
 
 
 Prosinec 20 : Vydána verze Jádra ProArcu a Nového klienta
