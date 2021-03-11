@@ -635,7 +635,7 @@ export.ndk.deletePackageIfUrnNbnIsMissing=false
 
 ### Crossref/Cejsh export ###
 
-Pro export Crossref/Cejsh je potřeba nakonfigurovat cestu k souboru, který obsahuje [potřebné informace](test.xml) k těmto exportům. Defaulně je tento prvek konfigurace vypnut, pro zapnutí je nutné do odkomentovat.
+Pro export Crossref/Cejsh je potřeba nakonfigurovat cestu k souboru, který obsahuje [potřebné informace](https://github.com/proarc/proarc/wiki/Cejsh-a-Crossref-export) k těmto exportům. Defaulně je tento prvek konfigurace vypnut, pro zapnutí je nutné do odkomentovat.
 ```properties
 # Cesta k souboru journalsInfo.xml s informacemi pro CROSSREF and CEJSH export.
 # export.cejsh_crossref.journals.path=${proarc.home}/journalsInfo.xml
