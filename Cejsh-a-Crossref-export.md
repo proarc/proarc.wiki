@@ -1,4 +1,5 @@
-Pro umožnění exportu ve formátu CEJSH a CROSSREF je nutné na úrovní proarc.cfg, workflow.xml vytvořit soubor (doporučený název: "journalsInfo.xml"). Do tohoto souboru vyplnit informace o jednotlivých časopisech.
+Pro umožnění exportu ve formátu CEJSH a CROSSREF je nutné na úrovní proarc.cfg, workflow.xml vytvořit soubor (doporučený název: `journalsInfo.xml`). Do tohoto souboru vyplnit informace o jednotlivých časopisech. Na tento soubor následně [nastavit cestu] (https://github.com/proarc/proarc/wiki/Konfigurace#crossrefcejsh-export) pomocí elementu `export.cejsh_crossref.journals.path=`. Pokudje dodržen doporučený název, cesta vypadá `export.cejsh_crossref.journals.path=${proarc.home}/journalsInfo.xml`.
+
 
 ## Ukázka časopisu ##
 
