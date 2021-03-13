@@ -1,6 +1,6 @@
 # Přehled změn #
 
-# verze 3.6.4 ([656218a61bc72](https://github.com/proarc/proarc/releases/tag/v3.6.4)) #
+# verze 3.6.4 ([656218a61b](https://github.com/proarc/proarc/releases/tag/v3.6.4)) #
 
 [Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.6.4) všech změn.
 
