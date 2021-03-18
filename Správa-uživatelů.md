@@ -1,4 +1,4 @@
-V ProArcu ve Správě uživatelů, je možné pro každého uživatele vyplnit pole `Organizace` a `Role`.
+V ProArcu ve Správě uživatelů, je možné pro každého uživatele vyplnit pole `Organizace`, `Role` a vlastnost `Smí spustit funkce převody modelů`.
 Obě pole slouží k filtrování objektů v Hledání.
 
 ## Pole Organizace ##
@@ -24,6 +24,13 @@ Tento uživatel nemůže editovat v záložce `ATM` organizaci objektů, smí al
 ### Role User ###
 Uživatel s rolí `User` je určena pro zpracovatele. 
 Uživatel má oprávnění editovat metadata. 
+
+## Vlastnosti uživatelů  ##
+### Vlastnost: Smí spustit funkce převody modelů ### 
+MOžnost převádět modely mezi sebou (klsicky Strana na NDK stranu) smí dělat jen uživatel s rolí SuperAdmin nebo uživatel s povolenou vlastností `Smí spustit funkce převody modelů`. Tím se mu zpřístupní možnost `menu Administrace` u digitálních objektů a v tomto menu vidí pouze možnosti převodů modelů. 
+Pozn.: Pokud by byl zájem o další vlastnosti (obnovit modely, update všech modelů) založte prosím issue s odůvodněním, proč to musí být speciální vlastnost a nevyhovuje, aby toto směl dělat jen SuperAdmin.
+
+
 ## ATM - zpracovatel objektu ##
 Pokud je v konfiguraci zapnuté filtrování objektů podle zpracovatele:
 `search.filter.processor=true`
@@ -31,7 +38,6 @@ Vyhledá mu proarc jen objekty, které má přiřazené ke zpracování (přiřa
 
 Ostatní uživatelé s rolí `User` nevidí v Hledávání objekty, které má přiřazený jiný uživatel.
 Uživatelé s rolí `SuperAdmin` a `Admin` vidí všechny objekty.
-
 
 Defaulně je toto filtrování vypnuté. Pokud je nastaveno:
 `search.filter.processor=false`
