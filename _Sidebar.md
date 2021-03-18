@@ -14,4 +14,4 @@
 
 * [Komponenta Rdflow](RDflow)
 * [Komponenta Fonoválečky](fonovalecky)
-* [Komponenta Správa uživatelů](sprava-uzivatelu)
+* [Komponenta Správa uživatelů](Správa-uživatelů)
