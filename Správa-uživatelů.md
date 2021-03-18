@@ -1,6 +1,8 @@
 V ProArcu ve Správě uživatelů, je možné pro každého uživatele vyplnit pole `Organizace`, `Role` a vlastnost `Smí spustit funkce převody modelů`.
 Obě pole slouží k filtrování objektů v Hledání.
 
+
+
 ## Pole Organizace ##
 ### Vyplnění hodnoty ###
 V nabídce je seznam organizací, které systém používají. Pokud organizace není uvedena, je možné doplnit název, který neobsahuje bílé znaky a pomlčku. 
@@ -8,6 +10,11 @@ Při tvorbě objektů se automaticky každému objektu nastaví organizace, dle 
 
 ### Filtrování objektů dle Organizace ###
 Uživatelé kteří mají vyplněnou organizaci vidí pouze objekty své organizace. Pokud jednu aplikaci využívá více oraginzací, je doporučené aby uživatelé byli rozděleni. Uživetelé z jedné organizace tak nemůžou přistupovat k objektům jiné organizace.
+
+
+
+
+
 ## Pole Role ##
 V nabídce jsou tři hodnoty: `SuperAdmin`, `Admin` a `User`. 
 
@@ -25,11 +32,19 @@ Tento uživatel nemůže editovat v záložce `ATM` organizaci objektů, smí al
 Uživatel s rolí `User` je určena pro zpracovatele. 
 Uživatel má oprávnění editovat metadata. 
 
+
+
+
+
 ## Vlastnosti uživatelů  ##
 ### Vlastnost: Smí spustit funkce převody modelů ### 
 Možnost převádět modely mezi sebou (klsicky Strana na NDK stranu) smí dělat jen uživatel s rolí SuperAdmin nebo uživatel s povolenou vlastností `Smí spustit funkce převody modelů`. Tím se mu zpřístupní možnost `menu Administrace` u digitálních objektů a v tomto menu vidí pouze možnosti převodů modelů. 
 
 Pozn.: Pokud by byl zájem o další vlastnosti (obnovit modely, update všech modelů) založte prosím issue s odůvodněním, proč to musí být speciální vlastnost a nevyhovuje, aby toto směl dělat jen SuperAdmin.
+
+
+
+
 
 
 ## ATM - zpracovatel objektu ##
