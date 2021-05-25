@@ -42,7 +42,10 @@ Možnost převádět modely mezi sebou (klsicky Strana na NDK stranu) smí děla
 
 Pozn.: Pokud by byl zájem o další vlastnosti (obnovit modely, update všech modelů) založte prosím issue s odůvodněním, proč to musí být speciální vlastnost a nevyhovuje, aby toto směl dělat jen SuperAdmin.
 
+### Vlastnost: Smí spustit funkce update modelů ### 
+Možnost updatovat modely (po změně standardu) smí dělat jen uživatel s rolí SuperAdmin nebo uživatel s povolenou vlastností `Smí spustit funkce update modelů`. Tím se mu zpřístupní možnost `menu Administrace` u digitálních objektů a v tomto menu vidí pouze možnosti updatu modelů. 
 
+Pozn.: Pokud by byl zájem o další vlastnosti (obnovit modely, update všech modelů) založte prosím issue s odůvodněním, proč to musí být speciální vlastnost a nevyhovuje, aby toto směl dělat jen SuperAdmin.
 
 
 
