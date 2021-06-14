@@ -1,7 +1,7 @@
 # Přehled změn #
 # verze 3.6.7 ([6f2e29c929](https://github.com/proarc/proarc/releases/tag/v3.6.7)) #
 
-[Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.6.7) všech změn.
+[Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.6.7.) všech změn.
 
 
 # verze 3.6.6 ([656218a61b](https://github.com/proarc/proarc/releases/tag/v3.6.6)) #
