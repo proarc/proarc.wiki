@@ -1,7 +1,7 @@
 # Uživatelská dokumentace ProArc #
 
 ## Dokumentace hierarchie povolených vazeb mezi modely verze 3.6.6 / nový klient ##
-Dokumentace dávkových importů v [HTML](https://docs.google.com/spreadsheets/d/1H_afNvAt8SLdXH1Dpst8R3Vl7AaC0556kIpD44vftLw/edit#gid=0)
+Dokumentace povolených vazem mezi modely v [HTML](https://docs.google.com/spreadsheets/d/1H_afNvAt8SLdXH1Dpst8R3Vl7AaC0556kIpD44vftLw/edit#gid=0)
 
 ## Dokumentace Importy verze 3.6.* / nový klient ##
 Dokumentace dávkových importů v [HTML](---)
