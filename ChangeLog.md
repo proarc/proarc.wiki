@@ -1,6 +1,6 @@
 # Přehled změn #
 
-# verze 3.7.1 ([6f2e29c929](https://github.com/proarc/proarc/releases/tag/v3.7.1)) #
+# verze 3.7.1 ([91ec1966ea97](https://github.com/proarc/proarc/releases/tag/v3.7.1)) #
 
 [Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.7.1) všech změn.
 
