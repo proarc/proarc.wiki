@@ -1,6 +1,7 @@
 # Definice RDFlow (workflow.xml)
 
-Popis struktury workflow a logiky procházení jednotlivých úkolů je definován pomocí XML dokumentu workflow.xml v adresáři [$PROARC_HOME](https://github.com/proarc/proarc/wiki/Instalace#proarc). Na GitHub je dispozici [XML schema](https://raw.githubusercontent.com/proarc/proarc/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/workflow/profile/workflow.xsd) a [příklad workflow.xml](https://github.com/proarc/proarc/wiki/Popis-workflow.xml#cel%C3%A9-uk%C3%A1zkov%C3%A9-xml)
+Popis struktury workflow a logiky procházení jednotlivých úkolů je definován pomocí XML dokumentu workflow.xml v adresáři [$PROARC_HOME](https://github.com/proarc/proarc/wiki/Instalace#proarc). Na GitHub je dispozici [XML schema]
+(https://raw.githubusercontent.com/proarc/proarc/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/workflow/profile/workflow.xsd) a [příklad workflow.xml](https://github.com/proarc/proarc/wiki/Popis-workflow.xml#cel%C3%A9-uk%C3%A1zkov%C3%A9-xml)
 
 Definice se skládá ze čtyř základních oblastí.
 * 1. Definice předmětů zpracování (material)
