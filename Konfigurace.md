@@ -556,10 +556,10 @@ Pluginy s id `desa-der` a `desa-des` aktivují podporu dokumentů určených pro
 Pluginy s id `ndkAudio` je určen pro zpracování zvukových dokumentů.
 
 ### Plugin collectionOfClippings ###
-Pluginy s id `collectionOfClippings ` je určen pro zpracování výstřižků.
+Pluginy s id `collectionOfClippings` je určen pro zpracování výstřižků.
 
 ### Plugin graphic ###
-Pluginy s id `graphic ` je určen pro zpracování grafik.
+Pluginy s id `graphic` je určen pro zpracování grafik.
 
 ## OCR ##
 
