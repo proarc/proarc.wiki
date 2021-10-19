@@ -19,6 +19,7 @@ Plugin s id ndk je určen pro zpracování dat podle standardu NDK.
 * NDK Strana (model:ndkpage)
 * Strana (model:page)
 
+
 ### Plugin K4 ###
 Plugin s id k4 je určen pro zpracování dat podle formátu, který používal Kramerius před standardem NDK.
 * K4 Monografie (model:monograph)
@@ -27,6 +28,7 @@ Plugin s id k4 je určen pro zpracování dat podle formátu, který používal 
 * K4 Ročník (model:periodicalvolume)
 * K4 Výtisk (model:periodicalitem)
 * Strana (model:page)
+
 
 ### Plugin staré tisky ###
 Plugin s id oldprint je určen pro zpracování starých tisků.
@@ -40,11 +42,25 @@ Plugin s id oldprint je určen pro zpracování starých tisků.
 * STT Hudebnina (model:oldprintsheetmusic)
 * STT Strana (model:oldprintpage)
 
-Plugin elektronické dokumenty
-Plugin s id bdm je určen pro zpracování born-digital materiálů.
 
-Plugin DESA
-Pluginy s id desa-der a desa-des aktivují podporu dokumentů určených pro úložiště DESA.
+### Plugin elektronické dokumenty ###
+Plugin s id bdm je určen pro zpracování born-digital materiálů.
+* eČlánek (model:bdmarticle)
+
+
+Plugin DESA DER
+Pluginy s id desa-der aktivují podporu dokumentů určených pro úložiště DESA.
+* Složka (model:derFolder)
+* Dokument (model:derDocument)
+* DER Komponenta (model:derFile)
+
+
+Plugin DESA DES
+Pluginy s id desa-des aktivují podporu dokumentů určených pro úložiště DESA.
+* Spis (model:desFolder)
+* Vlastní dokument (model:desInternalRecord)
+* Doručený dokument (model:desExternalRecord)
+* DES Komponenta (model:desFile)
 
 Plugin ndkAudio
 Pluginy s id ndkAudio je určen pro zpracování zvukových dokumentů.
