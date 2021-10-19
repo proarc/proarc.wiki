@@ -48,14 +48,14 @@ Plugin s id bdm je určen pro zpracování born-digital materiálů.
 * eČlánek (model:bdmarticle)
 
 
-Plugin DESA DER
+### Plugin DESA DER ###
 Pluginy s id desa-der aktivují podporu dokumentů určených pro úložiště DESA.
 * Složka (model:derFolder)
 * Dokument (model:derDocument)
 * DER Komponenta (model:derFile)
 
 
-Plugin DESA DES
+### Plugin DESA DES ###
 Pluginy s id desa-des aktivují podporu dokumentů určených pro úložiště DESA.
 * Spis (model:desFolder)
 * Vlastní dokument (model:desInternalRecord)
