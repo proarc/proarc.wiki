@@ -30,6 +30,15 @@ Plugin s id k4 je určen pro zpracování dat podle formátu, který používal 
 
 ### Plugin staré tisky ###
 Plugin s id oldprint je určen pro zpracování starých tisků.
+* STT Vícedílná monografie (model:oldprintmonographtitle)
+* STT Svazek monografie (model:oldprintvolume)
+* STT Příloha monografie (model:oldprintsupplement)
+* STT  Kapitola (model:oldprintchapter)
+* STT Konvolut (model:oldprintomnibusvolume)
+* STT  Grafika (model:oldprintgraphics)
+* STT Kartografický dokument (model:oldprintmap)
+* STT Hudebnina (model:oldprintsheetmusic)
+* STT Strana (model:oldprintpage)
 
 Plugin elektronické dokumenty
 Plugin s id bdm je určen pro zpracování born-digital materiálů.
