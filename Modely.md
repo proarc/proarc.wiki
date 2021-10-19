@@ -1,0 +1,47 @@
+Modely jsou rozděleny do skupin (pluginů). Při aktivaci jednotlivých pluginů se vždy aktivují všechny modely daného pluginu
+
+## Dostupné pluginy ##
+
+### Plugin NDK ### 
+Plugin s id ndk je určen pro zpracování dat podle standardu NDK.
+* NDK Periodikum (model:ndkperiodical) 
+* NDK Ročník (model:ndkperiodicalvolume)
+* NDK Číslo (model:ndkperiodicalissue)
+* NDK Příloha periodika (model:ndkperiodicalsupplement)
+* NDK Vícedílná monografie (model:ndkmonographtitle)
+* NDK Svazek monografie (model:ndkmonographvolume)
+* NDK Příloha monografie (model:ndkmonographsupplement)
+* NDK Kartografický dokument (model:ndkmap)
+* NDK Hudebnina (model:ndksheetmusic)
+* NDK Článek (model:ndkarticle)
+* NDK Kapitola (model:ndkchapter)
+* NDK Obrázek/Mapa - vnitřní část (model:ndkpicture)
+* NDK Strana (model:ndkpage)
+* Strana (model:page)
+
+### Plugin K4 ###
+Plugin s id k4 je určen pro zpracování dat podle formátu, který používal Kramerius před standardem NDK.
+* K4 Monografie (model:monograph)
+* K4 Monografie - volná část (model:monographunit)
+* K4 Periodikum (model:periodical)
+* K4 Ročník (model:periodicalvolume)
+* K4 Výtisk (model:periodicalitem)
+* Strana (model:page)
+
+### Plugin staré tisky ###
+Plugin s id oldprint je určen pro zpracování starých tisků.
+
+Plugin elektronické dokumenty
+Plugin s id bdm je určen pro zpracování born-digital materiálů.
+
+Plugin DESA
+Pluginy s id desa-der a desa-des aktivují podporu dokumentů určených pro úložiště DESA.
+
+Plugin ndkAudio
+Pluginy s id ndkAudio je určen pro zpracování zvukových dokumentů.
+
+Plugin collectionOfClippings
+Pluginy s id collectionOfClippings je určen pro zpracování výstřižků.
+
+Plugin graphic
+Pluginy s id graphic je určen pro zpracování grafik.
