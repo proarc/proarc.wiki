@@ -555,6 +555,12 @@ Pluginy s id `desa-der` a `desa-des` aktivují podporu dokumentů určených pro
 ### Plugin ndkAudio ###
 Pluginy s id `ndkAudio` je určen pro zpracování zvukových dokumentů.
 
+### Plugin collectionOfClippings ###
+Pluginy s id `collectionOfClippings ` je určen pro zpracování výstřižků.
+
+### Plugin graphic ###
+Pluginy s id `graphic ` je určen pro zpracování grafik.
+
 ## OCR ##
 
 Při importu skenů lze k nově vytvářeným digitálním objektům přiřadit předem připravené OCR jako neformátovaný text nebo [ALTO](http://www.loc.gov/alto). Pro správné spárování skenu a OCR je potřeba dodržet formát `<název_skenu>.tif` a `<název_skenu>.<ocr_koncovka>`, kde koncovka OCR je konfigurovatelná.
