@@ -77,6 +77,7 @@ Sbírka výstřižků (model:clippingstitle)
 Výstřižek (model:clippingsvolume)
 Strana (model:page)
 
-Plugin graphic
+
+### Plugin graphic ###
 Pluginy s id graphic je určen pro zpracování grafik.
 Grafika (model:graphic)
