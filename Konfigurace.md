@@ -535,7 +535,7 @@ Nastavení v `proarc.cfg`:
 digobject.plugins=ndk, k4
 ```
 
-Dostupné pluginy:
+[Dostupné pluginy](https://github.com/proarc/proarc/wiki/Modely):
 
 ### Plugin NDK ###
 Plugin s id `ndk` je určen pro zpracování dat podle standardu NDK.
