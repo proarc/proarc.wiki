@@ -62,11 +62,21 @@ Pluginy s id desa-des aktivují podporu dokumentů určených pro úložiště D
 * Doručený dokument (model:desExternalRecord)
 * DES Komponenta (model:desFile)
 
-Plugin ndkAudio
+### Plugin ndkAudio ###
 Pluginy s id ndkAudio je určen pro zpracování zvukových dokumentů.
+NDK Zvukový dokument (model:ndkmusicdocument)
+NDK Fonografický váleček (model:ndkphonographcylinder)
+NDK Skladba (model:ndksong)
+NDK Část skladby (model:ndktrack)
+Zvukova nahravka (model:ndkaudiopage)
 
-Plugin collectionOfClippings
+
+### Plugin collectionOfClippings ###
 Pluginy s id collectionOfClippings je určen pro zpracování výstřižků.
+Sbírka výstřižků (model:clippingstitle)
+Výstřižek (model:clippingsvolume)
+Strana (model:page)
 
 Plugin graphic
 Pluginy s id graphic je určen pro zpracování grafik.
+Grafika (model:graphic)
