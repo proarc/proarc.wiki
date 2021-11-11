@@ -6,6 +6,7 @@
   * [Aleph - XServer](#aleph---xserver)
   * [Aleph - Z39.50](#aleph---z3950)
   * [OAI](#oai)
+  * [Alma](#alma)
 * [Import](#import)
   * [Import skenů](#import-sken%C5%AF)
     * [JPEG](#kopie-jpeg)
@@ -140,6 +141,25 @@ catalog.oai.identifierPrefix=oai:arXiv.org:
 catalog.oai.fields=id
 # (2.1) název pole zobrazený uživateli
 catalog.oai.field.id.title=Identifikátor
+```
+
+#### ALMA ####
+ALMA katalog umožňuje převzít popisná metadata pomocí z api-eu.hosted.exlibrisgroup.com.
+```properties
+# (3.7.2) povinné URL OAI serveru
+catalog.alma_uk.url=https://api-eu.hosted.exlibrisgroup.com/almaws/v1/bibs
+# (3.7.2) povinné APIKEY pro přístup k datům
+catalog.alma_uk.apikey=
+# (3.7.2) název katalogu zobrazený uživateli
+catalog.alma_uk.name=Alma UK
+# (3.7.2) povinné označení katalogu
+catalog.alma_uk.type=ALMA
+# (3.7.2) kódování dat
+catalog.alma_uk.recordCharset=UTF-8
+# (3.7.2) seznam polí, ve kterých se hledá
+catalog.alma_uk.fields=mms_id
+# (3.7.2) title - název pole zobrazený uživateli
+catalog.alma_uk.field.mms_id.title=ID
 ```
 # Import #
 K nastavení importů je nutné nastavit import skenů a importní profily. Kromě toho, je možné nastavit několik dalších věcí.
