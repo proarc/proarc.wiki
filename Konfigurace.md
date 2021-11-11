@@ -146,12 +146,12 @@ catalog.oai.field.id.title=Identifikátor
 #### ALMA ####
 ALMA katalog umožňuje převzít popisná metadata pomocí z api-eu.hosted.exlibrisgroup.com.
 ```properties
-# (3.7.2) povinné URL OAI serveru
+# (3.7.2) povinné URL serveru
 catalog.alma_uk.url=https://api-eu.hosted.exlibrisgroup.com/almaws/v1/bibs
 # (3.7.2) povinné APIKEY pro přístup k datům
 catalog.alma_uk.apikey=
 # (3.7.2) název katalogu zobrazený uživateli
-catalog.alma_uk.name=Alma UK
+catalog.alma_uk.name=Alma
 # (3.7.2) povinné označení katalogu
 catalog.alma_uk.type=ALMA
 # (3.7.2) kódování dat
