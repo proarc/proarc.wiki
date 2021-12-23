@@ -64,5 +64,4 @@ V případě, že bude mít některá organizace zájem o rozšíření ProArcu/
   * PostgreSQL
 
 **Systémy, které navazují nebo poskytují dostupnou funkcionalitu**
-
   * Systém Kramerius https://github.com/ceskaexpedice/kramerius
