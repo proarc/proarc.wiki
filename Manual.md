@@ -1,5 +1,8 @@
 # Uživatelská dokumentace ProArc #
 
+## Dokumentace verze 3.7 ##
+Dokumentace 3.7 v [HTML](https://docs.google.com/document/d/e/2PACX-1vSa1dHEEql2k0j-darzO0yZ2dWFDKoEFZWIv4t8p165JPB9bH3Ag3YES4_re6h67dtdE3V0hzOxKlbN/pub), [dokument](https://docs.google.com/document/d/1AVVQ-Bqfrz91H8kr-MzCxdHfc2UG-T7KdssYovwNqtE/edit?usp=sharing) (lze stáhnout v různých formátech PDF,... v menu Soubor/Stáhnout jako)
+
 ## Dokumentace hierarchie povolených vazeb mezi modely verze 3.6.6 / nový klient ##
 Dokumentace povolených vazem mezi modely v [HTML](https://docs.google.com/spreadsheets/d/1H_afNvAt8SLdXH1Dpst8R3Vl7AaC0556kIpD44vftLw/edit#gid=0)
 
