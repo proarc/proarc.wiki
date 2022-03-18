@@ -55,6 +55,13 @@ Seznam ID deklarovaných katalogů oddělených čárkou.
 catalogs=aleph_nkp,rdcz,z3950,oai
 ```
 
+Pro stahování metadat z katalogu lze použít vlastní šablonu. Slouží pro transformaci MARC21 do MODSu.
+```
+# Cesta k souboru marc21slim2mods.custom.xsl pro custom transformacni sablonu z MARC21 do MODS
+# Pokud neni pouzito, pouziva se defualtni sablona ProArcu
+catalogs.customTemplate.path=${proarc.home}/marc21slim2mods.custom.xsl
+```
+
 Deklarace daného katalogu je prefixovaná pomocí `catalog.<ID>`. Názvy katalogů (parametr `name`) se zobrazí uživateli.
 
 #### Registr digitalizace ####
