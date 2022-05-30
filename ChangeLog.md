@@ -1,5 +1,5 @@
 # Přehled změn #
-# verze 3.8 ([c6131dc0c42e8](https://github.com/proarc/proarc/releases/tag/v3.8)) #
+# verze 3.8 ([d7df969493](https://github.com/proarc/proarc/releases/tag/v3.8)) #
 
 [Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.8) všech změn.
 
