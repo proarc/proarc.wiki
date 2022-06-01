@@ -20,6 +20,7 @@
     * [Zvuk import](#zvuk-import)
       * [Automatická struktura](#Automatická-struktura)
     * [Kramerius reimport](#kramerius-reimport)
+      * [Foxml s odkazy na imageserver](#Import-foxml-s-odkazy-na-imageserver)
   * [Automatizace importu](#automatizace-importu)
 * [Pluginy](#pluginy)
 * [OCR](#ocr)
@@ -489,7 +490,7 @@ profile.ndk_periodical_kramerius_import.description= Profil pro Kramerius NDK Pe
 
 A mezi `import.profiles` je nutné doplnit příslušnou hodnotu `default_kramerius_import, ndk_monograph_kramerius_import, ndk_periodical_kramerius_import`
 
-#### Import foxml s odkazy na imageserver: ####
+#### Import foxml s odkazy na imageserver ####
 V případě, že foxml obsahují odkazy na imageserver je nutné pro importní profil vytvořit speciální importní soubor.
 V takovém případě je nutné disk imageserveru přímo připojit k serveru proarcu a dovolit uživateli, pod kterým apliakce běží, aby mohl z tohoto adresáře číst. 
 
