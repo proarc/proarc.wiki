@@ -496,9 +496,9 @@ Je nutné nastavit cesty (nahrazuje se část cesty imageserveru za cestu připo
 ```properties
 ## (3.8.1) Konfigurace pro foxml import s odkazy na imageserver (disk imageserveru musi byt propojeny k proarcu)
 ## (3.8.1) Cesta imageserveru, ktera se ma nahradit
-#import.foxml.imageServer.path=https:image.cz/path/
+import.foxml.imageServer.path=https:image.cz/path/
 ## (3.8.1) Cesta do slozky, kde je disk imageserveru namontovany
-#import.foxml.folder.path=/data/imageserver/
+import.foxml.folder.path=/data/imageserver/
 ```
 
 Nakonec je nutné nakonfigurovat [Konverze vstupních obrazových dat bez originálu TIFF](#konverze-vstupn%C3%ADch-obrazov%C3%BDch-dat-bez-origin%C3%A1lu-tiff) pro převod z jpg (jpeg) na tiff.
