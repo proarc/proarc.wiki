@@ -489,6 +489,19 @@ profile.ndk_periodical_kramerius_import.description= Profil pro Kramerius NDK Pe
 
 A mezi `import.profiles` je nutné doplnit příslušnou hodnotu `default_kramerius_import, ndk_monograph_kramerius_import, ndk_periodical_kramerius_import`
 
+V případě, že foxml obsahují odkazy na imageserver je nutné pro importní profil vytvořit speciální importní soubor.
+V takovém případě je nutné disk imageserveru přímo připojit k serveru proarcu a dovolit uživateli, pod kterým apliakce běží, aby mohl z tohoto adresáře číst. 
+
+Je nutné nastavit cesty (nahrazuje se část cesty imageserveru za cestu připojeného disku imageserveru.
+```properties
+## (3.8.1) Konfigurace pro foxml import s odkazy na imageserver (disk imageserveru musi byt propojeny k proarcu)
+## (3.8.1) Cesta imageserveru, ktera se ma nahradit
+#import.foxml.imageServer.path=https:image.cz/path/
+## (3.8.1) Cesta do slozky, kde je disk imageserveru namontovany
+#import.foxml.folder.path=/data/imageserver/
+```
+
+Nakonec je nutné nakonfigurovat [Konverze vstupních obrazových dat bez originálu TIFF](#konverze-vstupn%C3%ADch-obrazov%C3%BDch-dat-bez-origin%C3%A1lu-tiff) pro převod z jpg (jpeg) na tiff.
 
 ## Automatizace importu ##
 
