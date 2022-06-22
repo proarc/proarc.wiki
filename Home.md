@@ -4,6 +4,8 @@ Změnila se konfigurace Kakadu - nová hodnota pro element ```processor.kdu_ac.a
 
 
 ### Novinky ###
+Červen 22: Vydána verze [Jádro 3.8.1](https://github.com/proarc/proarc/releases/tag/v3.8.1) a [Klient 1.1.1](https://github.com/proarc/proarc-client/releases/tag/v1.1.1)
+
 Květen 25: Vydána verze [Jádro 3.8](https://github.com/proarc/proarc/releases/tag/v3.8)
 
 Prosinec 20 : Vydána verze [Klient 1.0.0](https://github.com/proarc/proarc-client/releases/tag/v1.0.0).   Aktuální verze nasazena na testovací server.
