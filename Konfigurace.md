@@ -1,6 +1,7 @@
 # Obsah #
 * [Konfigurace systému](#konfigurace-syst%C3%A9mu)
 * [Úložiště Fedora Commons](#%C3%9Alo%C5%BEi%C5%A1t%C4%9B-fedora-commons)
+* [Uložiště Akubra a Solr](#Akubra-a-Solr)
 * [Katalogy s metadaty](#katalogy-s-metadaty)
   * [Registr digitalizace](#registr-digitalizace)
   * [Aleph - XServer](#aleph---xserver)
@@ -44,6 +45,35 @@ Parametry pro připojení k úložišti Fedora.
 fedora.client.url=http://localhost:8080/fedora
 fedora.client.username=fedoraAdmin
 fedora.client.password=fedoraAdmin
+```
+
+## Akubra a Solr ##
+
+Pokud chcete používat uložiště AKUBRA, je nutné v konfigurační souboru změnit hodnotu na `AKUBRA`. (Defaultně je používaná hodnota FEDORA)
+```
+## This is main property for storage definition. Possible values are Fedora and Akubra.
+# Value "FEDORA" needs Fedora common instalation and value "AKUBRA" needs Solr as an index.
+# Default value is FEDORA
+proarc.storage=AKUBRA
+```
+
+!! Pozor, dále v tomto bodě se nekonfiguruje soubor proarc.cfg ale soubor akubra.cfg !!
+
+Pokud složka $PROARC_HOME neobsahuje soubor akubra.cfg je nutn0 ho vytvořit. Šablonou pro něj je soubor [zde](https://github.com/proarc/proarc/blob/development/proarc-common/src/main/resources/cz/cas/lib/proarc/common/config/akubra.properties)
+
+V souboru je nutné vyplnit správnou cestu k uložišti a struktuře datastreamStoru a objectStoru.
+```
+objectStore.path=${sys:user.home}/.proarc/data/objectStore
+objectStore.pattern=##/##
+datastreamStore.path=${sys:user.home}/.proarc/data/datastreamStore
+datastreamStore.pattern=##/##
+```
+
+Poté je nutné nakonfigurovat adresu, kde běží solr, jeho název indexu a přihlašovací jméno a heslo.
+```
+solrSearchLogin=proarc
+solrSearchPassword=proarc
+solrProcessingHost=http://localhost:8983/solr/search
 ```
 
 ## Katalogy s metadaty ##
