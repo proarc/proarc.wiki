@@ -85,7 +85,7 @@ Stáhnuté soubory umístěte do adresáře <solr_home>/server/solr/kramerius
 Otevřte administrační prostředí http://localhost:8983/.
 V administračním prostředí vytvořte nové jádro proarc. (name uveďte proarc, instanceDir rovnež. Ostatní může zůstat jak je implicitně předdefinováno.
 
-Do adresáře $PROARC_HOME nakopírujte konfigurační [soubor SOLRu](https://github.com/proarc/proarc/blob/development/proarc-common/src/main/resources/cz/cas/lib/proarc/common/config/akubra.properties) a nastavte proměnné dle [konfigurace]();
+Do adresáře $PROARC_HOME nakopírujte konfigurační [soubor SOLRu](https://github.com/proarc/proarc/blob/development/proarc-common/src/main/resources/cz/cas/lib/proarc/common/config/akubra.properties) a nastavte proměnné dle [konfigurace](https://github.com/proarc/proarc/wiki/Konfigurace#Akubra-a-Solr);
 
 Průběh indexování je popsán v bodě [Upgrade na AKUBRU](#upgrade-na-AKUBRU-a-SOLR)
 
