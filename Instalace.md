@@ -6,6 +6,7 @@
  * [Tomcat](#tomcat)
  * [ProArc](#proarc)
 * [Upgrade](#upgrade-z-verze-31-a-star%C5%A1%C3%AD)
+* [Upgrade na AKUBRU](#upgrade-na-AKUBRU-a-SOLR)
 
 # Požadavky na server #
 
@@ -149,3 +150,18 @@ Vzhledem k tomu, že od verze `3.5.18` jsou v náhledu vyhledávání nové info
 7. Během updatu se postupně zobrazují již updatované objekty objekty.
 
 V případě vypnutí/spadnutí serveru/aplikace během updatu je možné po opětovném stratu serveru/aplikace pokračovat od bodu 1. 
+
+# Upgrade na AKUBRU a SOLR #
+ProArc podporuje od verze `3.9` uložiště AKUBRA a k indexování SOLR. Je to nastavené tak, že si uživatel při instalaci zvolí, jaké uložiště chce používat. Aplikace podporuje obě varianty. 
+
+Konfigurace:
+1. v souboru proarc.cfg je potřeba nakonfigurovat typ uložiště na AKUBRU.
+2. Instalovat SOLR a nakonfigurovat ho.
+
+V aplikaci:
+1. Spustit aplikaci
+2. Přihlásit se do aplikace pod uživatelem s právy `superadmin`.
+3. V části hledat objekt v menu `Administrace` -> Spustit funkci `Indexovat všechny objekty do SOLRu`.
+4. Během indexování se postupně objevují data v SOLRu.
+
+V případě vypnutí/spadnutí serveru/aplikace během indexování je možné po opětovném stratu serveru/aplikace pokračovat od bodu 1. 
