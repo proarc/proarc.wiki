@@ -6,7 +6,6 @@
  * [SOLR](#solr)
  * [Tomcat](#tomcat)
  * [ProArc](#proarc)
-* [Upgrade](#upgrade-z-verze-31-a-star%C5%A1%C3%AD)
 * [Upgrade na AKUBRU](#upgrade-na-AKUBRU-a-SOLR)
 
 # Požadavky na server #
@@ -80,13 +79,13 @@ Po instalaci je nutné:
 Nejdříve je nutné stáhnout SOLR (vyvíjeno proti verzi 8.11) jako stamostatný [server](http://www.apache.org/dyn/closer.lua/lucene/solr/6.3.0). (Možnost mít SOLR jako vedlejší webovou aplikaci v rámci jednoho tomcatu už není podporována.Viz:https://wiki.apache.org/solr/WhyNoWar)
 Nainstalujte server dle [návodu](https://cwiki.apache.org/confluence/display/solr/Installing+Solr)
 
-Stáhněte si konfigurační soubory a slovníky buď z instalačního balíčku nebo přímo z git [repozitáře](https://github.com/ceskaexpedice/kramerius/tree/master/installation/solr-6.x/kramerius).
+Stáhněte si konfigurační soubory a slovníky buď z instalačního balíčku nebo přímo z git [repozitáře](https://github.com/proarc/proarc/blob/development/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/schema_v1.xml).
 Stáhnuté soubory umístěte do adresáře <solr_home>/server/solr/kramerius
 
 Otevřte administrační prostředí http://localhost:8983/.
 V administračním prostředí vytvořte nové jádro proarc. (name uveďte proarc, instanceDir rovnež. Ostatní může zůstat jak je implicitně předdefinováno.
 
-Do adresáře $PROARC_HOME nakopírujte konfigurační [soubor SOLRu]() a nastavte proměnné dle [konfigurace]();
+Do adresáře $PROARC_HOME nakopírujte konfigurační [soubor SOLRu](https://github.com/proarc/proarc/blob/development/proarc-common/src/main/resources/cz/cas/lib/proarc/common/config/akubra.properties) a nastavte proměnné dle [konfigurace]();
 
 Průběh indexování je popsán v bodě [Upgrade na AKUBRU](#upgrade-na-AKUBRU-a-SOLR)
 
