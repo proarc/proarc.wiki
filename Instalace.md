@@ -170,8 +170,8 @@ V případě vypnutí/spadnutí serveru/aplikace během updatu je možné po op�
 ProArc podporuje od verze `3.9` uložiště AKUBRA a k indexování SOLR. Je to nastavené tak, že si uživatel při instalaci zvolí, jaké uložiště chce používat. Aplikace podporuje obě varianty. 
 
 Konfigurace:
-1. v souboru proarc.cfg je potřeba nakonfigurovat typ uložiště na AKUBRU.
-2. Instalovat SOLR a nakonfigurovat ho.
+1. v souboru proarc.cfg je potřeba nakonfigurovat typ uložiště na AKUBRU. [Popis konfigurace](https://github.com/proarc/proarc/wiki/Konfigurace#Akubra-a-Solr)
+2. Instalovat SOLR a nakonfigurovat ho. [Popis instalace](https://github.com/proarc/proarc/wiki/Instalace#solr)
 
 V aplikaci:
 1. Spustit aplikaci
