@@ -721,7 +721,7 @@ Pro export Crossref/Cejsh je potřeba nakonfigurovat cestu k souboru, který obs
 
 ## Importy do instanci Krameria ##
 
-Od verze 4.0-prerelease
+Od verze 4.0-dev
 
 K dispozici je [Import do Krameria](https://github.com/proarc/proarc/issues/1432). Není to omězené na jednu instanci krameria, ale na seznam obdobně jako u registrátorů URN:NBn nebo katalogů metadata.
 
