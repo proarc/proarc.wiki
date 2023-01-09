@@ -719,6 +719,55 @@ Pro export Crossref/Cejsh je potřeba nakonfigurovat cestu k souboru, který obs
 # export.cejsh_crossref.journals.path=${proarc.home}/journalsInfo.xml
 ```
 
+## Importy do instanci Krameria ##
+
+Od verze 4.0-prerelease
+
+K dispozici je [Import do Krameria](https://github.com/proarc/proarc/issues/1432). Není to omězené na jednu instanci krameria, ale na seznam obdobně jako u registrátorů URN:NBn nebo katalogů metadata.
+
+Nejprve je nutné definovat id instancí
+
+```export.krameriusInstances=local, kram-test, kram-prod```
+
+Instance local slouží k exportu do uživatelkého adresáře uživatele, ostatní jsou konfiguracemi přímo konkrétních instancí. Aby vše fungovalo, je potřeba mít serveru ProArcu připojené importní disky Krameria.
+
+Struktura je vždy `export.krameriusInstance.[id instance].[pole]`
+
+### Lokální instance ###
+```export.krameriusInstance.local.title=Local```
+
+### Instance Krameriu ###
+
+Název instance (bez předepsaných hodnot)
+```export.krameriusInstance.kram-test.title=Kramerius - test```
+
+Test x Produkce (hodnoty test, prod)
+```export.krameriusInstance.kram-test.type=test```
+
+URL adresa, na které běží Kramerius API (musí být přístupné ze serveru ProArcu)
+```export.krameriusInstance.kram-test.url=urladdress```
+
+URL dotaz ke spuštění Importu (pro verzi Kramerius5 vypadá následovně)
+```export.krameriusInstance.kram-test.parametrizedImportQuery=/search/api/v4.6/processes/?def=parametrizedimport```
+
+URL dotaz ke zjištění stavu procesu (pro verzi Kramerius5 vypadá následovně)
+```export.krameriusInstance.kram-test.stateQuery=/search/api/v4.6/processes?uuid=```
+
+Přihlašovací jméno uživete pro import do Krameria
+```export.krameriusInstance.kram-test.username=login```
+
+Heslo uživete pro import do Krameria
+```export.krameriusInstance.kram-test.passwd=password```
+
+Cesta, do které namapován importní disk Krameria
+```export.krameriusInstance.kram-test.exportFolder=C:/Temp/ProArc/autoImport/kramerius-test/```
+
+Cesta, na serveru Krameria, kde je importní složka
+```export.krameriusInstance.kram-test.krameriusImportFoxmlFolder=/opt/app-root/src/.kramerius4/import/```
+
+Parametr, zda se má po úspěšném importu vyexportovaný soubor smazat (hodnotu true, false)
+```export.krameriusInstance.kram-test.deleteAfterImport=true```
+
 
 ## Metadata ##
 ### Mods - Description Standard ###
