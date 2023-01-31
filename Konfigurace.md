@@ -27,6 +27,7 @@
 * [OCR](#ocr)
 * [URN:NBN](#urnnbn)
 * [Exporty](#exporty)
+* [Instance Krameria](#instance-krameria)
 * [Metadata](#metadata)
 * [Workflow](#workflow)
   * [Material - cesty](#Material-cesty)
@@ -736,38 +737,81 @@ Struktura je vždy `krameriusInstance.[id instance].[pole]`
 ### Lokální instance ###
 ```krameriusInstance.local.title=Local```
 
-### Instance Krameriu ###
+### Nastavení instancí Krameriů ###
 
-Název instance (bez předepsaných hodnot)
-```krameriusInstance.kramerius5.title=Kramerius - test```
+```properties
+# Název instance (bez předepsaných hodnot)
+krameriusInstance.kramerius5.title=Kramerius 5
+krameriusInstance.kramerius7.title=Kramerius 7
 
-Test x Produkce (hodnoty test, prod)
-```krameriusInstance.kramerius5.type=test```
+# Verze krameria 
+# rozhodujíjí je první číslo, ostatní se ignoruje
+krameriusInstance.kramerius5.version=5.12.1
+krameriusInstance.kramerius7.version=7.0.1
 
-URL adresa, na které běží Kramerius API (musí být přístupné ze serveru ProArcu)
-```krameriusInstance.kram-test.url=urladdress```
+# Test x Produkce (hodnoty test, prod)
+krameriusInstance.kramerius5.type=prod
+krameriusInstance.kramerius7.type=test
 
-URL dotaz ke spuštění Importu (pro verzi Kramerius5 vypadá následovně)
-```krameriusInstance.kram-test.parametrizedImportQuery=/search/api/v4.6/processes/?def=parametrizedimport```
+# URL adresa, na které běží Kramerius API (musí být přístupné ze serveru ProArcu)
+krameriusInstance.kramerius5.url=urladdress
+krameriusInstance.kramerius7.url=urladdress
 
-URL dotaz ke zjištění stavu procesu (pro verzi Kramerius5 vypadá následovně)
-```krameriusInstance.kram-test.stateQuery=/search/api/v4.6/processes?uuid=```
+# URL adresa pro přihlášení
+# Pouze pro verzi 7 - není třeba měnit
+krameriusInstance.kramerius7.urlLogin=/auth/realms/kramerius/protocol/openid-connect/token
 
-Přihlašovací jméno uživete pro import do Krameria
-```krameriusInstance.kram-test.username=login```
+# URL dotaz ke spuštění Importu
+# Odlišný endpoint API pro Kramerius 5 a 7 - není třeba měnit
+krameriusInstance.kramerius5.urlParametrizedImportQuery=/search/api/v4.6/processes/?def=parametrizedimport
+krameriusInstance.kramerius7.urlParametrizedImportQuery=/search/api/admin/v7.0/processes
 
-Heslo uživete pro import do Krameria
-```krameriusInstance.kram-test.passwd=password```
+# URL dotaz ke zjištění stavu procesu
+# Odlišný endpoint API pro Kramerius 5 a 7 - není třeba měnit
+krameriusInstance.kramerius5.urlStateQuery=/search/api/v4.6/processes?uuid=
+krameriusInstance.kramerius7.urlStateQuery=/search/api/admin/v7.0/processes/by_process_uuid/
 
-Cesta, do které namapován importní disk Krameria
-```krameriusInstance.kram-test.exportFolder=C:/Temp/ProArc/autoImport/kramerius-test/```
+# URL dotaz pro download FOXML
+# Pouze pro verzi 7 - není třeba měnit
+krameriusInstance.kramerius7.urlDownloadFoxml=/search/api/client/v7.0/items/
 
-Cesta, na serveru Krameria, kde je importní složka
-```krameriusInstance.kram-test.krameriusImportFoxmlFolder=/opt/app-root/src/.kramerius4/import/```
+# URL dotaz pro zobrazení JPG
+# Pouze pro verzi 7 - není třeba měnit
+krameriusInstance.kramerius7.urlImage=/search/iiif/
 
-Parametr, zda se má po úspěšném importu vyexportovaný soubor smazat (hodnotu true, false)
-```krameriusInstance.kram-test.deleteAfterImport=true```
+# Přihlašovací jméno uživete do Krameria
+# Tento uživatel musí mít v Krameriovi správná oprávnění
+krameriusInstance.kramerius5.username=login
+krameriusInstance.kramerius7.username=login
 
+# Heslo uživete pro import do Krameria
+krameriusInstance.kramerius5.passwd=*****
+krameriusInstance.kramerius7.passwd=*****
+
+# Client Id pro Keycloak
+# Pouze pro verzi 7
+krameriusInstance.kramerius7.clientId=krameriusClient
+
+# Client Secret pro Keycloak
+# Pouze pro verzi 7
+krameriusInstance.kramerius7.clientSecret=*****
+
+# Grant type pro Keycloak
+# Pouze pro verzi 7
+krameriusInstance.kramerius7.grantType=password
+
+# Cesta, do které namapován importní disk Krameria
+krameriusInstance.kramerius5.exportFolder=/Temp/ProArc/autoImport/kramerius-test/
+krameriusInstance.kramerius7.exportFolder=/Temp/ProArc/autoImport/kramerius-test/
+
+# Cesta, na serveru Krameria, kde je importní složka
+# Pouze pro verzi 5
+krameriusInstance.kramerius5.krameriusImportFoxmlFolder=/opt/app-root/src/.kramerius4/import/
+
+# Parametr, zda se má po úspěšném importu vyexportovaný soubor smazat (hodnotu true, false)
+krameriusInstance.kramerius5.deleteAfterImport=true
+krameriusInstance.kramerius7.deleteAfterImport=false
+```
 
 ## Metadata ##
 ### Mods - Description Standard ###
