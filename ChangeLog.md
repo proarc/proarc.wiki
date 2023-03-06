@@ -1,4 +1,8 @@
 # Přehled změn #
+# verze 4.0.0 ([b7cbcda](https://github.com/proarc/proarc/releases/tag/v4.0.0)) #
+
+[Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-4.0.0) všech změn.
+
 # verze 3.8 ([d7df969493](https://github.com/proarc/proarc/releases/tag/v3.8)) #
 
 [Seznam](https://github.com/proarc/proarc/issues?utf8=%E2%9C%93&q=label%3ARelease-3.8) všech změn.
