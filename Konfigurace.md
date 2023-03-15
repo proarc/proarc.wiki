@@ -237,7 +237,7 @@ Metoda použitá pro zmenšování obrázků. Metodu lze nastavit pro náhled i 
 import.image.java.scalingMethod=BICUBIC_STEPPED
 ```
 
-Parametry pro vytvoření náhledu z původního skenu.
+Parametry pro vytvoření náhledu z původního skenu / pdf
 ```properties
 ## PREVIEW datastream
 # max width to scale origin scan
@@ -248,7 +248,7 @@ import.image.preview.maxHeight=1000
 import.image.preview.java.scalingMethod=${import.image.java.scalingMethod}
 ```
 
-Parametry pro vytvoření ikony z původního skenu.
+Parametry pro vytvoření ikony z původního skenu / pdf
 ```properties
 ## THUMBNAIL datastream
 # max width to scale origin scan
