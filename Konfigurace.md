@@ -28,7 +28,7 @@
 * [URN:NBN](#urnnbn)
 * [Exporty](#exporty)
 * [Instance Krameria](#instance-krameria)
-* [Metadata](#metadata)
+* [Metadata MODS](#metadata)
 * [Workflow](#workflow)
   * [Material - cesty](#Material-cesty)
 * [Vyhledavání objektů](#Vyhledávání-objektů)
