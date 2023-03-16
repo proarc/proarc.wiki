@@ -823,6 +823,14 @@ Defaultně je nastavená hodnota v elementu *<RecordInfo:DescriptionStandard>* n
 metadata.mods.rules=rda
 ```
 
+### Mods - Location / PhysicalLocation ###
+
+Defaultně je nastaveno několik málo identifikátorů Sigla. Pro rozšíření stačí doplnit další, které chcete mít mezi povolenými hodnotami. Pro omezení stačí hodnoty odebrat. Zde stačí přepsat propertu, nemusí se kvůli tomu restartovat aplikace.
+
+```properties
+# Default list of accepted Sigla Ids
+metadata.mods.location.physicalLocation.sigla=ABA007, ABA010, ABE370, ABG001, BOA001, HBG001, HKA001   
+```
 
 ## Workflow ##
 ### Material cesty ###
