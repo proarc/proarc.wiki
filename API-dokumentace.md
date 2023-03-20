@@ -79,7 +79,7 @@ paths:
                 $ref: "#/components/schemas/SmartGwtResponse"
 ```
 
-### CEJSH
+### Cejsh
 ```properties
   /export/cejsh:
     post:
@@ -107,7 +107,7 @@ paths:
 ```
 
 
-### CROSSREF
+### Crossref
 ```properties
     /export/crossref:
     post:
@@ -134,7 +134,7 @@ paths:
                 $ref: "#/components/schemas/SmartGwtResponse"
 ```
 
-### DATASTREAM
+### Datastream
 ```properties
   /export/datastream:
     post:
@@ -171,7 +171,7 @@ paths:
 ```
 
 
-### DESA
+### Desa
 ```properties
   /export/desa:
     get:
@@ -226,7 +226,7 @@ paths:
 				
 ```
 
-### KRAMERIUS 
+### Kramerius 
 ```properties
   /export/kramerius4:
     get:
@@ -281,7 +281,7 @@ paths:
 
 ```
 
-### KWIS
+### Kwis
 ```properties
   /export/kwis:
     post:
@@ -315,7 +315,7 @@ paths:
 				
 ```
 
-### NDK
+### Ndk
 ```properties
   /export/ndk:
     post:
@@ -351,7 +351,7 @@ paths:
                 $ref: "#/components/schemas/SmartGwtResponse"
 ```
 
-### REEXPORT
+### reexport
 ```properties				
   /export/reexport:
     post:
@@ -378,7 +378,7 @@ paths:
 			
 ```
 
-### VALID EXPORTS
+### Seznam validních exportů
 ```properties	
   /export/validExports:
     get:
@@ -453,9 +453,12 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/MetadataList"
-				
-IMPORT
+```
 
+## Import
+
+### Seznam všech procesů
+```properties	
   /import/batch:
     get:
       summary: "GET import/batch"
@@ -537,8 +540,10 @@ IMPORT
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
-				
-  /import/batch:
+```
+
+### Úprava procesu
+```properties	
     put:
       summary: "PUT import/batch"
       operationId: "updateBatch"
@@ -587,7 +592,10 @@ IMPORT
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
+```
 
+### Nový importní proces
+```properties	
   /import/batch:
     post:
       summary: "POST import/batch"
@@ -624,7 +632,10 @@ IMPORT
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
+```
 
+### Seznam všech objektů v importní dávce
+```properties	
   /import/batch/item:
     get:
       summary: "GET import/batch/item"
