@@ -1,3 +1,8 @@
+Dokumentace API pro aplikaci ProArc vygenerovaná pomocí Intellij IDEA ve formátu OpenAPI.
+
+
+# Základní info
+
 ```properties
 openapi: "3.0.3"
 info:
@@ -6,11 +11,12 @@ info:
   version: "1.0.0"
 servers:
   - url: "https://localhost:8080"
-
 paths:
-## EXPORT ##  
+```
+## EXPORT
 
-### ALEPH EXPORT ###
+### ALEPH
+```properties
   /export/alephexport:
     get:
       summary: "GET export/alephexport"
@@ -24,8 +30,10 @@ paths:
                 type: "array"
                 items:
                   type: "string"
+```
 
-### ARCHIVE EXPORT ###
+### Archive
+```properties
   /export/archive:
     post:
       summary: "POST export/archive"
@@ -58,9 +66,10 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
-				
- ### CEJSH EXPORT ###
+```
 
+### CEJSH
+```properties
   /export/cejsh:
     post:
       summary: "POST export/cejsh"
@@ -84,8 +93,11 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
-  
-  ### CROSSREF ###
+```
+
+
+### CROSSREF
+```properties
     /export/crossref:
     post:
       summary: "POST export/crossref"
@@ -109,9 +121,10 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
-	
-	### DATASTREAM ###
-	
+```
+
+### DATASTREAM
+```properties
   /export/datastream:
     post:
       summary: "POST export/datastream"
@@ -144,7 +157,11 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
-### DESA ###
+```
+
+
+### DESA
+```properties
   /export/desa:
     get:
       summary: "GET export/desa"
@@ -163,7 +180,6 @@ paths:
               schema:
                 $ref: "#/components/schemas/Response"
 
-### DESA ###
   /export/desa:
     post:
       summary: "POST export/desa"
@@ -197,7 +213,10 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 				
-### KRAMERIUS ###
+```
+
+### KRAMERIUS 
+```properties
   /export/kramerius4:
     get:
       summary: "GET export/kramerius4"
@@ -215,8 +234,6 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
-				
-### KRAMERIUS ###
 				
   /export/kramerius4:
     post:
@@ -250,8 +267,11 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
-				
-### KWIS ###
+
+```
+
+### KWIS
+```properties
   /export/kwis:
     post:
       summary: "POST export/kwis"
@@ -282,7 +302,10 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 				
+```
 
+### NDK
+```properties
   /export/ndk:
     post:
       summary: "POST export/ndk"
@@ -315,8 +338,11 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
-				
-				  /export/reexport:
+```
+
+### REEXPORT
+```properties				
+  /export/reexport:
     post:
       summary: "POST export/reexport"
       operationId: "reexport"
@@ -338,7 +364,11 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
-				
+			
+```
+
+### VALID EXPORTS
+```properties	
   /export/validExports:
     get:
       summary: "GET export/validExports"
@@ -357,8 +387,12 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 				
- BIBLIOGRAFICKE KATALOGY
- 
+```
+
+## BIBLIO KATALOG
+
+### Seznam všech katalogů
+```properties
    /bibliographies:
     get:
       summary: "GET bibliographies"
@@ -376,8 +410,12 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
-				
-				  /bibliographies/query:
+
+```
+
+### Vyhledání v katalogu
+```properties				
+/bibliographies/query:
     get:
       summary: "GET bibliographies/query"
       operationId: "find"
