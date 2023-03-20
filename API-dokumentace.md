@@ -24,7 +24,7 @@ paths:
 * [Kwis](#Kwis)
 * [Ndk](#Ndk)
 * [Reexport](#Reexport)
-* [Validní exporty](#Valid-export)
+* [Validní exporty](#Valid-exports)
 
 ### Aleph
 ```properties
