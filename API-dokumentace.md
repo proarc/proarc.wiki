@@ -13,9 +13,10 @@ servers:
   - url: "https://localhost:8080"
 paths:
 ```
-## EXPORT
+## Export
+* 
 
-### ALEPH
+### Aleph
 ```properties
   /export/alephexport:
     get:
