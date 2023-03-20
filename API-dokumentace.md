@@ -1,0 +1,4330 @@
+```properties
+openapi: "3.0.3"
+info:
+  title: "proarc API"
+  description: "proarc API"
+  version: "1.0.0"
+servers:
+  - url: "https://localhost:8080"
+
+paths:
+## EXPORT ##  
+
+### ALEPH EXPORT ###
+  /export/alephexport:
+    get:
+      summary: "GET export/alephexport"
+      operationId: "alephExportState"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                type: "array"
+                items:
+                  type: "string"
+
+### ARCHIVE EXPORT ###
+  /export/archive:
+    post:
+      summary: "POST export/archive"
+      operationId: "newArchive"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "package"
+              - "ignoreMissingUrnNbn"
+              - "isBagit"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+                package:
+                  type: "string"
+                ignoreMissingUrnNbn:
+                  type: "boolean"
+                isBagit:
+                  type: "boolean"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+				
+ ### CEJSH EXPORT ###
+
+  /export/cejsh:
+    post:
+      summary: "POST export/cejsh"
+      operationId: "newCejshExport"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+  
+  ### CROSSREF ###
+    /export/crossref:
+    post:
+      summary: "POST export/crossref"
+      operationId: "newCrossrefExport"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+	
+	### DATASTREAM ###
+	
+  /export/datastream:
+    post:
+      summary: "POST export/datastream"
+      operationId: "datastream"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "dsid"
+              - "hierarchy"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+                dsid:
+                  type: "array"
+                  items:
+                    type: "string"
+                hierarchy:
+                  type: "boolean"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+### DESA ###
+  /export/desa:
+    get:
+      summary: "GET export/desa"
+      operationId: "getDesaExport"
+      parameters:
+      - name: "token"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/octet-stream:
+              schema:
+                $ref: "#/components/schemas/Response"
+
+### DESA ###
+  /export/desa:
+    post:
+      summary: "POST export/desa"
+      operationId: "newDesaExport"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "hierarchy"
+              - "forDownload"
+              - "dryRun"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+                hierarchy:
+                  type: "boolean"
+                forDownload:
+                  type: "boolean"
+                dryRun:
+                  type: "boolean"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+				
+### KRAMERIUS ###
+  /export/kramerius4:
+    get:
+      summary: "GET export/kramerius4"
+      operationId: "krameriusInstances"
+      parameters:
+      - name: "krameriusInstanceId"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+				
+### KRAMERIUS ###
+				
+  /export/kramerius4:
+    post:
+      summary: "POST export/kramerius4"
+      operationId: "kramerius4"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "policy"
+              - "hierarchy"
+              - "krameriusInstance"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+                policy:
+                  type: "string"
+                hierarchy:
+                  type: "boolean"
+                krameriusInstance:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+				
+### KWIS ###
+  /export/kwis:
+    post:
+      summary: "POST export/kwis"
+      operationId: "newKwisExport"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "policy"
+              - "hierarchy"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+                policy:
+                  type: "string"
+                hierarchy:
+                  type: "boolean"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+				
+
+  /export/ndk:
+    post:
+      summary: "POST export/ndk"
+      operationId: "newNdkExport"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "package"
+              - "ignoreMissingUrnNbn"
+              - "isBagit"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+                package:
+                  type: "string"
+                ignoreMissingUrnNbn:
+                  type: "boolean"
+                isBagit:
+                  type: "boolean"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+				
+				  /export/reexport:
+    post:
+      summary: "POST export/reexport"
+      operationId: "reexport"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "id"
+              properties:
+                id:
+                  type: "integer"
+                  format: "int32"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+				
+  /export/validExports:
+    get:
+      summary: "GET export/validExports"
+      operationId: "validExports"
+      parameters:
+      - name: "model"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+				
+ BIBLIOGRAFICKE KATALOGY
+ 
+   /bibliographies:
+    get:
+      summary: "GET bibliographies"
+      operationId: "findCatalog"
+      parameters:
+      - name: "id"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+				
+				  /bibliographies/query:
+    get:
+      summary: "GET bibliographies/query"
+      operationId: "find"
+      parameters:
+      - name: "catalog"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "fieldName"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "value"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/MetadataList"
+				
+IMPORT
+
+  /import/batch:
+    get:
+      summary: "GET import/batch"
+      operationId: "listBatches"
+      parameters:
+      - name: "id"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "state"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "createFrom"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "createTo"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "modifiedFrom"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "modifiedTo"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "description"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "profile"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "userId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "priority"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "_startRow"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "_size"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "_sortBy"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+				
+  /import/batch:
+    put:
+      summary: "PUT import/batch"
+      operationId: "updateBatch"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "id"
+              - "parentPid"
+              - "state"
+              - "profile"
+              properties:
+                id:
+                  type: "integer"
+                  format: "int32"
+                parentPid:
+                  type: "string"
+                state:
+                  type: "string"
+                  enum:
+                  - "EMPTY"
+                  - "LOADING"
+                  - "LOADING_FAILED"
+                  - "LOADED"
+                  - "INGESTING"
+                  - "INGESTING_FAILED"
+                  - "INGESTED"
+                  - "STOPPED"
+                  - "EXPORTING"
+                  - "EXPORT_FAILED"
+                  - "EXPORT_DONE"
+                  - "REINDEXING"
+                  - "REINDEX_FAILED"
+                  - "REINDEX_DONE"
+                  - "UPLOADING"
+                  - "UPLOAD_FAILED"
+                  - "UPLOAD_DONE"
+                profile:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /import/batch:
+    post:
+      summary: "POST import/batch"
+      operationId: "newBatch"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "folderPath"
+              - "device"
+              - "indices"
+              - "profile"
+              - "priority"
+              properties:
+                folderPath:
+                  type: "string"
+                device:
+                  type: "string"
+                indices:
+                  type: "boolean"
+                profile:
+                  type: "string"
+                priority:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/xml:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /import/batch/item:
+    get:
+      summary: "GET import/batch/item"
+      operationId: "listBatchItems"
+      parameters:
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "_startRow"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /import/batch/item:
+    delete:
+      summary: "DELETE import/batch/item"
+      operationId: "deleteBatchItem"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /import/batch/item:
+    delete:
+      summary: "DELETE import/batch/item"
+      operationId: "deleteBatchItem"
+      parameters:
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+
+  /import/batch/unlockFolder:
+    post:
+      summary: "POST import/batch/unlockFolder"
+      operationId: "unlockFolder"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "folderPath"
+              - "id"
+              properties:
+                folderPath:
+                  type: "string"
+                id:
+                  type: "integer"
+                  format: "int32"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/xml:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /import/batchStopped:
+    post:
+      summary: "POST import/batchStopped"
+      operationId: "stopBatch"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "id"
+              properties:
+                id:
+                  type: "integer"
+                  format: "int32"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/xml:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /import/batches:
+    post:
+      summary: "POST import/batches"
+      operationId: "newBatches"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "folderPath"
+              - "device"
+              - "indices"
+              - "profile"
+              - "priority"
+              properties:
+                folderPath:
+                  type: "string"
+                device:
+                  type: "string"
+                indices:
+                  type: "boolean"
+                profile:
+                  type: "string"
+                priority:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/xml:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /import/folder:
+    get:
+      summary: "GET import/folder"
+      operationId: "listFolder"
+      parameters:
+      - name: "folder"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "profile"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "_startRow"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+          default: "-1"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/xml:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /import/generate:
+    post:
+      summary: "POST import/generate"
+      operationId: "newBatch"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "folderPath"
+              properties:
+                folderPath:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/xml:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /import/processingBatches:
+    get:
+      summary: "GET import/processingBatches"
+      operationId: "listProcessingBatches"
+      parameters:
+      - name: "state"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+ OBJEKTY
+
+  /object:
+    post:
+      summary: "POST object"
+      operationId: "newObject"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "model"
+              - "pid"
+              - "parent"
+              - "seriesDateFrom"
+              - "seriesDateTo"
+              - "seriesDaysIncluded"
+              - "seriesPartNumberFrom"
+              - "xml"
+              - "jobId"
+              - "catalogId"
+              - "createObject"
+              - "validate"
+              properties:
+                model:
+                  type: "string"
+                pid:
+                  type: "string"
+                parent:
+                  type: "string"
+                seriesDateFrom:
+                  $ref: "#/components/schemas/LocalDateParam"
+                seriesDateTo:
+                  $ref: "#/components/schemas/LocalDateParam"
+                seriesDaysIncluded:
+                  type: "array"
+                  items:
+                    type: "integer"
+                    format: "int32"
+                seriesPartNumberFrom:
+                  type: "integer"
+                  format: "int32"
+                xml:
+                  type: "string"
+                jobId:
+                  $ref: "#/components/schemas/BigDecimal"
+                catalogId:
+                  type: "string"
+                createObject:
+                  type: "boolean"
+                validate:
+                  type: "boolean"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object:
+    delete:
+      summary: "DELETE object"
+      operationId: "deleteObject"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object:
+    delete:
+      summary: "DELETE object"
+      operationId: "deleteObject"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "hierarchy"
+        in: "query"
+        required: true
+        schema:
+          type: "boolean"
+          default: "true"
+      - name: "purge"
+        in: "query"
+        required: true
+        schema:
+          type: "boolean"
+          default: "false"
+      - name: "restore"
+        in: "query"
+        required: true
+        schema:
+          type: "boolean"
+          default: "false"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/atm:
+    get:
+      summary: "GET object/atm"
+      operationId: "getAtm"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/atm:
+    put:
+      summary: "PUT object/atm"
+      operationId: "updateAtm"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "batchId"
+              - "owner"
+              - "device"
+              - "organization"
+              - "status"
+              - "userProcessor"
+              - "model"
+              - "donator"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+                owner:
+                  type: "string"
+                device:
+                  type: "string"
+                organization:
+                  type: "string"
+                status:
+                  type: "string"
+                userProcessor:
+                  type: "string"
+                model:
+                  type: "string"
+                donator:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+
+  /object/changeClippingsTitleToNdkMonographTitle:
+    post:
+      summary: "POST object/changeClippingsTitleToNdkMonographTitle"
+      operationId: "changeClippingsTitleToNdkMonographTitle"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeClippingsVolumeToNdkMonographVolume:
+    post:
+      summary: "POST object/changeClippingsVolumeToNdkMonographVolume"
+      operationId: "changeClippingsVolumeToNdkMonographVolume"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeK4MonographToNdkMonographVolume:
+    post:
+      summary: "POST object/changeK4MonographToNdkMonographVolume"
+      operationId: "changeK4MonographToNdkMonographVolume"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeK4MonographUnitToNdkMonographVolume:
+    post:
+      summary: "POST object/changeK4MonographUnitToNdkMonographVolume"
+      operationId: "changeK4MonographUnitToNdkMonographVolume"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeK4PeriodicalIssueToNdkPeriodicalIssue:
+    post:
+      summary: "POST object/changeK4PeriodicalIssueToNdkPeriodicalIssue"
+      operationId: "changeK4PeriodicalIssueToNdkPeriodicalIssue"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeK4PeriodicalToNdkPeriodical:
+    post:
+      summary: "POST object/changeK4PeriodicalToNdkPeriodical"
+      operationId: "changeK4PeriodicalToNdkPeriodical"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeK4PeriodicalVolumeToNdkPeriodicalVolume:
+    post:
+      summary: "POST object/changeK4PeriodicalVolumeToNdkPeriodicalVolume"
+      operationId: "changeK4PeriodicalVolumeToNdkPeriodicalVolume"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeNdkCartographicToOldPrintCartographic:
+    post:
+      summary: "POST object/changeNdkCartographicToOldPrintCartographic"
+      operationId: "changeNdkCartographicToOldprintCartographic"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeNdkChapterToOldPrintChapter:
+    post:
+      summary: "POST object/changeNdkChapterToOldPrintChapter"
+      operationId: "changeNdkChapterToOldprintChapter"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeNdkMonographSupplementToOldPrintMonographSupplement:
+    post:
+      summary: "POST object/changeNdkMonographSupplementToOldPrintMonographSupplement"
+      operationId: "changeNdkMonographSupplementToOldPrintSupplement"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeNdkMonographTitleToClippingsTitle:
+    post:
+      summary: "POST object/changeNdkMonographTitleToClippingsTitle"
+      operationId: "changeNdkMonographTitleToClippingsTitle"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeNdkMonographTitleToNdkMonographVolume:
+    post:
+      summary: "POST object/changeNdkMonographTitleToNdkMonographVolume"
+      operationId: "changeNdkMonographTitleToNdkMonographVolume"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeNdkMonographVolumeToClippingsVolume:
+    post:
+      summary: "POST object/changeNdkMonographVolumeToClippingsVolume"
+      operationId: "changeNdkMonographVolumeToClippingsVolume"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeNdkMonographVolumeToNdkMonographTitle:
+    post:
+      summary: "POST object/changeNdkMonographVolumeToNdkMonographTitle"
+      operationId: "changeNdkMonographVolumeToNdkMonographTitle"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeNdkMonographVolumeToOldPrintMonographVolume:
+    post:
+      summary: "POST object/changeNdkMonographVolumeToOldPrintMonographVolume"
+      operationId: "changeNdkMonographVolumeToOldprintMonographVolume"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeNdkMusicSheetToOldPrintMusicSheet:
+    post:
+      summary: "POST object/changeNdkMusicSheetToOldPrintMusicSheet"
+      operationId: "changeNdkMusicsheetToOldprintMusicsheet"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeNdkPageToPage:
+    post:
+      summary: "POST object/changeNdkPageToPage"
+      operationId: "changeNdkPageToPage"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeNdkPageToSttPage:
+    post:
+      summary: "POST object/changeNdkPageToSttPage"
+      operationId: "changeNdkPageToSttPage"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeNdkPictureToOldPrintGraphic:
+    post:
+      summary: "POST object/changeNdkPictureToOldPrintGraphic"
+      operationId: "changeNdkPictureToOldprintGraphic"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeOldPrintCartographicToNdkCartographic:
+    post:
+      summary: "POST object/changeOldPrintCartographicToNdkCartographic"
+      operationId: "changeOldprintCartographicToNdkCartographic"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeOldPrintChapterToNdkChapter:
+    post:
+      summary: "POST object/changeOldPrintChapterToNdkChapter"
+      operationId: "changeOldprintChapterToNdkChapter"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+
+  /object/changeOldPrintGraphicToNdkPicture:
+    post:
+      summary: "POST object/changeOldPrintGraphicToNdkPicture"
+      operationId: "changeOldprintGraphicToNdkPicture"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeOldPrintMonographSupplementToNdkMonographSupplement:
+    post:
+      summary: "POST object/changeOldPrintMonographSupplementToNdkMonographSupplement"
+      operationId: "changeOldPrintSupplementToNdkMonographSupplement"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeOldPrintMonographVolumeToNdkMonographVolume:
+    post:
+      summary: "POST object/changeOldPrintMonographVolumeToNdkMonographVolume"
+      operationId: "changeOldPrintMonographVolumeToNdkMonographVolume"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeOldPrintMusicSheetToNdkMusicSheet:
+    post:
+      summary: "POST object/changeOldPrintMusicSheetToNdkMusicSheet"
+      operationId: "changeSttMusicsheetToNdkMusicsheet"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changePageToNdkPage:
+    post:
+      summary: "POST object/changePageToNdkPage"
+      operationId: "changePageToNdkPage"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/changeSttPageToNdkPage:
+    post:
+      summary: "POST object/changeSttPageToNdkPage"
+      operationId: "changeSttPageToNdkPage"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/copyObject:
+    post:
+      summary: "POST object/copyObject"
+      operationId: "copyObject"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "batchId"
+              - "model"
+              properties:
+                pid:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+                model:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/createPid:
+    get:
+      summary: "GET object/createPid"
+      operationId: "createPid"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StringRecord"
+
+  /object/dc:
+    get:
+      summary: "GET object/dc"
+      operationId: "getDublinCore"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/xml:
+              schema:
+                $ref: "#/components/schemas/DublinCoreRecord"
+
+
+  /object/dc:
+    get:
+      summary: "GET object/dc"
+      operationId: "getDublinCoreJson"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DublinCoreRecord"
+
+  /object/dc:
+    put:
+      summary: "PUT object/dc"
+      operationId: "updateDublinCore"
+      requestBody:
+        content:
+          text/xml:
+            schema:
+              $ref: "#/components/schemas/DublinCoreRecord"
+          application/xml:
+            schema:
+              $ref: "#/components/schemas/DublinCoreRecord"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/xml:
+              schema:
+                $ref: "#/components/schemas/DublinCoreRecord"
+
+  /object/dissemination:
+    get:
+      summary: "GET object/dissemination"
+      operationId: "getDissemination"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "datastream"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/Response"
+
+  /object/dissemination:
+    post:
+      summary: "POST object/dissemination"
+      operationId: "updateDissemination"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/dissemination:
+    delete:
+      summary: "DELETE object/dissemination"
+      operationId: "deleteDissemination"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "datastream"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/full:
+    get:
+      summary: "GET object/full"
+      operationId: "getFull"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/Response"
+
+  /object/generateJp2:
+    post:
+      summary: "POST object/generateJp2"
+      operationId: "generateJp2"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "generateType"
+              - "model"
+              properties:
+                pid:
+                  type: "string"
+                generateType:
+                  type: "string"
+                model:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/lockObject:
+    post:
+      summary: "POST object/lockObject"
+      operationId: "lockObject"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/member:
+    get:
+      summary: "GET object/member"
+      operationId: "findMembers"
+      parameters:
+      - name: "parent"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "root"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/member:
+    put:
+      summary: "PUT object/member"
+      operationId: "setMembers"
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SetMemberRequest"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/member:
+    put:
+      summary: "PUT object/member"
+      operationId: "setMembers"
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              required:
+              - "parent"
+              - "batchId"
+              - "pid"
+              properties:
+                parent:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/member:
+    post:
+      summary: "POST object/member"
+      operationId: "addMembers"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "parent"
+              - "pid"
+              - "batchId"
+              properties:
+                parent:
+                  type: "string"
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/member:
+    delete:
+      summary: "DELETE object/member"
+      operationId: "deleteMembers"
+      parameters:
+      - name: "parent"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/member/move:
+    put:
+      summary: "PUT object/member/move"
+      operationId: "moveMembers"
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/MoveMembersRequest"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/member/move:
+    put:
+      summary: "PUT object/member/move"
+      operationId: "moveMembers"
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              required:
+              - "srcPid"
+              - "dstPid"
+              - "batchId"
+              - "pid"
+              properties:
+                srcPid:
+                  type: "string"
+                dstPid:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/metamodel:
+    get:
+      summary: "GET object/metamodel"
+      operationId: "listModels"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/mods/addAuthority:
+    put:
+      summary: "PUT object/mods/addAuthority"
+      operationId: "addAuthority"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "batchId"
+              - "timestamp"
+              - "jsonData"
+              - "editorId"
+              properties:
+                pid:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+                timestamp:
+                  type: "integer"
+                  format: "int64"
+                jsonData:
+                  type: "string"
+                editorId:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/mods/addBrackets:
+    post:
+      summary: "POST object/mods/addBrackets"
+      operationId: "updatePagesAddBrackets"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pids"
+              - "batchId"
+              properties:
+                pids:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/mods/custom:
+    get:
+      summary: "GET object/mods/custom"
+      operationId: "getDescriptionMetadata"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "editorId"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/mods/custom:
+    put:
+      summary: "PUT object/mods/custom"
+      operationId: "updateDescriptionMetadata"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "batchId"
+              - "editorId"
+              - "timestamp"
+              - "jsonData"
+              - "xmlData"
+              - "jobId"
+              - "MetaModelRecord"
+              - "ignoreValidation"
+              - "standard"
+              properties:
+                pid:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+                editorId:
+                  type: "string"
+                timestamp:
+                  type: "integer"
+                  format: "int64"
+                jsonData:
+                  type: "string"
+                xmlData:
+                  type: "string"
+                jobId:
+                  $ref: "#/components/schemas/BigDecimal"
+                MetaModelRecord:
+                  type: "string"
+                ignoreValidation:
+                  type: "boolean"
+                standard:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/mods/editorPages:
+    put:
+      summary: "PUT object/mods/editorPages"
+      operationId: "updateDescriptionMetadataPages"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pids"
+              - "applyTo"
+              - "applyToFirstPage"
+              - "prefix"
+              - "suffix"
+              - "useBrackets"
+              - "sequence"
+              - "startNumber"
+              - "incrementNumber"
+              - "startIndex"
+              - "pageType"
+              - "doubleColumns"
+              - "pagePosition"
+              - "batchId"
+              properties:
+                pids:
+                  type: "string"
+                applyTo:
+                  type: "string"
+                applyToFirstPage:
+                  type: "string"
+                prefix:
+                  type: "string"
+                suffix:
+                  type: "string"
+                useBrackets:
+                  type: "string"
+                sequence:
+                  type: "string"
+                startNumber:
+                  type: "string"
+                incrementNumber:
+                  type: "string"
+                startIndex:
+                  type: "string"
+                pageType:
+                  type: "string"
+                doubleColumns:
+                  type: "string"
+                pagePosition:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/mods/editorPagesCopyMetadata:
+    post:
+      summary: "POST object/mods/editorPagesCopyMetadata"
+      operationId: "copyDescriptionMetadataToPages"
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CopyPagesMetadataRequest"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/mods/editorPagesCopyMetadata:
+    post:
+      summary: "POST object/mods/editorPagesCopyMetadata"
+      operationId: "copyDescriptionMetadataToPages"
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              required:
+              - "sourcePids"
+              - "destinationPids"
+              - "copyPageNumber"
+              - "copyPageType"
+              - "copyPageIndex"
+              - "copyPagePosition"
+              - "batchId"
+              properties:
+                sourcePids:
+                  type: "array"
+                  items:
+                    type: "string"
+                destinationPids:
+                  type: "array"
+                  items:
+                    type: "string"
+                copyPageNumber:
+                  type: "boolean"
+                copyPageType:
+                  type: "boolean"
+                copyPageIndex:
+                  type: "boolean"
+                copyPagePosition:
+                  type: "boolean"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/mods/plain:
+    get:
+      summary: "GET object/mods/plain"
+      operationId: "getDescriptionMetadataTxt"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StringRecord"
+
+  /object/mods/removeBrackets:
+    post:
+      summary: "POST object/mods/removeBrackets"
+      operationId: "updatePagesRemoveBrackets"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pids"
+              - "batchId"
+              properties:
+                pids:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/mods/validate:
+    post:
+      summary: "POST object/mods/validate"
+      operationId: "validateObject"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "batchId"
+              properties:
+                pid:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/ocr:
+    get:
+      summary: "GET object/ocr"
+      operationId: "getOcr"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StringRecord"
+
+  /object/ocr:
+    put:
+      summary: "PUT object/ocr"
+      operationId: "updateOcr"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "batchId"
+              - "timestamp"
+              - "content"
+              properties:
+                pid:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+                timestamp:
+                  type: "integer"
+                  format: "int64"
+                content:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StringRecord"
+
+  /object/preview:
+    get:
+      summary: "GET object/preview"
+      operationId: "getPreview"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/Response"
+
+  /object/privatenote:
+    get:
+      summary: "GET object/privatenote"
+      operationId: "getPrivateNote"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StringRecord"
+
+  /object/privatenote:
+    put:
+      summary: "PUT object/privatenote"
+      operationId: "updatePrivateNote"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "batchId"
+              - "timestamp"
+              - "content"
+              properties:
+                pid:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+                timestamp:
+                  type: "integer"
+                  format: "int64"
+                content:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StringRecord"
+
+  /object/raw:
+    get:
+      summary: "GET object/raw"
+      operationId: "getRaw"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/Response"
+
+  /object/reindexObjects:
+    put:
+      summary: "PUT object/reindexObjects"
+      operationId: "reindex"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "parent"
+              - "model"
+              - "batchId"
+              properties:
+                pid:
+                  type: "string"
+                parent:
+                  type: "string"
+                model:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/search:
+    get:
+      summary: "GET object/search"
+      operationId: "search"
+      parameters:
+      - name: "owner"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "type"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+          default: "lastCreated"
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "phrase"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "queryCreator"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "queryIdentifier"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "queryLabel"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "queryModel"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "queryTitle"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "status"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "organization"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "processor"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "_startRow"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "_sort"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+          default: "desc"
+      - name: "sortField"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/streamprofile:
+    get:
+      summary: "GET object/streamprofile"
+      operationId: "getStreamProfile"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "dsid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/technicalMetadataAes:
+    get:
+      summary: "GET object/technicalMetadataAes"
+      operationId: "getTechnicalMetadataAes"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "editorId"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/technicalMetadataAes:
+    put:
+      summary: "PUT object/technicalMetadataAes"
+      operationId: "updateTechnicalMetadataAes"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "batchId"
+              - "timestamp"
+              - "xmlData"
+              - "jsonData"
+              properties:
+                pid:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+                timestamp:
+                  type: "integer"
+                  format: "int64"
+                xmlData:
+                  type: "string"
+                jsonData:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/technicalMetadataAesXml:
+    get:
+      summary: "GET object/technicalMetadataAesXml"
+      operationId: "getTechnicalMetadataAesTxt"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "model"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StringRecord"
+
+  /object/technicalMetadataCodingHistory:
+    get:
+      summary: "GET object/technicalMetadataCodingHistory"
+      operationId: "getCodingHistoryMetadata"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "editorId"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/technicalMetadataCodingHistory:
+    put:
+      summary: "PUT object/technicalMetadataCodingHistory"
+      operationId: "updateCodingHisotry"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "batchId"
+              - "timestamp"
+              - "xmlData"
+              - "jsonData"
+              properties:
+                pid:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+                timestamp:
+                  type: "integer"
+                  format: "int64"
+                xmlData:
+                  type: "string"
+                jsonData:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/technicalMetadataXmlCodingHistory:
+    get:
+      summary: "GET object/technicalMetadataXmlCodingHistory"
+      operationId: "getCodingHistoryTxt"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "model"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StringRecord"
+
+  /object/technicalMetadataXmlPremis:
+    get:
+      summary: "GET object/technicalMetadataXmlPremis"
+      operationId: "getTechnicalMetadataPremisTxt"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "model"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StringRecord"
+
+  /object/technicalPremis:
+    put:
+      summary: "PUT object/technicalPremis"
+      operationId: "updateTechnicalMetadataPremis"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "batchId"
+              - "timestamp"
+              - "xmlData"
+              - "jsonData"
+              properties:
+                pid:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+                timestamp:
+                  type: "integer"
+                  format: "int64"
+                xmlData:
+                  type: "string"
+                jsonData:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/thumb:
+    get:
+      summary: "GET object/thumb"
+      operationId: "getThumbnail"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "batchId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            image/*:
+              schema:
+                $ref: "#/components/schemas/Response"
+
+  /object/unlockObject:
+    post:
+      summary: "POST object/unlockObject"
+      operationId: "unlockObject"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/updateAllObjectsObjects:
+    post:
+      summary: "POST object/updateAllObjectsObjects"
+      operationId: "updateAllObjects"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "model"
+              properties:
+                pid:
+                  type: "string"
+                model:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/updateNdkArticle:
+    post:
+      summary: "POST object/updateNdkArticle"
+      operationId: "updateNdkArticeObjects"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "model"
+              properties:
+                pid:
+                  type: "string"
+                model:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/updateNdkPage:
+    post:
+      summary: "POST object/updateNdkPage"
+      operationId: "updateNdkPageObjects"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "model"
+              properties:
+                pid:
+                  type: "string"
+                model:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /object/urnnbn:
+    post:
+      summary: "POST object/urnnbn"
+      operationId: "registerUrnNbn"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "resolverId"
+              - "hierarchy"
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+                resolverId:
+                  type: "string"
+                hierarchy:
+                  type: "boolean"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+USER
+
+  /user:
+    get:
+      summary: "GET user"
+      operationId: "find"
+      parameters:
+      - name: "userId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "name"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "whoAmI"
+        in: "query"
+        required: true
+        schema:
+          type: "boolean"
+      - name: "_startRow"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+          default: "-1"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /user:
+    put:
+      summary: "PUT user"
+      operationId: "update"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "userId"
+              - "password"
+              - "surname"
+              - "forename"
+              - "email"
+              - "organization"
+              - "role"
+              - "changeModelFunction"
+              - "updateModelFunction"
+              - "lockObjectFunction"
+              - "unlockObjectFunction"
+              - "importToProdFunction"
+              properties:
+                userId:
+                  type: "integer"
+                  format: "int32"
+                password:
+                  type: "string"
+                surname:
+                  type: "string"
+                forename:
+                  type: "string"
+                email:
+                  type: "string"
+                organization:
+                  type: "string"
+                role:
+                  type: "string"
+                changeModelFunction:
+                  type: "boolean"
+                updateModelFunction:
+                  type: "boolean"
+                lockObjectFunction:
+                  type: "boolean"
+                unlockObjectFunction:
+                  type: "boolean"
+                importToProdFunction:
+                  type: "boolean"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /user:
+    post:
+      summary: "POST user"
+      operationId: "add"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "name"
+              - "password"
+              - "surname"
+              - "forename"
+              - "email"
+              - "organization"
+              - "role"
+              - "changeModelFunction"
+              - "updateModelFunction"
+              - "lockObjectFunction"
+              - "unlockObjectFunction"
+              - "importToProdFunction"
+              properties:
+                name:
+                  type: "string"
+                password:
+                  type: "string"
+                surname:
+                  type: "string"
+                forename:
+                  type: "string"
+                email:
+                  type: "string"
+                organization:
+                  type: "string"
+                role:
+                  type: "string"
+                changeModelFunction:
+                  type: "boolean"
+                updateModelFunction:
+                  type: "boolean"
+                lockObjectFunction:
+                  type: "boolean"
+                unlockObjectFunction:
+                  type: "boolean"
+                importToProdFunction:
+                  type: "boolean"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /user/permissions:
+    get:
+      summary: "GET user/permissions"
+      operationId: "findPermissions"
+      parameters:
+      - name: "userId"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /kramerius:
+    get:
+      summary: "GET kramerius"
+      operationId: "connectionTest"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /kramerius/importToKramerius:
+    post:
+      summary: "POST kramerius/importToKramerius"
+      operationId: "import2Kramerius"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "instance"
+              - "importInstance"
+              properties:
+                pid:
+                  type: "string"
+                instance:
+                  type: "string"
+                importInstance:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /kramerius/importToProArc:
+    post:
+      summary: "POST kramerius/importToProArc"
+      operationId: "import2ProArc"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "instance"
+              properties:
+                pid:
+                  type: "string"
+                instance:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /kramerius/updateMods:
+    post:
+      summary: "POST kramerius/updateMods"
+      operationId: "updateMods"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              - "instance"
+              - "editorId"
+              - "timestamp"
+              - "jsonData"
+              - "xmlData"
+              - "MetaModelRecord"
+              - "ignoreValidation"
+              - "standard"
+              properties:
+                pid:
+                  type: "string"
+                instance:
+                  type: "string"
+                editorId:
+                  type: "string"
+                timestamp:
+                  type: "integer"
+                  format: "int64"
+                jsonData:
+                  type: "string"
+                xmlData:
+                  type: "string"
+                MetaModelRecord:
+                  type: "string"
+                ignoreValidation:
+                  type: "boolean"
+                standard:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /kramerius/viewImage:
+    get:
+      summary: "GET kramerius/viewImage"
+      operationId: "viewImage"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "instance"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/Object"
+
+  /kramerius/viewMods:
+    get:
+      summary: "GET kramerius/viewMods"
+      operationId: "viewMods"
+      parameters:
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "instance"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "rerun"
+        in: "query"
+        required: true
+        schema:
+          type: "boolean"
+          default: "true"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Object"
+
+WORKFLOW
+
+  /workflow:
+    get:
+      summary: "GET workflow"
+      operationId: "getJob"
+      parameters:
+      - name: "id"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "created"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "label"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "modified"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "priority"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "profileName"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "state"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "ownerId"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "parentId"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "barcode"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "detail"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "field001"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "issue"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "sigla"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "signature"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "volume"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "year"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "edition"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "_startRow"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "financed"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "_sortBy"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "taskName"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "taskDate"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "taskUser"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "taskUsername"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "pid"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "rawPath"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /workflow:
+    put:
+      summary: "PUT workflow"
+      operationId: "updateJob"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "id"
+              - "label"
+              - "note"
+              - "financed"
+              - "ownerId"
+              - "parentId"
+              - "priority"
+              - "state"
+              - "timestamp"
+              properties:
+                id:
+                  $ref: "#/components/schemas/BigDecimal"
+                label:
+                  type: "string"
+                note:
+                  type: "string"
+                financed:
+                  type: "string"
+                ownerId:
+                  $ref: "#/components/schemas/BigDecimal"
+                parentId:
+                  $ref: "#/components/schemas/BigDecimal"
+                priority:
+                  type: "integer"
+                  format: "int32"
+                state:
+                  type: "string"
+                  enum:
+                  - "OPEN"
+                  - "FINISHED"
+                  - "CANCELED"
+                timestamp:
+                  type: "integer"
+                  format: "int64"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /workflow:
+    post:
+      summary: "POST workflow"
+      operationId: "addJob"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "profileName"
+              - "metadata"
+              - "catalogId"
+              - "parentId"
+              - "rdczId"
+              properties:
+                profileName:
+                  type: "string"
+                metadata:
+                  type: "string"
+                catalogId:
+                  type: "string"
+                parentId:
+                  $ref: "#/components/schemas/BigDecimal"
+                rdczId:
+                  $ref: "#/components/schemas/BigDecimal"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /workflow/material:
+    get:
+      summary: "GET workflow/material"
+      operationId: "getMaterial"
+      parameters:
+      - name: "id"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "jobId"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "taskId"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "type"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "_startRow"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "_sortBy"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /workflow/material:
+    put:
+      summary: "PUT workflow/material"
+      operationId: "updateMaterial"
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/MaterialView"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /workflow/mods:
+    get:
+      summary: "GET workflow/mods"
+      operationId: "getDescriptionMetadata"
+      parameters:
+      - name: "jobId"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "editorId"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "MetaModelRecord"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /workflow/mods:
+    put:
+      summary: "PUT workflow/mods"
+      operationId: "updateDescriptionMetadata"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "jobId"
+              - "editorId"
+              - "timestamp"
+              - "jsonData"
+              - "xmlData"
+              - "MetaModelRecord"
+              - "ignoreValidation"
+              - "standard"
+              properties:
+                jobId:
+                  $ref: "#/components/schemas/BigDecimal"
+                editorId:
+                  type: "string"
+                timestamp:
+                  type: "integer"
+                  format: "int64"
+                jsonData:
+                  type: "string"
+                xmlData:
+                  type: "string"
+                MetaModelRecord:
+                  type: "string"
+                ignoreValidation:
+                  type: "boolean"
+                standard:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /workflow/parameter:
+    get:
+      summary: "GET workflow/parameter"
+      operationId: "getParameter"
+      parameters:
+      - name: "taskId"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /workflow/profile:
+    get:
+      summary: "GET workflow/profile"
+      operationId: "getProfiles"
+      parameters:
+      - name: "name"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "disabled"
+        in: "query"
+        required: true
+        schema:
+          type: "boolean"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /workflow/task:
+    get:
+      summary: "GET workflow/task"
+      operationId: "getTask"
+      parameters:
+      - name: "created"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "id"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "jobId"
+        in: "query"
+        required: true
+        schema:
+          type: "object"
+      - name: "jobLabel"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "modified"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "priority"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "profileName"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "state"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "ownerId"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "_startRow"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      - name: "_sortBy"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "barcode"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /workflow/task:
+    put:
+      summary: "PUT workflow/task"
+      operationId: "updateTask"
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/TaskUpdate"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /workflow/task:
+    post:
+      summary: "POST workflow/task"
+      operationId: "addTask"
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              required:
+              - "jobId"
+              - "profileName"
+              properties:
+                jobId:
+                  $ref: "#/components/schemas/BigDecimal"
+                profileName:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /localization:
+    get:
+      summary: "GET localization"
+      operationId: "getBundle"
+      parameters:
+      - name: "bundleName"
+        in: "query"
+        required: true
+        schema:
+          type: "array"
+      - name: "locale"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "sorted"
+        in: "query"
+        required: true
+        schema:
+          type: "boolean"
+          default: "true"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /info:
+    get:
+      summary: "GET info"
+      operationId: "getVersion"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /valuemap:
+    get:
+      summary: "GET valuemap"
+      operationId: "getValueMaps"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /authorities:
+    get:
+      summary: "GET authorities"
+      operationId: "findAuthorityCatalog"
+      parameters:
+      - name: "id"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /authorities/query:
+    get:
+      summary: "GET authorities/query"
+      operationId: "findAuthority"
+      parameters:
+      - name: "catalog"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "fieldName"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "value"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "type"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/MetadataList"
+
+  /profile:
+    get:
+      summary: "GET profile"
+      operationId: "listProfiles"
+      parameters:
+      - name: "profileGroup"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /device:
+    get:
+      summary: "GET device"
+      operationId: "getDevices"
+      parameters:
+      - name: "id"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      - name: "_startRow"
+        in: "query"
+        required: true
+        schema:
+          type: "integer"
+          format: "int32"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /device:
+    put:
+      summary: "PUT device"
+      operationId: "updateDevice"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "id"
+              - "label"
+              - "model"
+              - "description"
+              - "audiodescription"
+              - "timestamp"
+              - "audiotimestamp"
+              properties:
+                id:
+                  type: "string"
+                label:
+                  type: "string"
+                model:
+                  type: "string"
+                description:
+                  type: "string"
+                audiodescription:
+                  type: "string"
+                timestamp:
+                  type: "integer"
+                  format: "int64"
+                audiotimestamp:
+                  type: "integer"
+                  format: "int64"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /device:
+    post:
+      summary: "POST device"
+      operationId: "newDevice"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "id"
+              - "label"
+              - "model"
+              - "description"
+              - "audiodescription"
+              - "timestamp"
+              - "audiotimestamp"
+              properties:
+                id:
+                  type: "string"
+                label:
+                  type: "string"
+                model:
+                  type: "string"
+                description:
+                  type: "string"
+                audiodescription:
+                  type: "string"
+                timestamp:
+                  type: "integer"
+                  format: "int64"
+                audiotimestamp:
+                  type: "integer"
+                  format: "int64"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /device:
+    delete:
+      summary: "DELETE device"
+      operationId: "deleteDevice"
+      parameters:
+      - name: "id"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /indexer:
+    post:
+      summary: "POST indexer"
+      operationId: "indexObjects"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /indexer/object:
+    post:
+      summary: "POST indexer/object"
+      operationId: "indexDocument"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              required:
+              - "pid"
+              properties:
+                pid:
+                  type: "string"
+        required: true
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"
+
+  /urnnbn:
+    get:
+      summary: "GET urnnbn"
+      operationId: "findCatalog"
+      parameters:
+      - name: "id"
+        in: "query"
+        required: true
+        schema:
+          type: "string"
+      responses:
+        "200":
+          description: "OK"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SmartGwtResponse"		
+
+```
