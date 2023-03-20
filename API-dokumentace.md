@@ -15,8 +15,16 @@ paths:
 ```
 ## Export
 * [Aleph](#Aleph)
-* [Aleph](#Aleph)
 * [Archive](#Archive)
+* [Cejsh](#Cejsh)
+* [Crossref](#Crossref)
+* [Datastream](#Datastream)
+* [Desa](#Desa)
+* [Kramerius](#Kramerius)
+* [Kwis](#Kwis)
+* [Ndk](#Ndk)
+* [Reexport](#Reexport)
+* [Validní exporty](#Valid-export)
 
 ### Aleph
 ```properties
