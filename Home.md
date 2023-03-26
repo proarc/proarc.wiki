@@ -1,10 +1,6 @@
-### Pozor změna konfigurace ###
-Změnila se konfigurace Kakadu - nová hodnota pro element ```processor.kdu_ac.arg=Creversible\=``` na hodnotu ```yes```
-
-
-
 ### Novinky ###
-Březen 06 - vydána verze [Jádro 4.0.0](https://github.com/proarc/proarc/releases/tag/v4.0.0) a [Klient 2.0.2](https://github.com/proarc/proarc-client/releases/tag/v2.0.2)
+Březen 26 - vydána verze [Jádro 4.0.2](https://github.com/proarc/proarc/releases/tag/v4.0.2)
+Březen 06 - vydána verze [Klient 2.0.2](https://github.com/proarc/proarc-client/releases/tag/v2.0.2)
 
 
 ## ProArc - produkční a archivační systém ##
