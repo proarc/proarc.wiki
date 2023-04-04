@@ -720,6 +720,24 @@ Pro export Crossref/Cejsh je potřeba nakonfigurovat cestu k souboru, který obs
 # export.cejsh_crossref.journals.path=${proarc.home}/journalsInfo.xml
 ```
 
+## BAGIT export ##
+Pro balíčky NDK a Archive je možné kromě klasického balíčky vytvořit i rozšířený BAGIT balíček. Požadována je instalace pythonu s rozšířením pip a balíčkem bagit. Možné instalovat podle [návodu na Cesnetu](https://du.cesnet.cz/cs/navody/ltp/start). Poté je potřeba do konfigurace doplnit:
+
+#------------------------------ Nastaveni post procesoru pro Bagit
+## (4.0) pro process BAGIT v NDK a Archive exportu
+## Nastavení postprocesoru po klasickém exportu
+export.bagit_post_processor.processor=bagit
+
+## tyto parametry jsou neměnné a vycházení z dokumentace BAGIt (https://du.cesnet.cz/cs/navody/ltp/start)
+processor.bagit.exec=python
+processor.bagit.arg=-m
+processor.bagit.arg=bagit
+processor.bagit.arg=--md5
+
+## cesta, kam se maji po uspesnem exportu presunout soubory
+## pokud je vyplnena, soubory se presunou, pokud neni soubory zustavaji ve svem puvodnim umisteni
+export.bagit.path=/temp/ProArc/autoImport/bagit/
+
 ## Instance Krameria ##
 
 Od verze 4.0-dev
