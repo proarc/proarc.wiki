@@ -720,7 +720,7 @@ Pro export Crossref/Cejsh je potřeba nakonfigurovat cestu k souboru, který obs
 # export.cejsh_crossref.journals.path=${proarc.home}/journalsInfo.xml
 ```
 
-## BAGIT export ##
+### BAGIT export ###
 Pro balíčky NDK a Archive je možné kromě klasického balíčky vytvořit i rozšířený BAGIT balíček. Požadována je instalace pythonu s rozšířením pip a balíčkem bagit. Možné instalovat podle [návodu na Cesnetu](https://du.cesnet.cz/cs/navody/ltp/start). Poté je potřeba do konfigurace doplnit:
 ``` properties
 #------------------------------ Nastaveni post procesoru pro Bagit
