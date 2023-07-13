@@ -1,10 +1,10 @@
 # Přehled změn #
 
-# verze 4.0.4 ([e9d0ba92274d](https://github.com/proarc/proarc/releases/tag/v4.0.4)) #
+# verze 4.0.4 ([e9d0ba9](https://github.com/proarc/proarc/releases/tag/v4.0.4)) #
 
 [Seznam](https://github.com/proarc/proarc/releases/tag/v4.0.4) všech změn.
 
-# verze 4.0.3 ([e0f5865afb](https://github.com/proarc/proarc/releases/tag/v4.0.3)) #
+# verze 4.0.3 ([e0f5865](https://github.com/proarc/proarc/releases/tag/v4.0.3)) #
 
 [Seznam](https://github.com/proarc/proarc/releases/tag/v4.0.3) všech změn.
 
