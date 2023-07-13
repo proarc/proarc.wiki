@@ -1,6 +1,6 @@
 ### Novinky ###
-* Březen 26 - vydána verze [Jádro 4.0.2](https://github.com/proarc/proarc/releases/tag/v4.0.2)
-* Březen 06 - vydána verze [Klient 2.0.2](https://github.com/proarc/proarc-client/releases/tag/v2.0.2)
+* Červenec 13 - vydána verze [Jádro 4.0.4](https://github.com/proarc/proarc/releases/tag/v4.0.4)
+* Červenec 13 - vydána verze [Klient 2.1.1](https://github.com/proarc/proarc-client/releases/tag/v2.1.1)
 
 
 ## ProArc - produkční a archivační systém ##
