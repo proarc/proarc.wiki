@@ -739,13 +739,13 @@ processor.bagit.arg=--md5
 export.bagit.path=/temp/ProArc/autoImport/bagit/
 ```
 
-Kvůli velkým balíčkům je nutné používat pro spuštění externí proces. Zůstává klasická konfigurace pro BAgit export, ale místo spuštění pod Javou se příkaz, uloží do skriptu a ten se spustí (Tento skrip je nutné vytvořit ručně a nastavit mu oprávnění na to, aby se dal spouštět).
+Kvůli velkým balíčkům je nutné používat pro spuštění externí proces. Zůstává klasická konfigurace pro BAgit export, ale místo spuštění pod Javou se příkaz, uloží do skriptu a ten se spustí (Tento skrip je nutné vytvořit ručně a nastavit mu oprávnění na to, aby se dal spouštět). Pokud je cesta vyplněna a soubor existuje, automaticky se proces spouští externě, pokud cesta není nebo výsledný soubor neexistuje, spouští se proces pod Javou.
 
 ``` properties
 ## (4.0.6)
 ## cesta ke skriptu
 # protoze bagit nezvlada zpracovat velke balicky primo pod Javou, je nutne spustit separatne jako externi proces
-#export.bagit.scriptPath=${proarc.home}/bagit.sh
+export.bagit.scriptPath=${proarc.home}/bagit.sh
 ```
 
 ### Upload Bagit balíku do LTP Cesnetu ###
