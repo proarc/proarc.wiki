@@ -451,6 +451,7 @@ import.ndkaudiopage.modelId=model:ndkaudiopage
 import.page.modelId=model:page
 import.ndk_audio_archival.file.suffix=.wav
 import.ndk_audio_user.file.suffix=.mp3
+# (4.1) import.ndk_audio_source.file.suffix=.sa.wav
 import.ndk_archival.file.suffix=.mc.jp2
 import.ndk_user.file.suffix=.uc.jp2
 import.alto.file.suffix=.xml
