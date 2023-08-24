@@ -663,8 +663,10 @@ urnnbn.resolver.knav.registrar=aba007
 urnnbn.resolver.knav.archiver=18
 # (2.0) Uživatelský popis profilu.
 urnnbn.resolver.knav.title=KNAV
-# (2.0) URL kde běží služba resolveru.
+# (2.0-4.0.x) URL kde běží služba resolveru.
 urnnbn.resolver.knav.url=https://resolver-test.nkp.cz/api/v3
+# (4.1.0) URL kde běží služba resolveru.
+urnnbn.resolver.knav.url=https://resolver-test.nkp.cz/api/v4
 # (2.0) Uživatelské jméno pro přihlášení k resolveru.
 urnnbn.resolver.knav.user=<username>
 # (2.0) Heslo pro přihlášení k resolveru.
@@ -676,8 +678,10 @@ urnnbn.resolver.knav-test.registrar=aba007
 urnnbn.resolver.knav-test.archiver=18
 # (2.0) Uživatelský popis profilu.
 urnnbn.resolver.knav-test.title=KNAV Test
-# (2.0) URL kde běží služba resolveru.
+# (2.0-4.0.x) URL kde běží služba resolveru.
 urnnbn.resolver.knav-test.url=https://resolver-test.nkp.cz/api/v3
+# (4.1.0) URL kde běží služba resolveru.
+urnnbn.resolver.knav-test.url=https://resolver-test.nkp.cz/api/v4
 # (2.0) Uživatelské jméno pro přihlášení k resolveru.
 urnnbn.resolver.knav-test.user=<username>
 # (2.0) Heslo pro přihlášení k resolveru.
