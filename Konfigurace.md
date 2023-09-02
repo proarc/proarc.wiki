@@ -22,7 +22,7 @@
       * [Automatická struktura](#Automatická-struktura)
     * [Kramerius reimport](#kramerius-reimport)
       * [Foxml s odkazy na imageserver](#Import-foxml-s-odkazy-na-imageserver)
-    * [Doplnění / nahrazen9 datastreamů](doplněnínahrazování-datastreamů)
+    * [Doplnění / nahrazení datastreamů](#doplněnínahrazování-datastreamů)
   * [Automatizace importu](#automatizace-importu)
 * [Pluginy](#pluginy)
 * [OCR](#ocr)
