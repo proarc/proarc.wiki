@@ -22,6 +22,7 @@
       * [Automatická struktura](#Automatická-struktura)
     * [Kramerius reimport](#kramerius-reimport)
       * [Foxml s odkazy na imageserver](#Import-foxml-s-odkazy-na-imageserver)
+    * [Doplnění / nahrazen9 datastreamů](doplněnínahrazování-datastreamů)
   * [Automatizace importu](#automatizace-importu)
 * [Pluginy](#pluginy)
 * [OCR](#ocr)
@@ -536,6 +537,19 @@ import.foxml.folder.path=/data/imageserver/
 ```
 
 Nakonec je nutné nakonfigurovat [Konverze vstupních obrazových dat bez originálu TIFF](#konverze-vstupn%C3%ADch-obrazov%C3%BDch-dat-bez-origin%C3%A1lu-tiff) pro převod z jpg (jpeg) na tiff.
+
+
+### Doplnění/Nahrazování datastreamů ###
+
+Je podporováno od verze 4.1.0. Do konfigurace je nutné doplnit nový importní profil a definovat jeho popisek, název a cestu k jeho konfiguračnímu souboru. V konfiguračním souboru je nutné definovat převod pomocí kakadu (z tiffu na jp2 pro User i Master Copy) a koncovky souborů tak jako v hlavním konfiguračním souboru.
+
+``` properties
+profile.replace_stream_import.label=Add/Replace datastream
+profile.replace_stream_import.description=Add/Replace datastream import profile
+profile.replace_stream_import.file=profile.replace_stream_import.cfg
+```
+
+Do zapnutých importních profilů je nutné doplnit profil `profile.replace_stream_import`.
 
 ## Automatizace importu ##
 
