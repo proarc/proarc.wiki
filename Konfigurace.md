@@ -723,6 +723,13 @@ export.ndk.agent.creator=
 export.ndk.agent.archivist=
 ```
 
+Pokud chcete do amdSec doplnit eventType Deletion, tak je potřeba povolit generování tohoto elementu
+```properties
+# (4.1.0) Pokud se ma do AmdSec generovat i informace o smazani puvodnich skenu
+# Default value je false
+export.ndk.premis.eventType.deletion=true
+```
+
 V případě selhání NDK balíčku z důvodu chybějícího URN:NBN se balíček maže, pokud nechcete, aby se mazal, musí se změnit hodnota na *false*
 
 ```properties
