@@ -199,7 +199,7 @@ catalog.oai.recordSubfieldObjectIdentifier=y
 catalog.oai.recordSubfieldDigitalizated=d
 ```
 
-Od verze 4.1.0 katalog OAI podporuje update zdrojoveho zaznamu v katalogu. Zatim udelana podpora pro Katalogy od firmy KPSYS. Nicméně je připraveno rozhraní pro podporu i u dalších typů katalogů.
+Od verze 4.1.0 katalog OAI podporuje update zdrojoveho zaznamu v katalogu - uuid zdigitalizovaneho objektu v Krameriovi. Zatim udelana podpora pro Katalogy Verbis. Nicméně je připraveno rozhraní pro podporu i u dalších typů katalogů.
 
 #### ALMA ####
 ALMA katalog umožňuje převzít popisná metadata pomocí z api-eu.hosted.exlibrisgroup.com.
