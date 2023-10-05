@@ -181,7 +181,25 @@ catalog.oai.identifierPrefix=oai:arXiv.org:
 catalog.oai.fields=id
 # (2.1) název pole zobrazený uživateli
 catalog.oai.field.id.title=Identifikátor
+#(4.1.0) Potrebne pro autentizaci pri editaci
+#catalog.oaiID.authorizationUrl=http://arXiv.org/oai2/token
+#(4.1.0) Potrebne pro autentizaci pri editaci zaznamu v katalogu, jinak nechat prazdne
+#catalog.oaiId.username=OaiUser
+#(4.1.0) Potrebne pro autentizaci pri editaci zaznamu v katalogu, jinak nechat prazdne
+#catalog.oaiId.password=OaiUserPassword
+#(4.1.0) Potrebne pro editaci zaznamu v katalogu, jinak nechat prazdne
+#catalog.oaiID.updateRecordUrl=http://arXiv.org/oai2/updateBulk
+# (4.1.0) Potrebne pouze pro editaci zaznamu v katalogu, pole kam se pise uuid a info o zdigitalizovani
+#catalog.oaiId.recordField=856
+#(4.1.0) Potrebne pouze pro editaci zaznamu v katalogu, podpole kam se pise identifikator aplikace
+#catalog.oaiId.recordSubfieldAppIdentifier=o
+#(4.1.0) Potrebne pouze pro editaci zaznamu v katalogu, podpole kam se pise identifikator objektu
+#catalog.oaiId.recordSubfieldObjectIdentifier=y
+#(4.1.0) Potrebne pouze pro editaci zaznamu v katalogu, podpole kam se pise info o zdigitalizovani
+#catalog.oaiId.recordSubfieldDigitalizated=d
 ```
+
+Od verze 4.1.0 katalog OAI podporuje update zdrojoveho zaznamu v katalogu. Zatim udelana podpora pro Katalogy od firmy KPSYS. Nicméně je připraveno rozhraní pro podporu i u dalších typů katalogů.
 
 #### ALMA ####
 ALMA katalog umožňuje převzít popisná metadata pomocí z api-eu.hosted.exlibrisgroup.com.
