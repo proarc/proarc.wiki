@@ -182,21 +182,21 @@ catalog.oai.fields=id
 # (2.1) název pole zobrazený uživateli
 catalog.oai.field.id.title=Identifikátor
 #(4.1.0) Potrebne pro autentizaci pri editaci
-catalog.oaiID.authorizationUrl=http://arXiv.org/oai2/token
+catalog.oai.authorizationUrl=http://arXiv.org/oai2/token
 #(4.1.0) Potrebne pro autentizaci pri editaci zaznamu v katalogu, jinak nechat prazdne
-catalog.oaiId.username=OaiUser
+catalog.oai.username=OaiUser
 #(4.1.0) Potrebne pro autentizaci pri editaci zaznamu v katalogu, jinak nechat prazdne
-catalog.oaiId.password=OaiUserPassword
+catalog.oai.password=OaiUserPassword
 #(4.1.0) Potrebne pro editaci zaznamu v katalogu, jinak nechat prazdne
-catalog.oaiID.updateRecordUrl=http://arXiv.org/oai2/updateBulk
+catalog.oai.updateRecordUrl=http://arXiv.org/oai2/updateBulk
 # (4.1.0) Potrebne pouze pro editaci zaznamu v katalogu, pole kam se pise uuid a info o zdigitalizovani
-catalog.oaiId.recordField=856
+catalog.oai.recordField=856
 #(4.1.0) Potrebne pouze pro editaci zaznamu v katalogu, podpole kam se pise identifikator aplikace
-catalog.oaiId.recordSubfieldAppIdentifier=o
+catalog.oai.recordSubfieldAppIdentifier=x
 #(4.1.0) Potrebne pouze pro editaci zaznamu v katalogu, podpole kam se pise identifikator objektu
-catalog.oaiId.recordSubfieldObjectIdentifier=y
+catalog.oai.recordSubfieldObjectIdentifier=y
 #(4.1.0) Potrebne pouze pro editaci zaznamu v katalogu, podpole kam se pise info o zdigitalizovani
-catalog.oaiId.recordSubfieldDigitalizated=d
+catalog.oai.recordSubfieldDigitalizated=d
 ```
 
 Od verze 4.1.0 katalog OAI podporuje update zdrojoveho zaznamu v katalogu. Zatim udelana podpora pro Katalogy od firmy KPSYS. Nicméně je připraveno rozhraní pro podporu i u dalších typů katalogů.
