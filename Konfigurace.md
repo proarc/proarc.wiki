@@ -730,6 +730,15 @@ Při exportu hierarchie digitálních objektů lze nastavit přístup k daným o
 export.kramerius4.policy=policy:private
 ```
 
+### Archive export ###
+K archivnímu balíčku ježné připnout půůvodní (source) skeny, které nejsou uloženy do ProArcu, ale aplikační server na danou složku vidí. V takovém případě, je nutné doplnit do konfigurace: 
+```properties
+# (4.1.0) Povoleni rozsireneho archivniho balicku o nezpracovane soubory
+# Mozne hodnoty true nebo false. Pokud zakomentovano je brana hodnota false
+export.archive.extended=false
+```
+Issue, které se k tomuto vztahuje a je v něm popsáno vše je zde: https://github.com/proarc/proarc/issues/1175
+
 ### NDK export ###
 
 Pro tvorbu NDK balíčků je nutné doplnit hotnoty NDK_Creator a NDK_Archivist.
