@@ -1,13 +1,15 @@
 ### Novinky ###
-* Červenec 13 - vydána verze [Jádro 4.0.4](https://github.com/proarc/proarc/releases/tag/v4.0.4)
-* Červenec 13 - vydána verze [Klient 2.1.1](https://github.com/proarc/proarc-client/releases/tag/v2.1.1)
+Poslední vydané stabilní verze:
+* [Jádro 4.0.6](https://github.com/proarc/proarc/releases/tag/v4.0.6)
+* [Klient 2.1.3](https://github.com/proarc/proarc-client/releases/tag/v2.1.3)
 
 
 ## ProArc - produkční a archivační systém ##
 
 **Stručný popis:**
 ProArc je systém pro produkci digitálních dokumentů a jejich archivaci. 
-Využití stejného produkčního a archivačního nástroje pomůže rozšířit interoperabilitu a sdílení dat mezi jednotlivými digitalizačními projekty. ProArc umožní rychlou částečně automatizovanou produkci digitálních dokumentů zahrnující popisná, strukturální a archivační metadata i OCR/ALTO.
+Využití stejného produkčního a archivačního nástroje pomůže rozšířit interoperabilitu a sdílení dat mezi jednotlivými digitalizačními projekty. ProArc umožní rychlou částečně automatizovanou produkci digitálních dokumentů zahrnující popisná, strukturální a archivační metadata i OCR/ALTO. Systém je volně dostupný pod licencí [GNU GPLv3](https://github.com/proarc/proarc/blob/master/LICENSE.txt) a skládá se z [jádra](https://github.com/proarc/proarc/) a [klientské aplikace](https://github.com/proarc/proarc-client/).  
+Dokumentace aplikace je dostupná na [wiki](https://github.com/proarc/proarc/wiki). 
 
 ProArc produkuje data kompatibilní se systémem **Kramerius** a podporuje publikované standardy Národní knihovny ČR pro digitalizaci http://www.ndk.cz/standardy-digitalizace/metadata.
 
