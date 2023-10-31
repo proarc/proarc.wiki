@@ -25,7 +25,7 @@ Knihovna AV ČR, v. v. i.,
 Národní 3, 115 22 Praha 1,
 lhotak@knav.cz
 
-Mailová skupina: https://groups.google.com/d/forum/proarc-users
+**Mailová skupina**: https://groups.google.com/d/forum/proarc-users
 
 **Financování:**
 Financování vývoje je průběžně hrazeno zejména díky podpoře z dotačních programů Ministerstva kultury ČR NAKI a VISK.
