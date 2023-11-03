@@ -906,8 +906,14 @@ krameriusInstance.kramerius5.exportNdkFolder=/Temp/ProArc/autoImport/kramerius-t
 krameriusInstance.kramerius7.exportNdkFolder=/Temp/ProArc/autoImport/kramerius-test/convert/
 
 # Cesta, na serveru Krameria, kde je importní složka
-# Pouze pro verzi 5
 krameriusInstance.kramerius5.krameriusImportFoxmlFolder=/opt/app-root/src/.kramerius4/import/
+
+# Cesta, na serveru Krameria, kde je konvertní složka
+krameriusInstance.kramerius5.krameriusConvertNdkFolder=/opt/app-root/src/.kramerius4/convert/
+
+# Cesta, na serveru Krameria, kde je zkonvertovaná složka
+# Pouze pro verzi 5
+krameriusInstance.kramerius5.krameriusTargetConvertedFolder=/opt/app-root/src/.kramerius4/convert-converted/
 
 # Parametr, zda se má po úspěšném importu vyexportovaný soubor smazat (hodnotu true, false)
 krameriusInstance.kramerius5.deleteAfterImport=true
