@@ -897,9 +897,13 @@ krameriusInstance.kramerius7.clientSecret=*****
 # Pouze pro verzi 7
 krameriusInstance.kramerius7.grantType=password
 
-# Cesta, do které namapován importní disk Krameria
-krameriusInstance.kramerius5.exportFolder=/Temp/ProArc/autoImport/kramerius-test/
-krameriusInstance.kramerius7.exportFolder=/Temp/ProArc/autoImport/kramerius-test/
+# Cesta pro FOXML export, do které namapována importní složka convert Krameria 
+krameriusInstance.kramerius5.exportFoxmlFolder=/Temp/ProArc/autoImport/kramerius-test/import/
+krameriusInstance.kramerius7.exportFoxmlFolder=/Temp/ProArc/autoImport/kramerius-test/import/
+
+# Cesta pro NDK export, do které namapována importní složka import Krameria 
+krameriusInstance.kramerius5.exportNdkFolder=/Temp/ProArc/autoImport/kramerius-test/convert/
+krameriusInstance.kramerius7.exportNdkFolder=/Temp/ProArc/autoImport/kramerius-test/convert/
 
 # Cesta, na serveru Krameria, kde je importní složka
 # Pouze pro verzi 5
