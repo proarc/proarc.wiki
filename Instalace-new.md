@@ -9,8 +9,8 @@
 * [Upgrade na AKUBRU](#upgrade-na-AKUBRU-a-SOLR)
 
 # Požadavky na server #
-  * OS *NIX 64 bit, případně MS Windows
-  * RAM doporučeno 8 GB
+  * OS *NIX 64 bit
+  * RAM doporučeno 16 GB
   * Disk min. OS + aplikace + RDBMS data + uživatelský prostor pro import digitalizovaných dat a exporty
 
 # Instalace #
@@ -18,18 +18,15 @@
 Instalační balík je k dispozici [zde](https://drive.google.com/folderview?id=0B_yPKwM70Ky1WHMtVHdBXzczcTQ&usp=sharing).
 
 Vytvoření systémové složky a uživatele pod kterým poběží aplikační server.
-  * Vytvořit složku “data” v rootu -> sudo mkdir /data
-  * Založit uživatele “proarc” a nastavit mu home do složky “/data” + pridat ho do sudo users -> sudo useradd -s /bin/bash -d /data/proarc -m -G sudo proarc
-  * Dát tomuto uživateli heslo -> sudo passwd proarc
-  * Vytvoření složky “install” ve složce “/data” -> sudo mkdir /data/install
-	- Změna vlastníka na proarc -> sudo chown proarc:proarc install
-  * Vytvoření složky “proarc” ve složce “/data” -> sudo mkdir /data/proarc
-	- Změna vlastníka na proarc -> sudo chown proarc:proarc proarc
-  * Vytvoření složky “java” ve složce “/data/proarc” -> sudo mkdir /data/proarc/java
-	- Změna vlastníka na proarc -> sudo chown proarc:proarc proarc
+  * Vytvořit složku “data” v rootu
+  * Založit uživatele “proarc” a nastavit mu home do složky “/data” + pridat ho do sudo users
+  * Dát tomuto uživateli heslo
+  * Vytvoření složky “install” ve složce “/data”
+  * Vytvoření složky “proarc” ve složce “/data”
+  * Vytvoření složky “java” ve složce “/data/proarc”
 
 Přidat systémové proměnné
-  * Nastavit proměnné -> sudo nano /data/proarc/.bashrc
+  * Nastavit proměnné
 	  ```sh
 	  export JAVA_HOME=/data/proarc/java/jdk1.8.0_231
 	  export CATALINA_HOME=/data/opt/tomcat
@@ -38,13 +35,9 @@ Přidat systémové proměnné
 	  export PATH=$PATH:$FEDORA_HOME/server/bin:$FEDORA_HOME/client/bin:$CATALINA_HOME/bin:$JAVA_HOME/bin
 	  export PROARC_HOME=$HOME/.proarc
 	  ```
-  * Načíst upravený file -> source .bashrc
 
 List nezbytných aplikací:
-  * [Java](http://www.java.com) Oracle JDK **1.8** nejnovější verzi
-	- manuálně zkopírovat jdk-8u231-linux-x64.tar.gz do /data/install
-	- rozbalit -> $tar -xvfc jdk-8u231-linux-x64.tar.gz
-	- přesunout -> $mv /data/install/jdk1.8.0._231 /data/proarc/java
+  * [Java](http://www.java.com) Oracle JDK **1.8** nejnovější verzi (jdk-8u231-linux-x64)
   * Databáze [PostgreSQL](#postgresql) **9** nebo novější
   * Úložiště [Fedora Commons](#fedora-commons) **3.8.1**
   * Aplikační server [Apache Tomcat](#tomcat) (volitelné)
@@ -57,16 +50,11 @@ Do připraveného aplikačního serveru se nainstaluje [ProArc](#proarc).
 
 Postup instalace viz. https://www.postgresql.org.
 
-  * konfigurovat pg_hba.conf a nastavit všechny oveřovací metody na 'trust' -> /ect/posgresql/14/main/
-	- restartovat postgres po úpravě
-  * tvorba usera a databáze
-	- Přepnutí do db -> psql
-		```sh
-		CREATE ROLE "fedoraAdmin" LOGIN PASSWORD 'fedoraAdmin';
-		CREATE DATABASE "fedora3" WITH ENCODING='UTF8' OWNER="fedoraAdmin";
-		CREATE ROLE "proarcAdmin" LOGIN PASSWORD 'proarcAdmin';
-		CREATE DATABASE "proarc" WITH ENCODING='UTF8' OWNER="proarcAdmin";
-		```
+  * konfigurovat pg_hba.conf a nastavit všechny oveřovací metody na 'trust'
+  * vytvořit usera 'fedoraAdmin', heslo 'fedoraAdmin'
+  * vytvorit databázi 'fedora3', vlastník 'fedoraAdmin'
+  * vytvořit usera 'proarcAdmin', heslo 'proarcAdmin'
+  * vytvorit databázi 'proarc', vlastník 'proarcAdmin'
 
 ## Fedora Commons ##
 
@@ -112,9 +100,6 @@ Parametry instalace:
 	  ```
 	  
   * spustit a zastavit tomcat aby se vytvořila složka 'data' a její obsah
-  	  - “fedora/tomcat/bin” -> sh startup.sh
-	  - “fedora/tomcat/bin” -> sh shutdown.sh
-  * Otestovat, jestli fedora běží -> http://hostname:8080/fedora
 
 Po instalaci je nutné dokonfigurovat:
   
@@ -141,19 +126,14 @@ Po instalaci je nutné dokonfigurovat:
       <extension>jp2</extension>
     </mime-mapping>
     ```
+	
+  * Otestovat, jestli fedora běží -> http://hostname:8080/fedora
 
 ## SOLR ##
 
 Nejdříve je nutné stáhnout SOLR (vyvíjeno proti verzi 8.11) jako stamostatný [server](http://www.apache.org/dyn/closer.lua/lucene/solr/6.3.0). (Možnost mít SOLR jako vedlejší webovou aplikaci v rámci jednoho tomcatu už není podporována. Viz: https://wiki.apache.org/solr/WhyNoWar
 	
-	* curl -O https://dlcdn.apache.org/solr/solr/9.4.0/solr-9.4.0-slim.tgz
-	
 Nainstalujte server dle [návodu](https://cwiki.apache.org/confluence/display/solr/Installing+Solr)
-	
-	* Rozbalení -> tar -xvzf solr-9.4.0-slim.tgz
-	* Přejít do složky -> cd solr-9.4.0-slim/bin/
-	* Instalace -> sudo ./install_solr_service.sh ~/solr-9.4.0-slim.tgz
-	* Ověřit ze solr běží -> localhost:8983/solr/#/
 
 Stáhněte si konfigurační soubory a slovníky buď z instalačního balíčku nebo přímo z git [repozitáře](https://github.com/proarc/proarc/blob/development/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/schema_v1.xml).
 Stáhnuté soubory umístěte do adresáře <solr_home>/server/solr/search
@@ -166,17 +146,6 @@ Otevřte administrační prostředí http://localhost:8983/.
 Do adresáře $PROARC_HOME nakopírujte konfigurační [soubor SOLRu](https://github.com/proarc/proarc/blob/development/proarc-common/src/main/resources/cz/cas/lib/proarc/common/config/akubra.properties) a nastavte proměnné dle [konfigurace](https://github.com/proarc/proarc/wiki/Konfigurace#Akubra-a-Solr);
 
 Průběh indexování je detailně popsán v bodě [Upgrade na AKUBRU](#upgrade-na-AKUBRU-a-SOLR)
- 	
-	* nastavit v akubra.cfg:
-		- objectStore.path=/data/proarc/fedora/data/objectStore
-		- datastreamStore.path=/data/proarc/fedora/data/datastreamStore
-		- solrSearchHost=http://localhost:8983/solr/proarc (proarc je jmeno coru v solru - muze se zmenit)
-		- solrProcessingHost=http://localhost:8983/solr/proarc (proarc je jmeno coru v solru - muze se zmenit)
-	
-	* Do adresáře $PROARC_HOME nakopírujte konfigurační soubor SOLRu (akubra.properties) a nastavte proměnné dle konfigurace;
-		  - V souboru je nutné vyplnit správnou cestu k uložišti a struktuře datastreamStoru a objectStoru.
-		  - Poté je nutné nakonfigurovat adresu, kde běží solr, jeho název indexu a přihlašovací jméno a heslo.
-
 ## Tomcat ##
 
 Tomcat verze **7** je součástí instalačního balíku Fedora 3.8. Použít lze ale i samostatnou instalaci. Z bezpečnostních důvodů by uživatelé neměli přistupovat přímo na aplikační server a komunikace by měla probíhat s využitím HTTPS. Záleží na konkrétní instalaci.
