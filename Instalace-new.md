@@ -61,37 +61,15 @@ Postup instalace viz. https://www.postgresql.org.
 Postup instalace viz. https://wiki.duraspace.org/display/FEDORA38/Installation+and+Configuration.
 
 Parametry instalace:
-  * Stažení -> wget http://downloads.sourceforge.net/fedora-commons/fcrepo-installer-3.8.1.jar	
-  * Spuštění instalace -> java -jar fcrepo-installer-3.8.1.jar
   * Installation type => custom
-	  - Fedora home directory => default (pokud je cesta /data/proarc/fedora)
 	  - Fedora administrator password => fedoraAdmin
-	  - Fedora server host => default
-	  - Fedora application server context => default
-	  - Authentication requirement for API-A => default
-	  - SSL availability => default
-	  - SSL required for API-A => default
 	  - SSL required for API-M => false
-	  - Servlet engine => default
-	  - Tomcat home directory => default
-	  - Tomcat HTTP port => default
-	  - Tomcat shutdown port => default
-	  - Tomcat Secure HTTP port => default
 	  - Keystore file => included
 	  - Database => postgresql
-	  - Postgresql JDBC driver => default
 	  - Database username => fedoraAdmin
 	  - Database password => fedoraAdmin
-	  - JDBC URL => default
-	  - JDBC DriverClass => default
-	  - Use upstream HTTP authentication (Experimental Feature) => default
-	  - Enable FeSL AuthZ (Experimental Feature) => default
-	  - Policy enforcement enabled => default
-	  - Low Level Storage => default
 	  - Enable Resource Index => true
-	  - Enable Messaging => default
 	  - Deploy local services and demos => false
-  	  - Installation complete
 
   * pokuď při instlaci fedory dojde u kroku zadávání db k této chybe: “Unable to connect to Postgres DB due to the authentication type 10 is not supported” tak se musí udělat úpravy v pg_hba.conf, postgresql.conf a po těchto upravách restartovat server a udělat update hesel pro uživatele fedoraAdmin a proarcAdmin:
 	  ```sh
