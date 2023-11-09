@@ -24,7 +24,9 @@ paths:
 * [Kwis](#Kwis)
 * [Ndk](#Ndk)
 * [Reexport](#Reexport)
-* [Validní exporty](#Valid-exports)
+* [Seznam validních exportů](#Valid-exports)
+* [Objekty](#Objekty)
+* [Workflow](#Workflow)
 
 ### Aleph
 ```properties
@@ -870,9 +872,11 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
+```
 
- OBJEKTY
+### OBJEKTY
 
+```
   /object:
     post:
       summary: "POST object"
@@ -3224,9 +3228,11 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
+```
 
-USER
+### USER
 
+```
   /user:
     get:
       summary: "GET user"
@@ -3556,9 +3562,11 @@ USER
             application/json:
               schema:
                 $ref: "#/components/schemas/Object"
+```
 
-WORKFLOW
+### WORKFLOW
 
+```
   /workflow:
     get:
       summary: "GET workflow"
