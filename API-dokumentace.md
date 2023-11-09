@@ -353,7 +353,7 @@ paths:
                 $ref: "#/components/schemas/SmartGwtResponse"
 ```
 
-### reexport
+### Reexport
 ```properties				
   /export/reexport:
     post:
@@ -667,7 +667,7 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
-
+Smazání objektů z importní dávky
   /import/batch/item:
     delete:
       summary: "DELETE import/batch/item"
@@ -680,6 +680,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Smazání objektů z importní dávky
   /import/batch/item:
     delete:
       summary: "DELETE import/batch/item"
@@ -704,7 +705,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
-
+Odemčení již iportované složky
   /import/batch/unlockFolder:
     post:
       summary: "POST import/batch/unlockFolder"
@@ -734,6 +735,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zastavení impotní dávky
   /import/batchStopped:
     post:
       summary: "POST import/batchStopped"
@@ -760,6 +762,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Seznam všech dávek podle paramertu
   /import/batches:
     post:
       summary: "POST import/batches"
@@ -797,6 +800,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Obsah importní složky
   /import/folder:
     get:
       summary: "GET import/folder"
@@ -830,6 +834,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Generování nové OCR a ALTO mimo import
   /import/generate:
     post:
       summary: "POST import/generate"
@@ -855,6 +860,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Seznam batche, ktere se načítají
   /import/processingBatches:
     get:
       summary: "GET import/processingBatches"
@@ -877,6 +883,7 @@ paths:
 ### OBJEKTY
 
 ```
+Založení nového objektu
   /object:
     post:
       summary: "POST object"
@@ -936,6 +943,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Smazání objektů
   /object:
     delete:
       summary: "DELETE object"
@@ -948,6 +956,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Smazání objektu
   /object:
     delete:
       summary: "DELETE object"
@@ -984,6 +993,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení ATM objektu
   /object/atm:
     get:
       summary: "GET object/atm"
@@ -1008,6 +1018,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Úprava ATM objektu
   /object/atm:
     put:
       summary: "PUT object/atm"
@@ -1057,7 +1068,8 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
-
+Převody modelů
+Titul Sbírky výstřižků na Vícesvazkovou monografii
   /object/changeClippingsTitleToNdkMonographTitle:
     post:
       summary: "POST object/changeClippingsTitleToNdkMonographTitle"
@@ -1082,6 +1094,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Výstřižek na Svazek monografie
   /object/changeClippingsVolumeToNdkMonographVolume:
     post:
       summary: "POST object/changeClippingsVolumeToNdkMonographVolume"
@@ -1106,6 +1119,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+K4 monografie na Svazek monografie
   /object/changeK4MonographToNdkMonographVolume:
     post:
       summary: "POST object/changeK4MonographToNdkMonographVolume"
@@ -1130,6 +1144,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+K4 Svazek vícedílné monografie na Svazek monografie
   /object/changeK4MonographUnitToNdkMonographVolume:
     post:
       summary: "POST object/changeK4MonographUnitToNdkMonographVolume"
@@ -1154,6 +1169,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+K4 Číslo periodika na Číslo periodika
   /object/changeK4PeriodicalIssueToNdkPeriodicalIssue:
     post:
       summary: "POST object/changeK4PeriodicalIssueToNdkPeriodicalIssue"
@@ -1178,6 +1194,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+K4 periodikum na periodikum
   /object/changeK4PeriodicalToNdkPeriodical:
     post:
       summary: "POST object/changeK4PeriodicalToNdkPeriodical"
@@ -1202,6 +1219,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+K4 ročník periodika na ročník periodika
   /object/changeK4PeriodicalVolumeToNdkPeriodicalVolume:
     post:
       summary: "POST object/changeK4PeriodicalVolumeToNdkPeriodicalVolume"
@@ -1226,6 +1244,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+NDK mapa na STT mapu
   /object/changeNdkCartographicToOldPrintCartographic:
     post:
       summary: "POST object/changeNdkCartographicToOldPrintCartographic"
@@ -1250,6 +1269,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+NDK kapitola na STT Kapitolu
   /object/changeNdkChapterToOldPrintChapter:
     post:
       summary: "POST object/changeNdkChapterToOldPrintChapter"
@@ -1274,6 +1294,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+NDK Příloha monografie na STT přílohu monografie
   /object/changeNdkMonographSupplementToOldPrintMonographSupplement:
     post:
       summary: "POST object/changeNdkMonographSupplementToOldPrintMonographSupplement"
@@ -1298,6 +1319,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+NDK Vícedílná monografie na Titul sbírky výstřižků
   /object/changeNdkMonographTitleToClippingsTitle:
     post:
       summary: "POST object/changeNdkMonographTitleToClippingsTitle"
@@ -1322,6 +1344,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+NDK vícesvazek na NDK svazek monografie
   /object/changeNdkMonographTitleToNdkMonographVolume:
     post:
       summary: "POST object/changeNdkMonographTitleToNdkMonographVolume"
@@ -1346,6 +1369,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+NDK Svazek monografie na Výstřižek
   /object/changeNdkMonographVolumeToClippingsVolume:
     post:
       summary: "POST object/changeNdkMonographVolumeToClippingsVolume"
@@ -1370,6 +1394,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+NDK Svazek monografie na NDK Vícesvazek
   /object/changeNdkMonographVolumeToNdkMonographTitle:
     post:
       summary: "POST object/changeNdkMonographVolumeToNdkMonographTitle"
@@ -1394,6 +1419,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+NDK Svazek monografie na STT svazek monografie
   /object/changeNdkMonographVolumeToOldPrintMonographVolume:
     post:
       summary: "POST object/changeNdkMonographVolumeToOldPrintMonographVolume"
@@ -1418,6 +1444,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+NDK hudebnina na STT hudebninu
   /object/changeNdkMusicSheetToOldPrintMusicSheet:
     post:
       summary: "POST object/changeNdkMusicSheetToOldPrintMusicSheet"
@@ -1442,6 +1469,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+NDK strana na Stranu
   /object/changeNdkPageToPage:
     post:
       summary: "POST object/changeNdkPageToPage"
@@ -1466,6 +1494,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+NDK strana na STT stranu
   /object/changeNdkPageToSttPage:
     post:
       summary: "POST object/changeNdkPageToSttPage"
@@ -1490,6 +1519,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+NDK obraz na STT grafika
   /object/changeNdkPictureToOldPrintGraphic:
     post:
       summary: "POST object/changeNdkPictureToOldPrintGraphic"
@@ -1514,6 +1544,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+STT mapu na NDK mapu
   /object/changeOldPrintCartographicToNdkCartographic:
     post:
       summary: "POST object/changeOldPrintCartographicToNdkCartographic"
@@ -1538,6 +1569,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+STT kapitola na NDK kapitolu
   /object/changeOldPrintChapterToNdkChapter:
     post:
       summary: "POST object/changeOldPrintChapterToNdkChapter"
@@ -1562,7 +1594,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
-
+STT Grafika na NDK Obraz
   /object/changeOldPrintGraphicToNdkPicture:
     post:
       summary: "POST object/changeOldPrintGraphicToNdkPicture"
@@ -1587,6 +1619,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+STT příloha monografie na NDK přílohu monografie
   /object/changeOldPrintMonographSupplementToNdkMonographSupplement:
     post:
       summary: "POST object/changeOldPrintMonographSupplementToNdkMonographSupplement"
@@ -1611,6 +1644,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+STT Svazek monografie na NDK Svazek monografie
   /object/changeOldPrintMonographVolumeToNdkMonographVolume:
     post:
       summary: "POST object/changeOldPrintMonographVolumeToNdkMonographVolume"
@@ -1635,6 +1669,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+STT hudebnina na NDK hudebninu
   /object/changeOldPrintMusicSheetToNdkMusicSheet:
     post:
       summary: "POST object/changeOldPrintMusicSheetToNdkMusicSheet"
@@ -1659,6 +1694,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Strana na NDK stranu
   /object/changePageToNdkPage:
     post:
       summary: "POST object/changePageToNdkPage"
@@ -1683,6 +1719,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+STT Strana na NDK stranu
   /object/changeSttPageToNdkPage:
     post:
       summary: "POST object/changeSttPageToNdkPage"
@@ -1707,6 +1744,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zkopírování objektu
   /object/copyObject:
     post:
       summary: "POST object/copyObject"
@@ -1736,6 +1774,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Vytvoření PIDu
   /object/createPid:
     get:
       summary: "GET object/createPid"
@@ -1748,6 +1787,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/StringRecord"
 
+Zobrazení DublinCoru
   /object/dc:
     get:
       summary: "GET object/dc"
@@ -1797,6 +1837,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/DublinCoreRecord"
 
+Změna dublinCoru
   /object/dc:
     put:
       summary: "PUT object/dc"
@@ -1818,6 +1859,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/DublinCoreRecord"
 
+Zobrazení přílohy
   /object/dissemination:
     get:
       summary: "GET object/dissemination"
@@ -1847,6 +1889,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/Response"
 
+Nahrání nového souboru
   /object/dissemination:
     post:
       summary: "POST object/dissemination"
@@ -1859,6 +1902,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Smazání souboru
   /object/dissemination:
     delete:
       summary: "DELETE object/dissemination"
@@ -1888,6 +1932,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobraení FULL rozlišení souboru
   /object/full:
     get:
       summary: "GET object/full"
@@ -1912,6 +1957,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/Response"
 
+Vygenerování JP2
   /object/generateJp2:
     post:
       summary: "POST object/generateJp2"
@@ -1940,6 +1986,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zamčení objektu
   /object/lockObject:
     post:
       summary: "POST object/lockObject"
@@ -1964,6 +2011,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení potomků
   /object/member:
     get:
       summary: "GET object/member"
@@ -1987,6 +2035,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Přidání potomku
   /object/member:
     put:
       summary: "PUT object/member"
@@ -2005,6 +2054,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Přidání potomků
   /object/member:
     put:
       summary: "PUT object/member"
@@ -2036,6 +2086,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Úprava potomků
   /object/member:
     post:
       summary: "POST object/member"
@@ -2067,6 +2118,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Smazání objektů
   /object/member:
     delete:
       summary: "DELETE object/member"
@@ -2096,6 +2148,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Přesunutí objektu
   /object/member/move:
     put:
       summary: "PUT object/member/move"
@@ -2114,6 +2167,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Převod objektu
   /object/member/move:
     put:
       summary: "PUT object/member/move"
@@ -2148,6 +2202,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení všech modelů
   /object/metamodel:
     get:
       summary: "GET object/metamodel"
@@ -2160,6 +2215,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Přidání authorit
   /object/mods/addAuthority:
     put:
       summary: "PUT object/mods/addAuthority"
@@ -2196,6 +2252,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Přidání závorek k číslu strany
   /object/mods/addBrackets:
     post:
       summary: "POST object/mods/addBrackets"
@@ -2222,6 +2279,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Úprava metdat
   /object/mods/custom:
     get:
       summary: "GET object/mods/custom"
@@ -2251,6 +2309,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Úprava metadat
   /object/mods/custom:
     put:
       summary: "PUT object/mods/custom"
@@ -2302,6 +2361,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Editace více stránek
   /object/mods/editorPages:
     put:
       summary: "PUT object/mods/editorPages"
@@ -2364,6 +2424,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zkopírování metadat stránky
   /object/mods/editorPagesCopyMetadata:
     post:
       summary: "POST object/mods/editorPagesCopyMetadata"
@@ -2382,6 +2443,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zkopírování metadat stránky
   /object/mods/editorPagesCopyMetadata:
     post:
       summary: "POST object/mods/editorPagesCopyMetadata"
@@ -2427,6 +2489,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení MODS XML objektu
   /object/mods/plain:
     get:
       summary: "GET object/mods/plain"
@@ -2451,6 +2514,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/StringRecord"
 
+Odebrání závorek čísla strany
   /object/mods/removeBrackets:
     post:
       summary: "POST object/mods/removeBrackets"
@@ -2477,6 +2541,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Validace
   /object/mods/validate:
     post:
       summary: "POST object/mods/validate"
@@ -2503,6 +2568,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení OCR
   /object/ocr:
     get:
       summary: "GET object/ocr"
@@ -2527,6 +2593,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/StringRecord"
 
+Update OCR
   /object/ocr:
     put:
       summary: "PUT object/ocr"
@@ -2560,6 +2627,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/StringRecord"
 
+Zobrazení Preview
   /object/preview:
     get:
       summary: "GET object/preview"
@@ -2584,6 +2652,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/Response"
 
+Zobrazení Poznmáky
   /object/privatenote:
     get:
       summary: "GET object/privatenote"
@@ -2608,6 +2677,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/StringRecord"
 
+Úprava poznmáky
   /object/privatenote:
     put:
       summary: "PUT object/privatenote"
@@ -2641,6 +2711,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/StringRecord"
 
+Zobrazení RAW souboru
   /object/raw:
     get:
       summary: "GET object/raw"
@@ -2665,6 +2736,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/Response"
 
+Reindexace objektu
   /object/reindexObjects:
     put:
       summary: "PUT object/reindexObjects"
@@ -2697,6 +2769,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Vyhledání objektu
   /object/search:
     get:
       summary: "GET object/search"
@@ -2794,6 +2867,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení daného profilu
   /object/streamprofile:
     get:
       summary: "GET object/streamprofile"
@@ -2823,6 +2897,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení technický medatadt AES
   /object/technicalMetadataAes:
     get:
       summary: "GET object/technicalMetadataAes"
@@ -2852,6 +2927,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Úprava technických metadata AES
   /object/technicalMetadataAes:
     put:
       summary: "PUT object/technicalMetadataAes"
@@ -2888,6 +2964,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení technických metadata AESXML
   /object/technicalMetadataAesXml:
     get:
       summary: "GET object/technicalMetadataAesXml"
@@ -2917,6 +2994,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/StringRecord"
 
+Zobrazení technických metadata Coding Hisotry
   /object/technicalMetadataCodingHistory:
     get:
       summary: "GET object/technicalMetadataCodingHistory"
@@ -2946,6 +3024,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Úprava technických metadata Coding History
   /object/technicalMetadataCodingHistory:
     put:
       summary: "PUT object/technicalMetadataCodingHistory"
@@ -2982,6 +3061,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení technických metadata Coding History XML
   /object/technicalMetadataXmlCodingHistory:
     get:
       summary: "GET object/technicalMetadataXmlCodingHistory"
@@ -3011,6 +3091,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/StringRecord"
 
+Zobrazení technických metadata Premis
   /object/technicalMetadataXmlPremis:
     get:
       summary: "GET object/technicalMetadataXmlPremis"
@@ -3040,6 +3121,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/StringRecord"
 
+Úprava technických metadata Premis
   /object/technicalPremis:
     put:
       summary: "PUT object/technicalPremis"
@@ -3076,6 +3158,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobraení THUMB souboru
   /object/thumb:
     get:
       summary: "GET object/thumb"
@@ -3100,6 +3183,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/Response"
 
+Odemčení objektu
   /object/unlockObject:
     post:
       summary: "POST object/unlockObject"
@@ -3124,6 +3208,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Update všech objektů
   /object/updateAllObjectsObjects:
     post:
       summary: "POST object/updateAllObjectsObjects"
@@ -3149,6 +3234,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+AAktualizace NDK Článku
   /object/updateNdkArticle:
     post:
       summary: "POST object/updateNdkArticle"
@@ -3174,6 +3260,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Aktualizace NDK strany
   /object/updateNdkPage:
     post:
       summary: "POST object/updateNdkPage"
@@ -3199,6 +3286,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Přidělení URN:NBN
   /object/urnnbn:
     post:
       summary: "POST object/urnnbn"
@@ -3233,6 +3321,7 @@ paths:
 ### USER
 
 ```
+ZObrazení dat o uživateli
   /user:
     get:
       summary: "GET user"
@@ -3269,6 +3358,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Založení nového uživatele
   /user:
     put:
       summary: "PUT user"
@@ -3325,6 +3415,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Úprava uživatele
   /user:
     post:
       summary: "POST user"
@@ -3380,6 +3471,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Získání oprávnění uživatele
   /user/permissions:
     get:
       summary: "GET user/permissions"
@@ -3398,7 +3490,7 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
-
+Získání objektu Krameria
   /kramerius:
     get:
       summary: "GET kramerius"
@@ -3411,6 +3503,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Import do Krameria
   /kramerius/importToKramerius:
     post:
       summary: "POST kramerius/importToKramerius"
@@ -3439,6 +3532,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Import do ProArcu
   /kramerius/importToProArc:
     post:
       summary: "POST kramerius/importToProArc"
@@ -3464,6 +3558,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Aktualizace Mods
   /kramerius/updateMods:
     post:
       summary: "POST kramerius/updateMods"
@@ -3511,6 +3606,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení obrazu z Krameria
   /kramerius/viewImage:
     get:
       summary: "GET kramerius/viewImage"
@@ -3534,6 +3630,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/Object"
 
+Zobrazení Medatad MODS z Krameria
   /kramerius/viewMods:
     get:
       summary: "GET kramerius/viewMods"
@@ -3567,6 +3664,7 @@ paths:
 ### WORKFLOW
 
 ```
+Informace o záměru
   /workflow:
     get:
       summary: "GET workflow"
@@ -3717,6 +3815,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Založení záměru
   /workflow:
     put:
       summary: "PUT workflow"
@@ -3769,6 +3868,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Změna záměru
   /workflow:
     post:
       summary: "POST workflow"
@@ -3803,6 +3903,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení materiálu
   /workflow/material:
     get:
       summary: "GET workflow/material"
@@ -3847,6 +3948,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Update Materiálu
   /workflow/material:
     put:
       summary: "PUT workflow/material"
@@ -3865,6 +3967,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení Metadat MODS záměru
   /workflow/mods:
     get:
       summary: "GET workflow/mods"
@@ -3893,6 +3996,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Založení MODS záměru
   /workflow/mods:
     put:
       summary: "PUT workflow/mods"
@@ -3937,6 +4041,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení parametrů záměru
   /workflow/parameter:
     get:
       summary: "GET workflow/parameter"
@@ -3955,6 +4060,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení povolených profilů
   /workflow/profile:
     get:
       summary: "GET workflow/profile"
@@ -3978,6 +4084,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení Kroků záměru
   /workflow/task:
     get:
       summary: "GET workflow/task"
@@ -4052,6 +4159,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Založení kroku záměru
   /workflow/task:
     put:
       summary: "PUT workflow/task"
@@ -4070,6 +4178,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Update kroku záměru
   /workflow/task:
     post:
       summary: "POST workflow/task"
@@ -4095,6 +4204,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Lokalizace
   /localization:
     get:
       summary: "GET localization"
@@ -4124,6 +4234,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Informace o aplikaci
   /info:
     get:
       summary: "GET info"
@@ -4136,6 +4247,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení hodnot do comboboxu
   /valuemap:
     get:
       summary: "GET valuemap"
@@ -4148,6 +4260,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení všech authorit
   /authorities:
     get:
       summary: "GET authorities"
@@ -4166,6 +4279,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Získání authorit
   /authorities/query:
     get:
       summary: "GET authorities/query"
@@ -4199,6 +4313,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/MetadataList"
 
+Zobrazení profilů importu
   /profile:
     get:
       summary: "GET profile"
@@ -4217,6 +4332,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení metadat zařízení
   /device:
     get:
       summary: "GET device"
@@ -4241,6 +4357,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Založení nového zařízení
   /device:
     put:
       summary: "PUT device"
@@ -4283,6 +4400,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Úprava zařízení
   /device:
     post:
       summary: "POST device"
@@ -4325,6 +4443,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Smazání zařízení
   /device:
     delete:
       summary: "DELETE device"
@@ -4343,6 +4462,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Indexace objektů do SOLRu
   /indexer:
     post:
       summary: "POST indexer"
@@ -4355,6 +4475,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Indexace objektu do SOLRu
   /indexer/object:
     post:
       summary: "POST indexer/object"
@@ -4377,6 +4498,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+Zobrazení registrátorů URN:NBN
   /urnnbn:
     get:
       summary: "GET urnnbn"
