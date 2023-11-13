@@ -819,7 +819,7 @@ export.ltpCesnet.scriptPath=/opt/ltpCesnet/upload/cesnetLtpUpload.sh
 
 ## Instance Krameria ##
 
-Od verze 4.0-dev
+Od verze 4.0-dev (pokud není uveddeno jinak)
 
 K dispozici je [Import do Krameria](https://github.com/proarc/proarc/issues/1432). Není to omězené na jednu instanci krameria, ale na seznam obdobně jako u registrátorů URN:NBn nebo katalogů metadata.
 
