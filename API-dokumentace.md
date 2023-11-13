@@ -15,8 +15,7 @@ paths:
 ```
 
 # Menu
-* [Biblio Katalog](https://github.com/proarc/proarc/wiki/API-dokumentace#biblio-katalog)
-## Export
+* [Export](#Export)
 * [Aleph](#Aleph)
 * [Archive](#Archive)
 * [Cejsh](#Cejsh)
@@ -29,7 +28,7 @@ paths:
 * [Reexport](#Reexport)
 * [Seznam validních exportů](https://github.com/proarc/proarc/wiki/API-dokumentace#seznam-validn%C3%ADch-export%C5%AF)
 
-## Biblio Katalog
+* [Biblio Katalog](https://github.com/proarc/proarc/wiki/API-dokumentace#biblio-katalog)
 * [Seznam všech katalogů](https://github.com/proarc/proarc/wiki/API-dokumentace#seznam-v%C5%A1ech-katalog%C5%AF)
 * [Vyhledání v katalogu](https://github.com/proarc/proarc/wiki/API-dokumentace#vyhled%C3%A1n%C3%AD-v-katalogu)
 * [Import](https://github.com/proarc/proarc/wiki/API-dokumentace#import)
@@ -167,6 +166,8 @@ paths:
 * [Indexace objektů do SOLRu](https://github.com/proarc/proarc/wiki/API-dokumentace#indexace-objekt%C5%AF-do-solru)
 * [Indexace objektu do SOLRu](https://github.com/proarc/proarc/wiki/API-dokumentace#indexace-objektu-do-solru)
 * [Zobrazení registrátorů URN:NBN](https://github.com/proarc/proarc/wiki/API-dokumentace#zobrazen%C3%AD-registr%C3%A1tor%C5%AF-urnnbn)
+
+## Export
 
 ### Aleph
 ```properties
