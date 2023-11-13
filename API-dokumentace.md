@@ -25,7 +25,7 @@ paths:
 * [Ndk](#Ndk)
 * [Reexport](#Reexport)
 * [Seznam validních exportů](#Valid-exports)
-* [Biblio Katalog](#BIBLIO KATALOG)
+* [Biblio Katalog](https://github.com/proarc/proarc/wiki/API-dokumentace#biblio-katalog)
 * [Seznam všech katalogů](#Seznam všech katalogů)
 * [Vyhledání v katalogu](#Vyhledání v katalogu)
 * [Import](#Import)
