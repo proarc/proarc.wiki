@@ -13,6 +13,9 @@ servers:
   - url: "https://localhost:8080"
 paths:
 ```
+
+# Menu
+* [Biblio Katalog](https://github.com/proarc/proarc/wiki/API-dokumentace#biblio-katalog)
 ## Export
 * [Aleph](#Aleph)
 * [Archive](#Archive)
@@ -25,7 +28,8 @@ paths:
 * [Ndk](#Ndk)
 * [Reexport](#Reexport)
 * [Seznam validních exportů](https://github.com/proarc/proarc/wiki/API-dokumentace#seznam-validn%C3%ADch-export%C5%AF)
-* [Biblio Katalog](https://github.com/proarc/proarc/wiki/API-dokumentace#biblio-katalog)
+
+## Biblio Katalog
 * [Seznam všech katalogů](https://github.com/proarc/proarc/wiki/API-dokumentace#seznam-v%C5%A1ech-katalog%C5%AF)
 * [Vyhledání v katalogu](https://github.com/proarc/proarc/wiki/API-dokumentace#vyhled%C3%A1n%C3%AD-v-katalogu)
 * [Import](https://github.com/proarc/proarc/wiki/API-dokumentace#import)
