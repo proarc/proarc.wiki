@@ -865,6 +865,7 @@ krameriusInstance.kramerius7.urlParametrizedImportQuery=/search/api/admin/v7.0/p
 
 # URL dotaz ke spuštění Convert
 # Odlišný endpoint API pro Kramerius 5 a 7 - není třeba měnit
+# Od verze 4.1.0
 krameriusInstance.kramerius5.urlConvertImportQuery=/search/api/v4.6/processes/?def=ndkmets
 krameriusInstance.kramerius7.urlConvertImportQuery=/search/api/admin/v7.0/processes
 
@@ -907,6 +908,7 @@ krameriusInstance.kramerius5.exportFoxmlFolder=/Temp/ProArc/autoImport/kramerius
 krameriusInstance.kramerius7.exportFoxmlFolder=/Temp/ProArc/autoImport/kramerius-test/import/
 
 # Cesta pro NDK export, do které namapována importní složka import Krameria 
+# Od verze 4.1.0
 krameriusInstance.kramerius5.exportNdkFolder=/Temp/ProArc/autoImport/kramerius-test/convert/
 krameriusInstance.kramerius7.exportNdkFolder=/Temp/ProArc/autoImport/kramerius-test/convert/
 
@@ -914,10 +916,12 @@ krameriusInstance.kramerius7.exportNdkFolder=/Temp/ProArc/autoImport/kramerius-t
 krameriusInstance.kramerius5.krameriusImportFoxmlFolder=/opt/app-root/src/.kramerius4/import/
 
 # Cesta, na serveru Krameria, kde je konvertní složka
+# Od verze 4.1.0
 krameriusInstance.kramerius5.krameriusConvertNdkFolder=/opt/app-root/src/.kramerius4/convert/
 
 # Cesta, na serveru Krameria, kde je zkonvertovaná složka
 # Pouze pro verzi 5
+# Od verze 4.1.0
 krameriusInstance.kramerius5.krameriusTargetConvertedFolder=/opt/app-root/src/.kramerius4/convert-converted/
 
 # Parametr, zda se má po úspěšném importu vyexportovaný soubor smazat (hodnotu true, false)
