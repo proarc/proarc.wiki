@@ -16,7 +16,7 @@ paths:
 
 # Menu
 * [Export](#Export)
-* > [Aleph](#Aleph)
+  * [Aleph](#Aleph)
 * [Archive](#Archive)
 * [Cejsh](#Cejsh)
 * [Crossref](#Crossref)
