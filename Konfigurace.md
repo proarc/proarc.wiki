@@ -863,6 +863,11 @@ krameriusInstance.kramerius7.urlLogin=/auth/realms/kramerius/protocol/openid-con
 krameriusInstance.kramerius5.urlParametrizedImportQuery=/search/api/v4.6/processes/?def=parametrizedimport
 krameriusInstance.kramerius7.urlParametrizedImportQuery=/search/api/admin/v7.0/processes
 
+# URL dotaz ke spuštění Convert
+# Odlišný endpoint API pro Kramerius 5 a 7 - není třeba měnit
+krameriusInstance.kramerius5.urlConvertImportQuery=/search/api/v4.6/processes/?def=ndkmets
+krameriusInstance.kramerius7.urlConvertImportQuery=/search/api/admin/v7.0/processes
+
 # URL dotaz ke zjištění stavu procesu
 # Odlišný endpoint API pro Kramerius 5 a 7 - není třeba měnit
 krameriusInstance.kramerius5.urlStateQuery=/search/api/v4.6/processes?uuid=
