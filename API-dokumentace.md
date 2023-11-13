@@ -64,7 +64,7 @@ paths:
     * [NDK vícesvazek na NDK svazek monografie](https://github.com/proarc/proarc/wiki/API-dokumentace#ndk-v%C3%ADcesvazek-na-ndk-svazek-monografie)
     * [NDK Svazek monografie na Výstřižek](https://github.com/proarc/proarc/wiki/API-dokumentace#ndk-svazek-monografie-na-v%C3%BDst%C5%99i%C5%BEek)
     * [NDK Svazek monografie na NDK Vícesvazek](https://github.com/proarc/proarc/wiki/API-dokumentace#ndk-svazek-monografie-na-ndk-v%C3%ADcesvazek)
-    * [NDK Svazek monografie na STT svazek monografie](https://github.com/proarc/proarc/wiki/API-dokumentace#ndk-svazek-monografie-na-stt-svazek-    monografie)
+    * [NDK Svazek monografie na STT svazek monografie](https://github.com/proarc/proarc/wiki/API-dokumentace#ndk-svazek-monografie-na-stt-svazek-monografie)
     * [NDK hudebnina na STT hudebninu](https://github.com/proarc/proarc/wiki/API-dokumentace#ndk-hudebnina-na-stt-hudebninu)
     * [NDK strana na Stranu](https://github.com/proarc/proarc/wiki/API-dokumentace#ndk-strana-na-stranu)
     * [NDK strana na STT stranu](https://github.com/proarc/proarc/wiki/API-dokumentace#ndk-strana-na-stt-stranu)
