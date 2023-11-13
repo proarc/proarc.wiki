@@ -24,7 +24,7 @@ paths:
 * [Kwis](#Kwis)
 * [Ndk](#Ndk)
 * [Reexport](#Reexport)
-* [Seznam validních exportů](#Valid-exports)
+* [Seznam validních exportů](https://github.com/proarc/proarc/wiki/API-dokumentace#seznam-validn%C3%ADch-export%C5%AF)
 * [Biblio Katalog](https://github.com/proarc/proarc/wiki/API-dokumentace#biblio-katalog)
 * [Seznam všech katalogů](https://github.com/proarc/proarc/wiki/API-dokumentace#seznam-v%C5%A1ech-katalog%C5%AF)
 * [Vyhledání v katalogu](https://github.com/proarc/proarc/wiki/API-dokumentace#vyhled%C3%A1n%C3%AD-v-katalogu)
