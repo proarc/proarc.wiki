@@ -903,6 +903,11 @@ krameriusInstance.kramerius7.clientSecret=*****
 # Pouze pro verzi 7
 krameriusInstance.kramerius7.grantType=password
 
+# (4.1.1)
+# Pouze pro verzi 7
+# URL adresa pro stažení seznamu licencí dané instance
+krameriusInstance.kramerius7.urlLicense=/search/api/admin/v7.0/licenses
+
 # Cesta pro FOXML export, do které namapována importní složka convert Krameria 
 krameriusInstance.kramerius5.exportFoxmlFolder=/Temp/ProArc/autoImport/kramerius-test/import/
 krameriusInstance.kramerius7.exportFoxmlFolder=/Temp/ProArc/autoImport/kramerius-test/import/
