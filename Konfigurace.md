@@ -690,8 +690,8 @@ Od verze 4.1.1 ProArc dovoluje přegenerovat ALTO a OCR pro již existující st
 ```properties
 # (4.1.1) Generator OCR
 import.ocr_generator.processor=peroCmd
-processor.peroCmd.exec=C:\\python\\python.exe
-processor.peroCmd.arg=C:\\Work\\projekty\\ProArc\\Pero\\pero-ocr.py
+processor.peroCmd.exec=python3
+processor.peroCmd.arg=/opt/pero/pero-ocr.py
 processor.peroCmd.timeout=1800000
 ```
 
