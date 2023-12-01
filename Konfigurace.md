@@ -26,6 +26,7 @@
   * [Automatizace importu](#automatizace-importu)
 * [Pluginy](#pluginy)
 * [OCR](#ocr)
+* [Pero](#pero)
 * [URN:NBN](#urnnbn)
 * [Exporty](#exporty)
 * [Instance Krameria](#instance-krameria)
@@ -681,6 +682,20 @@ Pokud předem připravené OCR je v jiném kódování než UTF-8, je potřeba z
 ```properties
 import.text_ocr.file.charset=UTF-8
 ```
+
+## PERO ##
+
+Od verze 4.1.1 ProArc dovoluje přegenerovat ALTO a OCR pro již existující strany v Uložišti. Je k tomu potřeba do souboru proarc.cfg při dat následující blok konfigurace a změnit v něm cestu k souboru pero.py (Aby šel skript spustit, je potřeba mít nainstalovaný python 3, balíčky pip, pil, requests a requests_toolbelt. Skript k zaslání od @SykoraLukas).
+
+```properties
+#(4.1.1)
+#------ Generator OCR
+import.ocr_generator.processor=peroCmd
+processor.peroCmd.exec=C:\\python\\python.exe
+processor.peroCmd.arg=C:\\Work\\projekty\\ProArc\\Pero\\pero-ocr.py
+processor.peroCmd.timeout=1800000
+```
+
 
 ## URN:NBN ##
 
