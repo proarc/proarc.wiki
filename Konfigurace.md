@@ -693,6 +693,7 @@ import.ocr_generator.processor=peroCmd
 processor.peroCmd.exec=python3
 processor.peroCmd.arg=/opt/pero/pero-ocr.py
 processor.peroCmd.timeout=1800000
+processor.peroCmd.key=*****
 ```
 
 
