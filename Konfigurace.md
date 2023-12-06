@@ -79,6 +79,14 @@ solrSearchPassword=proarc
 solrProcessingHost=http://localhost:8983/solr/search
 ```
 
+## Nový klient ##
+
+Pro přepnutí ze starého do nového klienta je nutné definovat adresu, na které běží nový klient.
+```properties
+## (4.1.1) Url cesta k novému klientovi
+proarc.client.url=https://proarc-master.inovatika.dev/
+```
+
 ## Katalogy s metadaty ##
 
 Při vytváření nových digitálních objektů lze využít existující popisná metadata z různých katalogů.
