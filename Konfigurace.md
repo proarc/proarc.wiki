@@ -468,8 +468,8 @@ Pro staré tisky je nutné aktivovat také příslušný [plugin](#plugin-star%C
 ### NDK import ###
 
 Od verze 4.1.1 ProArc podporuje import NDK balíčků. 
-Aby vše fungovalo správě je potřeba přidat mezi importní profily hodnotu: `profile.default_ndk_import` a mít nastavené KAKADU pro převod z JP2 na TIF pomocí `[kdu_expand](https://github.com/proarc/proarc/wiki/Konfigurace#jp2000)`. 
-`
+Aby vše fungovalo správě je potřeba přidat mezi importní profily hodnotu: `profile.default_ndk_import` a mít nastavené KAKADU pro převod z JP2 na TIF pomocí `[kdu_expand](https://github.com/proarc/proarc/wiki/Konfigurace#jp2000). 
+
 
 ### Zvuk import ###
 Ukázka definice profilu pro import yvukových dokumentů. Do `proarc.cfg` přidat
