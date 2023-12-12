@@ -2,7 +2,7 @@
 * [Konfigurace systému](#konfigurace-syst%C3%A9mu)
 * [Úložiště Fedora Commons](#%C3%9Alo%C5%BEi%C5%A1t%C4%9B-fedora-commons)
 * [Uložiště Akubra a Solr](#Akubra-a-Solr)
-* [Propojení do nového klienta](#novy-klient)
+* [Propojení do nového klienta](#nový-klient)
 * [Katalogy s metadaty](#katalogy-s-metadaty)
   * [Registr digitalizace](#registr-digitalizace)
   * [Aleph - XServer](#aleph---xserver)
