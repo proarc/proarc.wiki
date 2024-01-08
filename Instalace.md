@@ -129,7 +129,7 @@ export PATH=$PATH:$FEDORA_HOME/server/bin:$FEDORA_HOME/client/bin:$CATALINA_HOME
 
 b. Pro Instalaci s Akubrou
 
-``` properties
+```sh
 export JAVA_HOME=/usr/java/java-8
 export CATALINA_HOME=$HOME/tomcat
 export JAVA_OPTS=" -Djava.awt.headless=true -XX:+HeapDumpOnOutOfMemoryError"
