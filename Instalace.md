@@ -119,7 +119,7 @@ Tomcat verze **7** je součástí instalačního balíku Fedora 3.8. Použít lz
 5. Přidat systémové proměnné:
 
 a. Pro Instalaci s Fedorou
-    ```sh
+    ``` properties
     export JAVA_HOME=/usr/java/java-8
     export CATALINA_HOME=$HOME/tomcat
     export FEDORA_HOME=$HOME/fedora
@@ -128,7 +128,7 @@ a. Pro Instalaci s Fedorou
     ```
 
 b. Pro Instalaci s Akubrou
-    ```sh
+    ``` properties
     export JAVA_HOME=/usr/java/java-8
     export CATALINA_HOME=$HOME/tomcat
     export JAVA_OPTS=" -Djava.awt.headless=true -XX:+HeapDumpOnOutOfMemoryError"
