@@ -117,8 +117,8 @@ Tomcat verze **7** je součástí instalačního balíku Fedora 3.8. Použít lz
 
 4. Do adresáře `$CATALINA_HOME/lib` zkopírovat JDBC ovladač podle verze instalované databáze.
 5. Přidat systémové proměnné:
-  a. Pro Instalaci s Fedorou
 
+a. Pro Instalaci s Fedorou
     ```sh
     export JAVA_HOME=/usr/java/java-8
     export CATALINA_HOME=$HOME/tomcat
@@ -126,8 +126,8 @@ Tomcat verze **7** je součástí instalačního balíku Fedora 3.8. Použít lz
     export JAVA_OPTS=" -Djava.awt.headless=true -XX:+HeapDumpOnOutOfMemoryError"
     export PATH=$PATH:$FEDORA_HOME/server/bin:$FEDORA_HOME/client/bin:$CATALINA_HOME/bin:$JAVA_HOME/bin
     ```
-  b. Pro Instalaci s Akubrou
 
+b. Pro Instalaci s Akubrou
     ```sh
     export JAVA_HOME=/usr/java/java-8
     export CATALINA_HOME=$HOME/tomcat
