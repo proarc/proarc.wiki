@@ -130,6 +130,8 @@ catalog.aleph_nkp.type=AlephXServer
 ```
 Volitelné rozšíření katalogu s vlastním definováním polí:
 
+Pozn: Pro Xserver NKP platí, že je potřeba mít povolený přístup na straně NKP pro server, ze kterého se přistupuje.
+
 ```properties
 # (3.4)
 catalog.aleph_nkp.fields=bar, cnb, ssn, sbn, sg, sig
