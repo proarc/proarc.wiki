@@ -80,11 +80,11 @@ Nejdříve je nutné stáhnout SOLR (vyvíjeno proti verzi 8.11) jako stamostatn
 
 Nainstalujte server dle [návodu](https://cwiki.apache.org/confluence/display/solr/Installing+Solr)
 
-Stáhněte si konfigurační soubory a slovníky buď z instalačního balíčku nebo přímo z git [repozitáře](https://github.com/proarc/proarc/blob/development/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/schema_v1.xml).
-Stáhnuté soubory umístěte do adresáře <solr_home>/server/solr/search
+Stáhněte si konfigurační soubory a slovníky buď z instalačního balíčku nebo přímo z git [repozitáře](https://github.com/proarc/proarc/tree/development/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema).
+Stáhnuté soubory umístěte do adresáře <solr_home>/server/solr/searchCore a <solr_home>/server/solr/loggingCore
 
 Otevřte administrační prostředí http://localhost:8983/.
-V administračním prostředí vytvořte nové jádro search. (name uveďte proarc, instanceDir rovnež. Ostatní může zůstat jak je implicitně předdefinováno.
+V administračním prostředí vytvořte nové jádro searchCore a loggingCore.
 
 Do adresáře $PROARC_HOME nakopírujte konfigurační [soubor SOLRu](https://github.com/proarc/proarc/blob/development/proarc-common/src/main/resources/cz/cas/lib/proarc/common/config/akubra.properties) a nastavte proměnné dle [konfigurace](https://github.com/proarc/proarc/wiki/Konfigurace#Akubra-a-Solr);
 
