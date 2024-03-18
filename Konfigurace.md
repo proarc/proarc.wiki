@@ -74,12 +74,17 @@ datastreamStore.path=${sys:user.home}/.proarc/data/datastreamStore
 datastreamStore.pattern=##/##
 ```
 
-Poté je nutné nakonfigurovat adresu, kde běží solr, jeho název indexu a přihlašovací jméno a heslo.
+Poté je nutné nakonfigurovat adresu, kde běží hledací solr + jeho název indexu.
 ```
-solrSearchLogin=proarc
-solrSearchPassword=proarc
-solrProcessingHost=http://localhost:8983/solr/search
+solrSearchHost=http://localhost:8983/solr/searchCore
 ```
+
+Od verze 4.1.3 je nutné nakonfigurovat adresu, kde běží logovací solr + jeho název indexu.
+```
+solrLogHost=http://localhost:8983/solr/loggingCore
+```
+
+
 
 ## Nový klient ##
 
