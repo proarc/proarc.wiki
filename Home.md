@@ -1,7 +1,7 @@
 ### Novinky ###
 Poslední vydané stabilní verze:
-* [Jádro 4.0.6](https://github.com/proarc/proarc/releases/tag/v4.0.6)
-* [Klient 2.1.3](https://github.com/proarc/proarc-client/releases/tag/v2.1.3)
+* [Jádro 4.1.3](https://github.com/proarc/proarc/releases/tag/v4.1.3)
+* [Klient 2.2.2](https://github.com/proarc/proarc-client/releases/tag/v2.2.2)
 
 
 ## ProArc - produkční a archivační systém ##
