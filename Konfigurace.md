@@ -94,6 +94,19 @@ Pro přepnutí ze starého do nového klienta je nutné definovat adresu, na kte
 proarc.client.url=https://proarc-master.inovatika.dev/
 ```
 
+Aby se při každém nasazení nového klienta nepřepsal konfigurační soubor klienta s jazykové mutace, je možné definovat sv0 souboury, které mají přednost před dodávanými soubory. Je proto nutné definovat následující property.
+```properties
+## (4.2) Cesta k externe referencovanemu configu klienta
+proarc.client.path.config=/var/www/proarc.{{organizace}}.cz/stable/assets/shared/globals.js
+## (4.2) Cesta k externe referencovanemu lokalizacnimu souboru cs klienta
+proarc.client.path.languageCs=/var/www/proarc.{{organizace}}.cz/stable/assets/i18n/cs.json
+## (4.2) Cesta k externe referencovanemu lokalizacnimu souboru cs-en klient
+proarc.client.path.languageCsEn=/var/www/proarc.{{organizace}}.cz/stable/assets/i18n/cs-en.json
+## (4.2) Cesta k externe referencovanemu lokalizacnimu souboru en klient
+proarc.client.path.languageEn=/var/www/proarc.{{organizace}}.cz/stable/assets/i18n/en.json
+```
+
+
 ## Katalogy s metadaty ##
 
 Při vytváření nových digitálních objektů lze využít existující popisná metadata z různých katalogů.
