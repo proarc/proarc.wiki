@@ -7,6 +7,7 @@
  * [Tomcat](#tomcat)
  * [ProArc](#proarc)
 * [Upgrade na AKUBRU](#upgrade-na-AKUBRU-a-SOLR)
+* [Upgrade schémat SOLRu](#upgrade-schematu-solru)
 
 # Požadavky na server #
 
