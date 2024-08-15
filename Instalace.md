@@ -194,7 +194,14 @@ V případě vypnutí/spadnutí serveru/aplikace během indexování je možné 
 
 
 # Upgrade Schematu SOLRu #
-Při určitých releasech (vždy označeno v Releasu) je potřeba udělat update SOLR schematu. V takovém případě je potřeba zastavit SOLR, nahradit stare schema novym a opět pustit Solr. Poté spustit aplikaci s novým warkem a spustit indexaci objektů.
+Při určitých releasech (vždy označeno v Releasu) je potřeba udělat update SOLR schematu.
+
+V takovém případě je postup následující:
+1. Zastavit SOLR
+2. Nahradit obsah starého schéma novým
+3. Spustit Solr
+4. Poté spustit aplikaci ProArc s novým warkem
+5. V aplikaci ProArc spustit funkci `Indexaci objektů do SOLRu`
 
 Může se updatovet schema
 * Object Search [(odkaz na aktuální verzi)](https://github.com/proarc/proarc/blob/v4.2.0/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/object_schema_v2.xml): nahraďte obsah souboru <solr_home>/server/solr/searchCore/conf/managed-schema
