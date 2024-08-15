@@ -190,3 +190,11 @@ V aplikaci:
 4. Během indexování se postupně objevují data v SOLRu.
 
 V případě vypnutí/spadnutí serveru/aplikace během indexování je možné po opětovném stratu serveru/aplikace pokračovat od bodu 1. 
+
+
+# Upgrade Schematu SOLRu #
+Při určitých releasech (vždy označeno v Releasu) je potřeba udělat update SOLR schematu. V takovém případě je potřeba zastavit SOLR, nahradit stare schema novym a opět pustit Solr. Poté spustit aplikaci s novým warkem a spustit indexaci objektů.
+
+Může se updatovet schema
+* Object Search [(odkaz na aktuální verzi)](https://github.com/proarc/proarc/blob/v4.2.0/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/object_schema_v2.xml): nahraďte obsah souboru <solr_home>/server/solr/searchCore/conf/managed-schema
+* Logging Search [(odkaz na aktuální verzi)](https://github.com/proarc/proarc/blob/v4.2.0/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/log_schema_v1.xml): nahraďte obsah souboru <solr_home>/server/solr/loggingCore/conf/managed-schema
