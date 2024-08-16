@@ -194,7 +194,7 @@ V případě vypnutí/spadnutí serveru/aplikace během indexování je možné 
 
 
 # Upgrade Schematu SOLRu #
-Při určitých releasech (vždy označeno v Releasu) je potřeba udělat update SOLR schematu.
+Při určitých releasech (vždy označeno v Releasu) je potřeba udělat update SOLR schematu. Seznam všech verzí [zde.](https://github.com/proarc/proarc/tree/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema)
 
 V takovém případě je postup následující:
 1. Zastavit SOLR
@@ -204,5 +204,5 @@ V takovém případě je postup následující:
 5. V aplikaci ProArc spustit funkci `Indexaci objektů do SOLRu`
 
 Může se updatovet schema
-* Object Search [(odkaz na aktuální verzi)](https://github.com/proarc/proarc/blob/v4.2.0/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/object_schema_v2.xml): nahraďte obsah souboru <solr_home>/server/solr/searchCore/conf/managed-schema
-* Logging Search [(odkaz na aktuální verzi)](https://github.com/proarc/proarc/blob/v4.2.0/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/log_schema_v1.xml): nahraďte obsah souboru <solr_home>/server/solr/loggingCore/conf/managed-schema
+* Object Search [(odkaz na aktuální verzi)](https://github.com/proarc/proarc/tree/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/object_schema_v2.xml): nahraďte obsah souboru <solr_home>/server/solr/searchCore/conf/managed-schema
+* Logging Search [(odkaz na aktuální verzi)](https://github.com/proarc/proarc/tree/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/log_schema_v1.xml): nahraďte obsah souboru <solr_home>/server/solr/loggingCore/conf/managed-schema
