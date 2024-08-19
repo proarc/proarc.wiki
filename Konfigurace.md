@@ -213,13 +213,15 @@ catalog.oai.identifierPrefix=oai:arXiv.org:
 catalog.oai.fields=id
 # (2.1) název pole zobrazený uživateli
 catalog.oai.field.id.title=Identifikátor
-#(4.1.0) Potrebne pro autentizaci pri editaci
+# (4.2.0) Typ katalogu, ktery aktualizuje zaznamy (mozne hodnoty VERBIS, ALEPH_XML)
+catalog.oai.updateType=type
+# (4.1.0) Potrebne pro autentizaci pri editaci
 catalog.oai.authorizationUrl=http://arXiv.org/oai2/token
-#(4.1.0) Potrebne pro autentizaci pri editaci zaznamu v katalogu, jinak nechat prazdne
+# (4.1.0) Potrebne pro autentizaci pri editaci zaznamu v katalogu, jinak nechat prazdne
 catalog.oai.username=OaiUser
-#(4.1.0) Potrebne pro autentizaci pri editaci zaznamu v katalogu, jinak nechat prazdne
+# (4.1.0) Potrebne pro autentizaci pri editaci zaznamu v katalogu, jinak nechat prazdne
 catalog.oai.password=OaiUserPassword
-#(4.1.0) Potrebne pro editaci zaznamu v katalogu, jinak nechat prazdne
+# (4.1.0) Potrebne pro editaci zaznamu v katalogu, jinak nechat prazdne
 catalog.oai.updateRecordUrl=http://arXiv.org/oai2/updateBulk
 # (4.1.0) Potrebne pouze pro editaci zaznamu v katalogu, pole kam se pise uuid a info o zdigitalizovani
 catalog.oai.recordField=856
