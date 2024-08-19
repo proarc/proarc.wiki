@@ -213,7 +213,7 @@ catalog.oai.identifierPrefix=oai:arXiv.org:
 catalog.oai.fields=id
 # (2.1) název pole zobrazený uživateli
 catalog.oai.field.id.title=Identifikátor
-# (4.2.0) Typ katalogu, ktery aktualizuje zaznamy (mozne hodnoty VERBIS, ALEPH_XML)
+# (4.2.1) Typ katalogu, ktery aktualizuje zaznamy (mozne hodnoty VERBIS, ALEPH_XML)
 catalog.oai.updateType=type
 # (4.1.0) Potrebne pro autentizaci pri editaci
 catalog.oai.authorizationUrl=http://arXiv.org/oai2/token
