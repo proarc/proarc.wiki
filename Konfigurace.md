@@ -301,15 +301,15 @@ Pro upravu v katalogu Aleph je zatím podporována změna pomocí XML souboru. D
 
 ``` properties
 # (4.2.1) Typ katalogu, ktery aktualizuje zaznamy (mozne hodnoty VERBIS, ALEPH_XML)
-# catalog.aleph_nkp.updateType=ALEPH_XML
+catalog.aleph_nkp.updateType=ALEPH_XML
 # (4.2.1) Cesta do složky Alephu, odkud si Crowler Alephu sám stahuje csv souboru
-# catalog.aleph_nkp.catalogDirectory=/data/aleph/
+catalog.aleph_nkp.catalogDirectory=/data/aleph/
 # (4.2.1) Odkaz, kde je zverejneno (aplikace doplni nakonec pid objektu)
-# catalog.aleph_nkp.catalogUrlLink=http://digitalniknihovna.cz/nkp/view/
+catalog.aleph_nkp.catalogUrlLink=http://digitalniknihovna.cz/nkp/view/
 # (4.2.1) Delka báze Alephu, ktere je na zacatku pole 001
-# catalog.aleph_nkp.baseLenght=5
+catalog.aleph_nkp.baseLenght=5
 # (4.2.1) Delka sysna Alephu, ktere je na konci pole 001
-# catalog.aleph_nkp.sysnoLenght=9
+catalog.aleph_nkp.sysnoLenght=9
 ```
 
 Tento druh exportu je podporován u katalogů Aleph, komunikující pomocí X serveru nebo pomocí Z39.50.
