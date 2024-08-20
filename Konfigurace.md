@@ -9,6 +9,9 @@
   * [Aleph - Z39.50](#aleph---z3950)
   * [OAI](#oai)
   * [Alma](#alma)
+* [Upload informací o zdigitalizování do katalogů](#update-záznamů-v-katalogu)
+  * [Verbis katalog](#verbis-katalog)
+  * [Aleph XML katalog](#aleph-xml-katalog)
 * [Import](#import)
   * [Import skenů](#import-sken%C5%AF)
     * [JPEG](#kopie-jpeg)
@@ -293,7 +296,7 @@ catalog.oai.recordSubfieldDigitalizated=d
 
 Vzhledem k tomu, že Verbis katalog komunikuje pomocí OAI, je ukázka i součístí OAI konfigurace katalogu.
 
-### Aleph katalog ###
+### Aleph XML katalog ###
 Pro upravu v katalogu Aleph je zatím podporována změna pomocí XML souboru. Do konfigu je nutné doplnit:
 
 ``` properties
