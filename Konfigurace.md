@@ -148,6 +148,16 @@ Pozn: Pro Xserver NKP platí, že je potřeba mít povolený přístup na stran�
 catalog.aleph_nkp.url=http://aleph.nkp.cz/X?base=nkc
 catalog.aleph_nkp.name=Aleph NKP
 catalog.aleph_nkp.type=AlephXServer
+# (4.2.1) Typ katalogu, ktery aktualizuje zaznamy (mozne hodnoty VERBIS, ALEPH_XML)
+# catalog.aleph_nkp.updateType=ALEPH_XML
+# (4.2.1) Cesta do Alephu, odkud si Crowler Alephu sam stahuje data
+# catalog.aleph_nkp.catalogDirectory=/data/aleph/
+# (4.2.1) Odkaz, kde je zverejneno (aplikace doplni nakonec pid objektu)
+# catalog.aleph_nkp.catalogUrlLink=http://digitalniknihovna.cz/nkp/view/
+# (4.2.1) Delka báze Alephu, ktere je na zacatku pole 001
+# catalog.aleph_nkp.baseLenght=5
+# (4.2.1) Delka sysna Alephu, ktere je na konci pole 001
+# catalog.aleph_nkp.sysnoLenght=9
 ```
 Volitelné rozšíření katalogu s vlastním definováním polí:
 
@@ -253,6 +263,56 @@ catalog.alma_uk.fields=mms_id
 # (3.7.2) title - název pole zobrazený uživateli
 catalog.alma_uk.field.mms_id.title=ID
 ```
+
+## Update záznamů v katalogu ##
+Od verze 4.1.0 je podporována změna v katalogu od společnosti Verbis, od verze 4.2.1 je podporována změna v Alephu pomocí XML souboru.
+
+### Verbis katalog ###
+Pro upravu v katalogu Vebris je nutné doplnit do konfigurace katalogu následující:
+
+``` properties
+# (4.2.1) Typ katalogu, ktery aktualizuje zaznamy (mozne hodnoty VERBIS, ALEPH_XML)
+catalog.oai.updateType=VERBIS
+# (4.1.0) url, ze ktere se ziska token pro autentizaci
+catalog.oai.authorizationUrl=https://{katalog}/oauth/token
+# (4.1.0) jméno uživatele, který se oprávněn měnit data
+catalog.oai.username=FIXME
+# (4.1.0) heslo uživatele, který se oprávněn měnit data
+catalog.oai.password=FIXME
+# (4.1.0) url, které přijímá změnu metadat
+catalog.oai.updateRecordUrl=https://{katalog}/api/records/fields/bulkedit/complex
+# (4.1.0) pole, který se bude měnit, zapisuje se uuid a info o zdigitalizovaném dokumentu
+catalog.oai.recordField=856
+# (4.1.0) podpole kam se pise identifikator aplikace
+catalog.oai.recordSubfieldAppIdentifier=x
+# (4.1.0) podpole kam se pise identifikator objektu
+catalog.oai.recordSubfieldObjectIdentifier=y
+# (4.1.0) podpole kam se pise info o zdigitalizovani
+catalog.oai.recordSubfieldDigitalizated=d
+```
+
+Vzhledem k tomu, že Verbis katalog komunikuje pomocí OAI, je ukázka i součístí OAI konfigurace katalogu.
+
+### Aleph katalog ###
+Pro upravu v katalogu Aleph je zatím podporována změna pomocí XML souboru. Do konfigu je nutné doplnit:
+
+``` properties
+# (4.2.1) Typ katalogu, ktery aktualizuje zaznamy (mozne hodnoty VERBIS, ALEPH_XML)
+# catalog.aleph_nkp.updateType=ALEPH_XML
+# (4.2.1) Cesta do složky Alephu, odkud si Crowler Alephu sám stahuje csv souboru
+# catalog.aleph_nkp.catalogDirectory=/data/aleph/
+# (4.2.1) Odkaz, kde je zverejneno (aplikace doplni nakonec pid objektu)
+# catalog.aleph_nkp.catalogUrlLink=http://digitalniknihovna.cz/nkp/view/
+# (4.2.1) Delka báze Alephu, ktere je na zacatku pole 001
+# catalog.aleph_nkp.baseLenght=5
+# (4.2.1) Delka sysna Alephu, ktere je na konci pole 001
+# catalog.aleph_nkp.sysnoLenght=9
+```
+
+Tento druh exportu je podporován u katalogů Aleph, komunikující pomocí X serveru nebo pomocí Z39.50.
+
+
+
 # Import #
 K nastavení importů je nutné nastavit import skenů a importní profily. Kromě toho, je možné nastavit několik dalších věcí.
 
