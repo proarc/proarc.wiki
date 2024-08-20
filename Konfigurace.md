@@ -1049,6 +1049,11 @@ krameriusInstance.kramerius5.krameriusTargetConvertedFolder=/opt/app-root/src/.k
 # Parametr, zda se má po úspěšném importu vyexportovaný soubor smazat (hodnotu true, false)
 krameriusInstance.kramerius5.deleteAfterImport=true
 krameriusInstance.kramerius7.deleteAfterImport=false
+
+# (4.2.1) id katalogu, kam se ma provest upload informaci o zdigitalizovani. Pokud neni vyplněné, nikam se informace neposílají
+# Pokud se po úspěšném automatickém exportu do Krameria má zapsat změna do zdrojového katalogu, je nutné nastavit, jaký do jakého katalogu se změna propisuje. Do property je nutné zapsat id katalogu. Zároveň je v konfiguraci katalogu nutné definovat, jak má probíhat upload dat do katalogu. V současné době verze 4.2.1 je podporována změna do katalogu Verbis (pomocí volání API Verbisu) a do katalogu Aleph (pomocí vytvoření XML souboru).
+krameriusInstance.kramerius5.uploadToCatalog=oai
+krameriusInstance.kramerius7.uploadToCatalog=aleph_nkp
 ```
 
 ## Metadata ##
