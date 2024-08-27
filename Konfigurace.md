@@ -512,6 +512,19 @@ processor.conv_jp2.type=kdu_expand
 processor.conv_jp2.exec=kdu_expand
 ```
 
+## Import pdf ##
+Soubory pdf se do aplikace nahrávají přímo z prohlížeče s odkazem na lokální uložiště pracovní stanice. Po importu skenu je možné vygenerovat k pdf souboru jeho pdfA soubor. Pro takovou konverzi je nutné mít nainstalovaný a spustitelný nástroj [Pdf2Archive](https://github.com/matteosecli/pdf2archive). V souboru pdf2archive je nutné přepsat hodnoty na `-dPDFA=2`a upravit cestu k validačnímu nástoroji veraPDF (pdf2Archive používá jen relativní cestu, ProArc při volání pdf2archive používá absolutní cestu). Dále je nutné doplnit do konfigurac následující konfiguraci.
+
+```propertis
+# (4.2.1) ID procesu, ktery generuje z pdf soubor pdfa
+#generate.pdfA.processor=generatePdfA
+# (4.2.1) Umístění spustitelného souboru, který má konverzi na starost
+processor.generatePdfA.exec=/opt/pdf2archive/pdf2archive
+# (4.2.1) Parametry procesu (aplikace doplní na posledni 2 mista vstupni a vystupni soubor konverze)
+#processor.generatePdfA.arg=--validate
+```
+
+
 ## Importní profily ##
 
 Importní profily od verze 2.1 umožňují spustit dávkový import se samostatnou konfigurací. Profily se aktivují přidáním  identifikátoru do `import.profiles`
