@@ -20,6 +20,7 @@
       * [JPEG malé soubory](#jpg-small)
       * [JPEG velké soubory](#jpg-large)
       * [JPEG2000](#jp2000)
+  * [Import pdf](#import-pdf)
   * [Importní profily](#importn%C3%AD-profily)
     * [Staré tisky](#staré-tisky)
     * [NDK import](#ndk-import)
