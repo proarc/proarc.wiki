@@ -93,9 +93,11 @@ solrLogHost=http://localhost:8983/solr/loggingCore
 ## Nový klient ##
 
 Abychom dokázali uživatele v pořádku odhlásit, pokud je neaktivní, je v proarcu od verze 4.2.2. nová properta, která definuje maximální dobu session.
-`# (4.2.2) tomcat session timeout in seconds`
-`# default value 60 seconds * 15 minute`
-`#proarc.sessionTimeout=900`
+```properties
+# (4.2.2) tomcat session timeout in seconds
+# default value 60 seconds * 15 minute
+#proarc.sessionTimeout=900
+```
 
 Pro přepnutí ze starého do nového klienta je nutné definovat adresu, na které běží nový klient.
 ```properties
