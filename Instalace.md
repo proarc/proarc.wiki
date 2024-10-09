@@ -77,15 +77,15 @@ Po instalaci je nutné:
 
 ## SOLR ##
 
-Nejdříve je nutné stáhnout SOLR (vyvíjeno proti verzi 8.11) jako stamostatný [server](http://www.apache.org/dyn/closer.lua/lucene/solr/6.3.0). (Možnost mít SOLR jako vedlejší webovou aplikaci v rámci jednoho tomcatu už není podporována. Viz: https://wiki.apache.org/solr/WhyNoWar
+Nejdříve je nutné stáhnout SOLR (vyvíjeno proti verzi 8.11, podporovany je ale i solr 9.7) jako stamostatný [server](https://solr.apache.org/downloads.html). (Možnost mít SOLR jako vedlejší webovou aplikaci v rámci jednoho tomcatu už není podporována. Viz: https://wiki.apache.org/solr/WhyNoWar
 
 Nainstalujte server dle [návodu](https://cwiki.apache.org/confluence/display/solr/Installing+Solr)
 
-Stáhněte si konfigurační soubory a slovníky buď z instalačního balíčku nebo přímo z git [repozitáře](https://github.com/proarc/proarc/tree/development/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema).
-Stáhnuté soubory umístěte do adresáře <solr_home>/server/solr/searchCore a <solr_home>/server/solr/loggingCore
+Stáhněte si konfigurační soubory a slovníky buď z instalačního balíčku nebo přímo z git [repozitáře](https://github.com/proarc/proarc/tree/master/installation).
+Stáhnuté soubory umístěte do adresáře <solr_home>/server/solr.
 
 Otevřte administrační prostředí http://localhost:8983/.
-V administračním prostředí vytvořte nové jádro searchCore a loggingCore.
+V záložce core-admin vyberte odpovídající jádro a zmáčkněte tlačítko reload.
 
 Do adresáře $PROARC_HOME nakopírujte konfigurační [soubor SOLRu](https://github.com/proarc/proarc/blob/development/proarc-common/src/main/resources/cz/cas/lib/proarc/common/config/akubra.properties) a nastavte proměnné dle [konfigurace](https://github.com/proarc/proarc/wiki/Konfigurace#Akubra-a-Solr);
 
