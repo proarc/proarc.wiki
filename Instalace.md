@@ -194,14 +194,15 @@ V případě vypnutí/spadnutí serveru/aplikace během indexování je možné 
 
 
 # Upgrade Schematu SOLRu #
-Při určitých releasech (vždy označeno v Releasu) je potřeba udělat update SOLR schematu. Seznam všech verzí [zde.](https://github.com/proarc/proarc/tree/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema)
+Při určitých releasech (vždy označeno v Releasu) je potřeba udělat update SOLR schematu. Seznam všech verzí [zde.](https://github.com/proarc/proarc/tree/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema) a aktuální balíčky dostupné [zde](https://github.com/proarc/proarc/tree/master/installation).
 
 V takovém případě je postup následující:
-1. Zastavit SOLR
-2. Nahradit obsah starého schéma novým
-3. Spustit Solr
-4. Poté spustit aplikaci ProArc s novým warkem
-5. V aplikaci ProArc spustit funkci `Indexaci objektů do SOLRu`
+1. Stáhněte si konfigurační soubory a slovníky buď z instalačního balíčku nebo přímo z git [repozitáře](https://github.com/proarc/proarc/tree/master/installation).
+2. Stáhnuté soubory umístěte do adresáře <solr_home>/server/solr.
+3. Otevřte administrační prostředí http://localhost:8983/.
+4. V záložce core-admin vyberte odpovídající jádro a zmáčkněte tlačítko reload.
+5. Poté spusťte aplikaci ProArc s novým warkem
+6. V aplikaci ProArc spustit funkci `Indexaci objektů do SOLRu`
 
 Může se updatovet schema
 * Object Search [(odkaz na aktuální verzi schematu posledního vydaného releasu)](https://github.com/proarc/proarc/tree/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/object_schema_v3.xml): nahraďte obsah souboru <solr_home>/server/solr/searchCore/conf/managed-schema
