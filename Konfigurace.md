@@ -992,6 +992,9 @@ krameriusInstance.kramerius7.type=test
 krameriusInstance.kramerius5.url=urladdress
 krameriusInstance.kramerius7.url=urladdress
 
+# URL adresa na keycloak, pokud je jiná než na které běží Kramerius API (musí být přístupná ze serveru ProArcu)
+krameriusInstance.kramerius7.urlKeycloak=urlAdressKeycloak
+
 # URL adresa pro přihlášení
 # Pouze pro verzi 7 - není třeba měnit
 krameriusInstance.kramerius7.urlLogin=/auth/realms/kramerius/protocol/openid-connect/token
