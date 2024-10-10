@@ -1058,11 +1058,11 @@ krameriusInstance.kramerius7.exportFoxmlFolder=/Temp/ProArc/autoImport/kramerius
 krameriusInstance.kramerius5.exportNdkFolder=/Temp/ProArc/autoImport/kramerius-test/convert/
 krameriusInstance.kramerius7.exportNdkFolder=/Temp/ProArc/autoImport/kramerius-test/convert/
 
-# Cesta, na serveru Krameria, kde je importní složka (viz importni dialog z krameria, bere se od rooImport slozky)
+# Cesta, na serveru Krameria, kde je importní složka (viz importni dialog z krameria, bere se od rootImport slozky)
 krameriusInstance.kramerius5.krameriusImportFoxmlFolder=/opt/app-root/src/.kramerius4/import/
 krameriusInstance.kramerius7.krameriusImportFoxmlFolder=/
 
-# Cesta, na serveru Krameria, kde je konvertní složka (viz importni dialog z krameria, bere se od rooImport slozky)
+# Cesta, na serveru Krameria, kde je konvertní složka (viz importni dialog z krameria, bere se od rootConvert slozky)
 # Od verze 4.1.0
 krameriusInstance.kramerius5.krameriusConvertNdkFolder=/opt/app-root/src/.kramerius4/convert/
 krameriusInstance.kramerius7.krameriusConvertNdkFolder=/
