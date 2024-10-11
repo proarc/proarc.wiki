@@ -128,6 +128,12 @@ Seznam ID deklarovaných katalogů oddělených čárkou.
 catalogs=aleph_nkp,rdcz,z3950,oai
 ```
 
+Seznam ID deklarovaných katalogů oddělených čárkou, ve kterým smí uživatelé upravovat záznamy
+```properties
+## Bibliographic metadata catalogs, that allow update record
+validationCatalogs=aleph_nkp
+```
+
 Pro stahování metadat z katalogu lze použít vlastní šablonu. Slouží pro transformaci MARC21 do MODSu.
 ```properties
 ## (3.8) Cesta k souboru marc21slim2mods.custom.xsl pro custom transformacni sablonu z MARC21 do MODS
