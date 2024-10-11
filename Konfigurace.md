@@ -159,20 +159,6 @@ Pozn: Pro Xserver NKP platí, že je potřeba mít povolený přístup na stran�
 catalog.aleph_nkp.url=http://aleph.nkp.cz/X?base=nkc
 catalog.aleph_nkp.name=Aleph NKP
 catalog.aleph_nkp.type=AlephXServer
-# (4.2.1) Typ katalogu, ktery aktualizuje zaznamy (mozne hodnoty VERBIS, ALEPH_XML)
-# catalog.aleph_nkp.updateType=ALEPH_XML
-# (4.2.1) Cesta do Alephu, odkud si Crowler Alephu sam stahuje data
-# catalog.aleph_nkp.catalogDirectory=/data/aleph/
-# (4.2.1) Odkaz, kde je zverejneno (aplikace doplni nakonec pid objektu)
-# catalog.aleph_nkp.catalogUrlLink=http://digitalniknihovna.cz/nkp/view/
-# (4.2.1) Delka báze Alephu, ktere je na zacatku pole 001, defaultni hodnota je 0
-# catalog.aleph_nkp.baseLenght=5
-# (4.2.1) Delka sysna Alephu, ktere je na konci pole 001, defaultni hodnota je 0, pokud se nema kontrolovat delka sysna pouzit hodnotu -1
-# catalog.aleph_nkp.sysnoLenght=9
-# (4.2.4) Kontrola před upravenim zaznamu (vytvořením souboru), že sysno existuje v katalogu a zda již u sebe má hodnotu o zdigitalizování, defaultni hodnota false
-# catalog.aleph_nkp.checkSysnoBeforeUpdate=true
-# (4.2.4) Proti jakemu poli me ma hledat sysno, jedna z hodnot v elementu catalog.aleph_nkp.fields
-# catalog.aleph_nkp.defaultSearchField=sys
 ```
 Volitelné rozšíření katalogu s vlastním definováním polí:
 
@@ -313,15 +299,19 @@ Pro upravu v katalogu Aleph je zatím podporována změna pomocí XML souboru. D
 
 ``` properties
 # (4.2.1) Typ katalogu, ktery aktualizuje zaznamy (mozne hodnoty VERBIS, ALEPH_XML)
-catalog.aleph_nkp.updateType=ALEPH_XML
-# (4.2.1) Cesta do složky Alephu, odkud si Crowler Alephu sám stahuje csv souboru
-catalog.aleph_nkp.catalogDirectory=/data/aleph/
+# catalog.aleph_nkp.updateType=ALEPH_XML
+# (4.2.1) Cesta do Alephu, odkud si Crowler Alephu sam stahuje data
+# catalog.aleph_nkp.catalogDirectory=/data/aleph/
 # (4.2.1) Odkaz, kde je zverejneno (aplikace doplni nakonec pid objektu)
-catalog.aleph_nkp.catalogUrlLink=http://digitalniknihovna.cz/nkp/view/
-# (4.2.1) Delka báze Alephu, ktere je na zacatku pole 001
-catalog.aleph_nkp.baseLenght=5
-# (4.2.1) Delka sysna Alephu, ktere je na konci pole 001
-catalog.aleph_nkp.sysnoLenght=9
+# catalog.aleph_nkp.catalogUrlLink=http://digitalniknihovna.cz/nkp/view/
+# (4.2.1) Delka báze Alephu, ktere je na zacatku pole 001, defaultni hodnota je 0
+# catalog.aleph_nkp.baseLenght=5
+# (4.2.1) Delka sysna Alephu, ktere je na konci pole 001, defaultni hodnota je 0, pokud se nema kontrolovat delka sysna pouzit hodnotu -1
+# catalog.aleph_nkp.sysnoLenght=9
+# (4.2.4) Kontrola před upravenim zaznamu (vytvořením souboru), že sysno existuje v katalogu a zda již u sebe má hodnotu o zdigitalizování, defaultni hodnota false
+# catalog.aleph_nkp.checkSysnoBeforeUpdate=true
+# (4.2.4) Proti jakemu poli me ma hledat sysno, jedna z hodnot v elementu catalog.aleph_nkp.fields
+# catalog.aleph_nkp.defaultSearchField=sys
 ```
 
 Tento druh exportu je podporován u katalogů Aleph, komunikující pomocí X serveru nebo pomocí Z39.50.
