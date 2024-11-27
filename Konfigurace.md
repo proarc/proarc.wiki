@@ -1080,6 +1080,11 @@ krameriusInstance.kramerius7.deleteAfterImport=false
 # Pokud se po úspěšném automatickém exportu do Krameria má zapsat změna do zdrojového katalogu, je nutné nastavit, jaký do jakého katalogu se změna propisuje. Do property je nutné zapsat id katalogu. Zároveň je v konfiguraci katalogu nutné definovat, jak má probíhat upload dat do katalogu. V současné době verze 4.2.1 je podporována změna do katalogu Verbis (pomocí volání API Verbisu) a do katalogu Aleph (pomocí vytvoření XML souboru).
 krameriusInstance.kramerius5.uploadToCatalog=oai
 krameriusInstance.kramerius7.uploadToCatalog=aleph_nkp
+
+# (4.2.4) kramerius import pathType: Typ cesty, možné hodnoty absolute nebo relative.
+# Defaultni hodnota relative.
+# Pouze pro verzi 7
+krameriusInstance.kramerius7.pathType=absolute
 ```
 
 ## Metadata ##
