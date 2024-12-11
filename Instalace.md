@@ -205,7 +205,7 @@ V takovém případě je postup následující:
 6. V aplikaci ProArc spustit funkci `Indexaci objektů do SOLRu`
 
 Může se updatovet schema
-* Object Search [(odkaz na aktuální verzi schematu posledního vydaného releasu)](https://github.com/proarc/proarc/tree/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/object_schema_v3.xml): nahraďte obsah souboru <solr_home>/server/solr/searchCore/conf/managed-schema
-* Logging Search [(odkaz na aktuální verzi schematu posledního vydaného releasu)](https://github.com/proarc/proarc/tree/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/log_schema_v1.xml): nahraďte obsah souboru <solr_home>/server/solr/loggingCore/conf/managed-schema
+* Object Search [(odkaz na aktuální verzi schematu posledního vydaného releasu)](https://github.com/proarc/proarc/tree/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/object_schema.xml): nahraďte obsah souboru <solr_home>/server/solr/searchCore/conf/managed-schema
+* Logging Search [(odkaz na aktuální verzi schematu posledního vydaného releasu)](https://github.com/proarc/proarc/tree/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema/log_schema.xml): nahraďte obsah souboru <solr_home>/server/solr/loggingCore/conf/managed-schema
 
 Vývojové issues mohou mít novější schema, než na které jsou odkazy, ale v takových issues je napsaáno, jaká verze, se má používat.
