@@ -874,6 +874,15 @@ K archivnímu balíčku ježné připnout půůvodní (source) skeny, které nej
 # (4.1.0) Povoleni rozsireneho archivniho balicku o nezpracovane soubory
 # Mozne hodnoty true nebo false. Pokud zakomentovano je brana hodnota false
 export.archive.extended=false
+
+# (4.1.0) Nazev slozky vytvarene v archivnim baliku
+export.archive.archivalCopy.folderName=Original_Tif
+
+# (4.1.0) Nazev soubouru, do ktereho se vyplni zprava od uzivatele v pripade, ze skeny nejsou k dipozici
+export.archive.noTif.fileName=No_Tif_available.txt
+
+# (4.1.0) Nazev soubouru, do ktereho se vyplni zprava od uzivatele v pripade, v pripade dalsi textove informace
+export.archive.addInfo.fileName=Addition_Info.txt
 ```
 Issue, které se k tomuto vztahuje a je v něm popsáno vše je zde: https://github.com/proarc/proarc/issues/1175
 
