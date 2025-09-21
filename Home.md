@@ -56,7 +56,7 @@ Financování vývoje je průběžně hrazeno zejména díky podpoře z dotačn�
 
 **E-mailová skupina pro uživatele** sloužící k zasílání přehledu novinek: https://groups.google.com/g/proarc-users/about 
 
-Členy vývojového týmu jsou zástupci Knihovny AV ČR, Moravské zemské knihovny v Brně, Studijní a vědecké knihovny v Hradci Králové a městské knihovně v Praze
+Členy vývojového týmu jsou zástupci Knihovny AV ČR, Moravské zemské knihovny v Brně, Studijní a vědecké knihovny v Hradci Králové a Městské knihovny v Praze
 
 **Hlavní kontakt**: info@proarc.cz
 
