@@ -43,7 +43,7 @@ Systém v současnosti podporuje popis a zpracování:
   * Fedora Commons repository >> Akubra
   * Java
   * PostgreSQL
-  * Kakadu - použití pro vytvoření JPG2000. Pro získání instalace určené pro využití v ProArcu pro nekomerční účely je možné kontaktovat Národní knihovnu ČR (Ing. Petr Kukač, petr.kukac@nkp.cz)
+  * Kakadu - použití pro vytvoření JPG2000. Pro získání instalace určené pro využití v ProArcu pro nekomerční účely je možné kontaktovat Národní knihovnu ČR (Bc. Petra Burdová, petra.burdova@nkp.cz)
 
 **Systémy, které navazují nebo poskytují dostupnou funkcionalitu**
   * Systém Kramerius https://github.com/ceskaexpedice/kramerius
@@ -62,6 +62,6 @@ Financování vývoje je průběžně hrazeno zejména díky podpoře z dotačn�
 
 Vývoj projektu koordinuje Knihovna Akademie věd spolu s Národní knihovnou ČR a Moravskou zemskou knihovnou v Brně. 
 - Ing. Martin Lhoták, Knihovna AV ČR, lhotak@knav.cz, hlavní koordinátor,
-- Národní knihovna ČR,
+- Bc. Petra Burdová, Národní knihovna ČR, petra.burdova@nkp.cz,
 - Ing. Petr Žabička, Moravská zemská knihovna v Brně, petr.zabicka@mzk.cz.
 
