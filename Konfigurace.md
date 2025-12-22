@@ -692,7 +692,7 @@ profile.generate.label=Generovat OCR a Alto
 profile.generate.description=Profil pouze vygeneruje soubory ALTO a OCR
 ```
 
-Samozřejmě je k tomuto potřeba mít nakonfigurované PERO OCR viz tento bod.
+Samozřejmě je k tomuto potřeba mít nakonfigurované PERO OCR viz tento [bod](https://github.com/proarc/proarc/wiki/Konfigurace#pero).
 
 ### Doplnění/Nahrazování datastreamů ###
 
