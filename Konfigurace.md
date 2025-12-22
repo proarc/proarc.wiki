@@ -680,6 +680,19 @@ import.foxml.folder.path=/data/imageserver/
 
 Nakonec je nutné nakonfigurovat [Konverze vstupních obrazových dat bez originálu TIFF](#konverze-vstupn%C3%ADch-obrazov%C3%BDch-dat-bez-origin%C3%A1lu-tiff) pro převod z jpg (jpeg) na tiff.
 
+### Generování ALTO a OCR souborů ###
+Od verze 4.3.1 je k dispozici importní profil, který jen vygeneruje v importní složce ALTO a OCR soubory. Pro zaktivnění je potřeba mezi importní profily přidat hodnotu `profile.generate`.
+
+Nastavení toho profilu je možné měnit, ale není potřeba. Již v defaultním konfigu jsou všechny parametry připraveny.
+
+```properties
+# profile.generate is an ID of the default import profile to generate OCR and ALTO
+# that is based on proarc.cfg
+profile.generate.label=Generovat OCR a Alto
+profile.generate.description=Profil pouze vygeneruje soubory ALTO a OCR
+```
+
+Samozřejmě je k tomuto potřeba mít nakonfigurované PERO OCR viz tento bod.
 
 ### Doplnění/Nahrazování datastreamů ###
 
