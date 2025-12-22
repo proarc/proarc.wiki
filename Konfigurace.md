@@ -832,6 +832,14 @@ processor.peroCmd.timeout=1800000
 processor.peroCmd.key=*****
 ```
 
+Od verze 4.3.1 ProArc dovoluje přegenerovat ALTO a OCR pro již existující strany v Uložišti. Je k tomu potřeba do souboru proarc.cfg při dat následující blok konfigurace. Již se neuvyužívá script, jako ve starších verzích.
+
+```properties
+# (4.3.1) Generator OCR
+import.ocr_generator.processor=peroCmd
+processor.peroCmd.key=*****
+```
+
 
 ## URN:NBN ##
 
