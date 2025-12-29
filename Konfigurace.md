@@ -88,6 +88,14 @@ Od verze 4.1.3 je nutné nakonfigurovat adresu, kde běží logovací solr + jeh
 solrLogHost=http://localhost:8983/solr/loggingCore
 ```
 
+## Odložené procesy ##
+
+Od verze 4.3.2 je možné odkládat procesy na běh mimo pracovní dobu. Defaultní konfigurace udává okno 18:00 - 6:00 následujícího dne. Pokud někdo vyžaduje změnu, je potřeba změnit tyto konfigurační klíře.
+```properties
+# (4.3.2) naplanovani procesu na beh mimo pracovni dobu.
+batch.scheduler.startTime=18:00
+batch.scheduler.endTime=06:00
+```
 
 
 ## Nový klient ##
