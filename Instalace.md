@@ -15,14 +15,13 @@
 
 # Instalace #
 
-Instalační balík je k dispozici [zde](https://drive.google.com/folderview?id=0B_yPKwM70Ky1WHMtVHdBXzczcTQ&usp=sharing).
+Instalační balík je k dispozici [zde](https://github.com/proarc/proarc/releases).
 
 Před instalací aplikace je nutné instalovat následující komponenty:
 
-  * [Java](http://www.java.com) Oracle JDK **1.8** nejnovější verzi
-  * Databáze [PostgreSQL](#postgresql) **9** nebo novější
-  * Úložiště [Fedora Commons](#fedora-commons) **3.8.1**
-  * Aplikační server [Apache Tomcat](#tomcat) (volitelné)
+  * [Java](http://www.java.com) Oracle JDK **21** nejnovější verzi
+  * Databáze [PostgreSQL](#postgresql) **13** nebo novější
+  * Aplikační server [Apache Tomcat](#tomcat) **10.1** nejnovější verzi
 
 a vytvořit systémového uživatele pod kterým poběží aplikační server.
 
@@ -32,50 +31,11 @@ Do připraveného aplikačního serveru se nainstaluje [ProArc](#proarc).
 
 Postup instalace viz. https://www.postgresql.org.
 
-  1. Vytvořit uživatele **`fedoraAdmin`** s přístupem k databázi **`fedora3`**
-  2. a uživatele **`proarcAdmin`** s přístupem k databázi **`proarc`**.
-
-## Fedora Commons ##
-
-Postup instalace viz. https://wiki.duraspace.org/display/FEDORA38/Installation+and+Configuration.
-
-Parametry instalace:
-
-  * typ instalace custom
-  * bez SSL
-  * bez FESL
-  * uživatel `fedoraAdmin`
-  * databáze postgres (fedora3)
-  * standardní resource index Mulgara
-
-Po instalaci je nutné:
-
-1. změnit nebo zrušit pravidlo `$FEDORA_HOME/data/fedora-xacml-policies/repository-policies/default/deny-unallowed-file-resolution.xml` tak, aby Fedora umožnila import FOXML souborů z uživatelského prostoru ProArcu. Deaktivaci lze provést buď editací XACML pravidel v souboru nebo jeho prostým odstraněním. Editace XACML pravidel je popsána v dokumentaci úložiště Fedora Commons.
-2. přidat `org.apache.cxf.jaxrs.impl.WebApplicationExceptionMapper/addMessageToResponse=true` do `<jaxrs:providers>` v souboru `$FEDORA_HOME/server/config/spring/web/jaxrs/objects-jaxrs.xml`
-
-    ```xml
-    <jaxrs:providers>
-      ...
-      <!-- Add the following bean to fix error messages! -->
-      <bean class="org.apache.cxf.jaxrs.impl.WebApplicationExceptionMapper">
-        <property name="addMessageToResponse" value="true" />
-      </bean>
-      ...
-    </jaxrs:providers>
-    ```
-
-3. zkontrolovat, jestli `$FEDORA_HOME/server/config/mime-to-extensions.xml` obsahuje MIME registraci Vámi používaných souborů. Registrace ovlivňuje pouze přidání správné koncovky názvu souboru, v případě stažení a uložení obsahu prohlížečem. Nutno doplnit např. `image/jp2` pro JPEG2000:
-
-    ```xml
-    <mime-mapping>
-      <mime-type>image/jp2</mime-type>
-      <extension>jp2</extension>
-    </mime-mapping>
-    ```
+  1. a uživatele **`proarcAdmin`** s přístupem k databázi **`proarc`**.
 
 ## SOLR ##
 
-Nejdříve je nutné stáhnout SOLR (vyvíjeno proti verzi 8.11, podporovany je ale i solr 9.7) jako stamostatný [server](https://solr.apache.org/downloads.html). (Možnost mít SOLR jako vedlejší webovou aplikaci v rámci jednoho tomcatu už není podporována. Viz: https://wiki.apache.org/solr/WhyNoWar
+Nejdříve je nutné stáhnout SOLR (vyvíjeno proti verzi 8.11, provozováno je i na solr 9.6, 9.7) jako stamostatný [server](https://solr.apache.org/downloads.html).
 
 Nainstalujte server dle [návodu](https://cwiki.apache.org/confluence/display/solr/Installing+Solr)
 
@@ -91,7 +51,7 @@ Průběh indexování je popsán v bodě [Upgrade na AKUBRU](#upgrade-na-AKUBRU-
 
 ## Tomcat ##
 
-Tomcat verze **7** je součástí instalačního balíku Fedora 3.8. Použít lze ale i samostatnou instalaci. Z bezpečnostních důvodů by uživatelé neměli přistupovat přímo na aplikační server a komunikace by měla probíhat s využitím HTTPS. Záleží na konkrétní instalaci.
+Zprovoznit Tomcat 10.1 nejnovější verze. Z bezpečnostních důvodů by uživatelé neměli přistupovat přímo na aplikační server a komunikace by měla probíhat s využitím HTTPS. Záleží na konkrétní instalaci.
 
 ### Konfigurace Tomcat ###
 
@@ -115,18 +75,9 @@ Tomcat verze **7** je součástí instalačního balíku Fedora 3.8. Použít lz
     ```
 
 4. Do adresáře `$CATALINA_HOME/lib` zkopírovat JDBC ovladač podle verze instalované databáze.
+
 5. Přidat systémové proměnné:
 
-  a. Pro Instalaci s Fedorou
-```sh
-export JAVA_HOME=/usr/java/java-8
-export CATALINA_HOME=$HOME/tomcat
-export FEDORA_HOME=$HOME/fedora
-export JAVA_OPTS=" -Djava.awt.headless=true -XX:+HeapDumpOnOutOfMemoryError"
-export PATH=$PATH:$FEDORA_HOME/server/bin:$FEDORA_HOME/client/bin:$CATALINA_HOME/bin:$JAVA_HOME/bin
-```
-
-  b. Pro Instalaci s Akubrou
 ```sh
 export JAVA_HOME=/usr/java/java-8
 export CATALINA_HOME=$HOME/tomcat
@@ -146,50 +97,7 @@ export PATH=$PATH:$CATALINA_HOME/bin:$JAVA_HOME/bin
 4. `proarc.war` uložit do `$CATALINA_HOME/webapps`
 5. V `$PROARC_HOME/proarc.cfg` aktualizovat nastavení podle provedené instalace. Více [zde](Konfigurace).
 
-Login administrátora po instalaci je `proarc/proarcAdmin`. Heslo lze změnit v aplikaci `https://server/proarc` v sekci Uživatelé nebo ve formuláři po kliknutí na jméno uživatele na začátku stránky.
-
-# Upgrade z verze 3.1 a starší #
-
-1. Nainstalovat [Javu](http://www.java.com) verze **1.8**
-2. Nainstalovat úložiště [Fedora Commons](#fedora-commons) **3.8.1**
-    * [Zde](https://wiki.duraspace.org/display/FEDORA38/Upgrading+from+3.x) je doporučení jak přejít z verze 3.5 na verzi 3.8.1
-    * Dokončit konfiguraci podle [instrukcí](#fedora-commons)
-3. V případě samostatné instalace Tomcat
-    * verze **7** a novější: smazat obsah adresáře `$CATALINA_HOME/endorsed`, který se kopíroval z původního `proarc-version-release.zip/tomcat/endorsed/*`
-    * verze **6**: [instalovat](#tomcat) Tomcat **7** nebo novější
-4. Nový `proarc.war` uložit do `$CATALINA_HOME/webapps`. Pokud se původní war rozbalil do adresáře, tak smazat adresář.
-5. V `$PROARC_HOME/proarc.cfg` aktualizovat nastavení podle provedené instalace. Více [zde](Konfigurace).
-6. V případě upgrade z verze 1.* je možno po prvním úspěšném spuštění nové verze odstranit `<Realm className="org.apache.catalina.realm.JDBCRealm" .../>` v souboru `$CATALINA_HOME/conf/server.xml`. Nadále se nevyužívá.
-
-# Upgrade z verze 3.5.17 a starší #
-Vzhledem k tomu, že od verze `3.5.18` jsou v náhledu vyhledávání nové informace (stavy jednotlivých exportů, status objektu, organizace) je nutné provést update všech objektů, který doplní do objektů elementy, které v nižších verzích nejsou.
-
-1. Spustit aplikaci
-2. Přihlásit se do aplikace pod uživatelem `proarc`
-3. Ve [správě uživatelů](https://github.com/proarc/proarc/wiki/U%C5%BEivatel%C3%A9-spr%C3%A1va) přiřadit role (user, admin a superAdmin) a organizaci všem uživatelům.
-4. Pod uživatelem `proarc` vytvořit jakýkoli objekt (není potřeba u něj cokoli vyplňovat).
-5. Přepnout se do obrazovky `Hledat` (zde by nyní nemělo být nic k vyhledání kromě nově vytvořeného objektu).
-6. Najít nově vytvořený objekt, kliknout na liště na tlačítko `Administrace` a vybrat možnost `Update všech objektů`.
-   * Updatuje se rychlostí přibližně 100 000 objektů/hodinu. 
-7. Během updatu se postupně zobrazují již updatované objekty objekty.
-
-V případě vypnutí/spadnutí serveru/aplikace během updatu je možné po opětovném stratu serveru/aplikace pokračovat od bodu 1. 
-
-# Upgrade na AKUBRU a SOLR #
-ProArc podporuje od verze `3.9` uložiště AKUBRA a k indexování SOLR. Je to nastavené tak, že si uživatel při instalaci zvolí, jaké uložiště chce používat. Aplikace podporuje obě varianty. 
-
-Konfigurace:
-1. v souboru proarc.cfg je potřeba nakonfigurovat typ uložiště na AKUBRU. [Popis konfigurace](https://github.com/proarc/proarc/wiki/Konfigurace#Akubra-a-Solr)
-2. Instalovat SOLR a nakonfigurovat ho. [Popis instalace](https://github.com/proarc/proarc/wiki/Instalace#solr)
-
-V aplikaci:
-1. Spustit aplikaci
-2. Přihlásit se do aplikace pod uživatelem s právy `superadmin`.
-3. V části hledat objekt v menu `Administrace` -> Spustit funkci `Indexovat všechny objekty do SOLRu`.
-4. Během indexování se postupně objevují data v SOLRu.
-
-V případě vypnutí/spadnutí serveru/aplikace během indexování je možné po opětovném stratu serveru/aplikace pokračovat od bodu 1. 
-
+Login administrátora po instalaci je `proarc/proarcAdmin`. Heslo lze změnit v aplikaci v sekci Profil nebo ve formuláři po kliknutí na jméno uživatele na začátku stránky.
 
 # Upgrade Schematu SOLRu #
 Při určitých releasech (vždy označeno v Releasu) je potřeba udělat update SOLR schematu. Seznam všech verzí [zde.](https://github.com/proarc/proarc/tree/master/proarc-common/src/main/resources/cz/cas/lib/proarc/common/solr/schema) a aktuální balíčky dostupné [zde](https://github.com/proarc/proarc/tree/master/installation).
