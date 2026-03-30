@@ -1,6 +1,7 @@
 * [ProArc](.)
 * [Uživatelská dokumentace](https://github.com/proarc/proarc-client/wiki/U%C5%BEivatelsk%C3%A1-dokumentace)
-* [Instalace](Instalace-(původní))
+* [Instalace s JAVOU 21](Instalace)
+* [Instalace s JAVOU 8](Instalace-(původní))
 * [Konfigurace systému](Konfigurace)
 * [Zálohování ProArcu](Zálohování)
 
