@@ -29,7 +29,7 @@ Do připraveného aplikačního serveru se nainstaluje [ProArc](#proarc).
 
 ## PostgreSQL ##
 
-Postup instalace viz. https://neon.com/postgresql/postgresql-getting-started/install-postgresql-linux.
+Postup instalace na [stránkách postgresu](https://neon.com/postgresql/postgresql-getting-started/install-postgresql-linux).
 
   1. a uživatele **`proarcAdmin`** s přístupem k databázi **`proarc`**.
 
