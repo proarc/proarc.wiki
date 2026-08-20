@@ -40,6 +40,7 @@
 * [Workflow](#workflow)
   * [Material - cesty](#Material-cesty)
 * [Vyhledavání objektů](#Vyhledávání-objektů)
+* [Další properties z Java tříd](#dal%C5%A1%C3%AD-properties-z-java-t%C5%99%C3%ADd)
 
 # Konfigurace systému #
 
@@ -1087,6 +1088,11 @@ krameriusInstance.kramerius7.grantType=password
 # URL adresa pro stažení seznamu licencí dané instance
 krameriusInstance.kramerius7.urlLicense=/search/api/admin/v7.0/licenses
 
+# (5.1.0)
+# Pouze pro verzi 7
+# URL adresa pro stažení seznamu aktuálních sbírek dané instance
+krameriusInstance.kramerius7.urlCollections=/search/api/admin/v7.0/collections
+
 # Cesta pro FOXML export, do které namapována importní složka convert Krameria 
 krameriusInstance.kramerius5.exportFoxmlFolder=/Temp/ProArc/autoImport/kramerius-test/import/
 krameriusInstance.kramerius7.exportFoxmlFolder=/Temp/ProArc/autoImport/kramerius-test/import/
@@ -1165,4 +1171,203 @@ POkud uživatel (brigádník) má vidět pouze objekty které má popsat, je nut
 Objekt uvidí jak uživatel (role use), tak uživatelé s rolí admin a superAdmin. Roel se nastavují ve správě uživatelů.
 ```properties
 # search.filter.processor=false 
+```
+
+## Další properties z Java tříd ##
+
+Následující properties jsou načítané přímo Java třídami. Některé z nich nejsou uvedené v `proarc.properties`, ale lze je nastavit v `proarc.cfg` nebo v souboru importního profilu. Zápis `<id>` označuje uživatelsky zvolený identifikátor instance, profilu, zařízení nebo úlohy.
+
+### Systém, uživatelé a autentizace ###
+
+```properties
+# Režim aplikace. CZ vyžaduje URN:NBN, SK nepovažuje chybějící URN:NBN za chybu.
+proarc.app.state=CZ
+
+# Seznam autentizátorů. Aktuálně podporovaná hodnota je proarc.
+authenticators=proarc
+```
+
+### Zařízení ###
+
+```properties
+# Seznam ID zařízení.
+devices=skener
+
+# Hlavní UUID a případné alternativní UUID zařízení.
+device.<id>.mainUuid=device:001001001
+device.<id>.otherUuid=device:001001002,device:001001003
+```
+
+### Další nastavení katalogů ###
+
+Autoritní katalogy používají stejný princip jako bibliografické katalogy:
+
+```properties
+authorityCatalogs=authority_nkp
+authorityCatalog.<id>.url=aleph.nkp.cz:9991
+authorityCatalog.<id>.base=AUT
+authorityCatalog.<id>.name=Autority NKP
+authorityCatalog.<id>.type=Z3950Catalog
+authorityCatalog.<id>.recordCharset=UTF-8
+authorityCatalog.<id>.fields=field01,field02
+authorityCatalog.<id>.field.<fieldId>.query=@attrset bib-1 @attr 1=1 "%s"
+authorityCatalog.<id>.field.<fieldId>.title=Personal name
+```
+
+Společné nepovinné properties katalogů:
+
+```properties
+# Zapnutí podrobného logování katalogu.
+catalog.<id>.debug=false
+
+# Načtení čárových kódů u Aleph X-Serveru.
+catalog.<id>.barcode=false
+
+# Dotaz a název libovolného vyhledávacího pole katalogu.
+catalog.<id>.field.<fieldId>.query=@attrset bib-1 @attr 1=7 "%s"
+catalog.<id>.field.<fieldId>.title=ISBN
+
+# Výchozí vyhledávací pole a náhradní hodnota báze pro pole 001.
+catalog.<id>.defaultSearchField=sys
+catalog.<id>.baseDefault=
+
+# Aktualizace záznamů přes ALEPH_XML.
+catalog.<id>.updateType=ALEPH_XML
+catalog.<id>.catalogDirectory=/data/catalog/
+catalog.<id>.catalogUrlLink=https://digitalniknihovna.cz/view/
+catalog.<id>.baseLenght=0
+catalog.<id>.sysnoLenght=9
+catalog.<id>.checkSysnoBeforeUpdate=true
+```
+
+Pro OAI katalog lze použít libovolné `<id>`; následující blok shrnuje všechny načítané klíče:
+
+```properties
+catalog.<id>.url=https://catalog.example/oai
+catalog.<id>.type=OAICatalog
+catalog.<id>.name=OAI Catalog
+catalog.<id>.metadataPrefix=marc21
+catalog.<id>.identifierPrefix=oai:example:
+catalog.<id>.fields=id
+catalog.<id>.field.id.title=Identifier
+catalog.<id>.authorizationUrl=https://catalog.example/token
+catalog.<id>.username=
+catalog.<id>.password=
+catalog.<id>.updateRecordUrl=https://catalog.example/update
+catalog.<id>.recordField=856
+catalog.<id>.recordSubfieldAppIdentifier=x
+catalog.<id>.recordSubfieldObjectIdentifier=y
+catalog.<id>.recordSubfieldDigitalizated=d
+```
+
+### Další nastavení importu ###
+
+Properties lze nastavit globálně v `proarc.cfg` nebo je přepsat v konkrétním importním profilu.
+
+```properties
+# Integrace MetaCheck. Podporované proměnné URL jsou {proarcBatchId} a {batchId}.
+import.metacheck.api.url=https://metacheck.example/api/
+import.metacheck.web.batch.url=https://metacheck.example/batches?proarcBatchId={proarcBatchId}
+
+# Datastreamy, které se při importu ignorují.
+import.skippedDatastreamId=ALTO,TEXT_OCR
+
+# Relativní umístění OCR a ALTO. Hodnota 2 znamená druhý adresář od konce cesty.
+import.text_ocr.file.path=
+import.alto.file.path=
+import.ocralto.last.folder.path=2
+
+# Výchozí soubory použité v případě, že nejsou součástí importní dávky.
+import.default_alto.file=
+import.default_ocr.file=
+import.catalog.file=
+import.archive.catalog.file=
+import.default_alto_and_ocr=false
+
+# Přípony načítané z ImportProfile. Uvedené hodnoty jsou výchozí hodnoty z Java kódu.
+import.raw.file.suffix=.tif
+import.full.file.suffix=.full.jpg
+import.preview.file.suffix=.preview.jpg
+import.thumbnail.file.suffix=.thumb.jpg
+
+# Volitelný externí procesor pro vytvoření THUMBNAIL datastreamu.
+import.thumbnail.processor=
+```
+
+Popis importního profilu používá tyto tři properties:
+
+```properties
+profile.<id>.label=Název profilu
+profile.<id>.description=Popis profilu
+profile.<id>.file=profile.cfg
+```
+
+### Další nastavení exportu ###
+
+```properties
+# K4 export: vynechané datastreamy, jejich přejmenování a nový vlastník objektu.
+export.kramerius4.excludeDatastreamId=AUDIT,RAW,PRIVATE_NOTE,NDK_ARCHIVAL,NDK_USER
+export.kramerius4.rename.<datastreamId>=<krameriusDatastreamId>
+export.kramerius4.owner.newValue=ProArc system
+
+# Oddělený výstupní adresář KWIS exportu.
+export.kwis.path=/temp/proarc/autoImport/kwisExport/
+
+# Soubor kopírovaný do rozšířeného archivního balíku, pokud chybí TIFF.
+export.archive.noTif.path=${proarc.home}/noTifAvailable.tif
+
+# Chování při existujícím balíku a při chybějícím URN:NBN.
+export.overwritePackage=true
+export.deletePackageIfUrnNbnIsMissing=true
+
+# Samostatný adresář BagIt FOXML exportu.
+export.bagitFoxml.path=/temp/proarc/autoImport/bagitFoxml/
+
+# ID externího postprocesoru použitého obecným exportem.
+export.export_post_processor.processor=
+```
+
+Nastavení původního CEJSH exportéru, která jsou načítaná pouze Java třídou `CejshConfig`:
+
+```properties
+# Vlastní XSL transformace; bez hodnoty se použije vestavěný mods_cejsh.xsl.
+cejsh.mods_xsl.path=
+
+# Podrobnější logování CEJSH exportu.
+cejsh.debug=false
+```
+
+### Řízení externích procesů ###
+
+`GenericExternalProcess` umožňuje proces přeskočit nebo navázat další procesy podle návratového kódu. Výraz `<exit>` může být konkrétní kód, seznam jako `2,3`, porovnání jako `>10` nebo zástupná hodnota `*`.
+
+```properties
+# Proces se přeskočí, pokud některý z uvedených souborů existuje.
+processor.<id>.run.if.notExists=${output.file}
+
+# Hodnoty vrácené procesem pro další zpracování.
+processor.<id>.param.<name>=${input.file.name}
+
+# Chování při přeskočení procesu.
+processor.<id>.onSkip.param.<name>=SKIPPED
+processor.<id>.onSkip.next=<processorId>
+
+# Seznam vyhodnocovaných výrazů návratového kódu.
+processor.<id>.onExits=0,>10,*
+processor.<id>.onExit.<exit>.param.<name>=${output.file}
+processor.<id>.onExit.<exit>.message=Popis chyby
+processor.<id>.onExit.<exit>.stop=true
+processor.<id>.onExit.<exit>.next=<processorId>
+```
+
+### Další endpointy Krameria 7 ###
+
+Tyto properties mají v Java kódu uvedené výchozí hodnoty, takže se nastavují jen při odlišném API Krameria:
+
+```properties
+# Upload nového datastreamu při aktualizaci MODS.
+krameriusInstance.<id>.urlUploadStream=/search/api/admin/v7.0/items/
+
+# Spuštění a zjištění stavu indexačního procesu.
+krameriusInstance.<id>.urlProcesses=/search/api/admin/v7.0/processes/
 ```

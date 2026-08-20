@@ -91,11 +91,13 @@ paths:
   * [Přidání potomku](https://github.com/proarc/proarc/wiki/API-dokumentace#p%C5%99id%C3%A1n%C3%AD-potomku)
   * [Přidání potomků](https://github.com/proarc/proarc/wiki/API-dokumentace#p%C5%99id%C3%A1n%C3%AD-potomk%C5%AF)
   * [Úprava potomků](https://github.com/proarc/proarc/wiki/API-dokumentace#%C3%BAprava-potomk%C5%AF)
+  * [Rozřazení potomků](https://github.com/proarc/proarc/wiki/API-dokumentace#roz%C5%99azen%C3%AD-potomk%C5%AF)
   * [Smazání objektů](https://github.com/proarc/proarc/wiki/API-dokumentace#smaz%C3%A1n%C3%AD-objekt%C5%AF-1)
   * [Přesunutí objektu](https://github.com/proarc/proarc/wiki/API-dokumentace#p%C5%99esunut%C3%AD-objektu)
   * [Převod objektu](https://github.com/proarc/proarc/wiki/API-dokumentace#p%C5%99evod-objektu)
   * [Zobrazení všech modelů](https://github.com/proarc/proarc/wiki/API-dokumentace#zobrazen%C3%AD-v%C5%A1ech-model%C5%AF)
   * [Přidání authorit](https://github.com/proarc/proarc/wiki/API-dokumentace#p%C5%99id%C3%A1n%C3%AD-authorit)
+  * [Hromadná editace objektů](https://github.com/proarc/proarc/wiki/API-dokumentace#hromadn%C3%A1-editace-objekt%C5%AF)
   * [Přidání závorek k číslu strany](https://github.com/proarc/proarc/wiki/API-dokumentace#p%C5%99id%C3%A1n%C3%AD-z%C3%A1vorek-k-%C4%8D%C3%ADslu-strany)
   * [Úprava metadat](https://github.com/proarc/proarc/wiki/API-dokumentace#%C3%BAprava-metadat)
   * [Úprava metadat](https://github.com/proarc/proarc/wiki/API-dokumentace#%C3%BAprava-metadat)
@@ -413,10 +415,17 @@ paths:
                     type: "string"
                 policy:
                   type: "string"
+                collection:
+                  type: "array"
+                  items:
+                    type: "string"
                 hierarchy:
                   type: "boolean"
                 krameriusInstance:
                   type: "string"
+                updateMods:
+                  type: "boolean"
+                  default: false
         required: true
       responses:
         "200":
@@ -426,6 +435,27 @@ paths:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
 
+```
+
+Odpověď pro instance Krameria 7 obsahuje také seznam aktuálních sbírek:
+
+```properties
+KrameriusDescriptor:
+  properties:
+    krameriusInstanceCollections:
+      type: "array"
+      items:
+        properties:
+          pid:
+            type: "string"
+          names:
+            type: "object"
+            additionalProperties:
+              type: "string"
+          descriptions:
+            type: "object"
+            additionalProperties:
+              type: "string"
 ```
 
 ### Kwis
@@ -488,6 +518,10 @@ paths:
                   type: "boolean"
                 isBagit:
                   type: "boolean"
+                collection:
+                  type: "array"
+                  items:
+                    type: "string"
         required: true
       responses:
         "200":
@@ -594,12 +628,14 @@ paths:
         schema:
           type: "string"
       responses:
-        "200":
-          description: "OK"
+        default:
+          description: "Catalog search result. An empty entry array means that no records were found. Catalog failures use catalog.connection-failed, catalog.remote-error, catalog.transformation-failed, or catalog.search-failed error keys."
           content:
             application/json:
               schema:
-                $ref: "#/components/schemas/MetadataList"
+                oneOf:
+                - $ref: "#/components/schemas/metadataCatalogEntries"
+                - $ref: "#/components/schemas/catalogErrorResponse"
 ```
 
 ## Import
@@ -1086,6 +1122,10 @@ paths:
                 seriesPartNumberFrom:
                   type: "integer"
                   format: "int32"
+                seriesSigla:
+                  type: "string"
+                seriesBarcode:
+                  type: "string"
                 xml:
                   type: "string"
                 jobId:
@@ -2404,6 +2444,45 @@ paths:
                 $ref: "#/components/schemas/SmartGwtResponse"
 ```
 
+### Rozřazení potomků
+```
+  /object/member/distribute:
+    put:
+      summary: "PUT object/member/distribute"
+      operationId: "distributeMembers"
+      requestBody:
+        content:
+          application/json:
+            schema:
+              properties:
+                srcPid:
+                  type: "string"
+                batchId:
+                  type: "integer"
+                  format: "int32"
+                targets:
+                  type: "array"
+                  items:
+                    properties:
+                      dstPid:
+                        type: "string"
+                      pid:
+                        type: "array"
+                        items:
+                          type: "string"
+                runReindex:
+                  type: "boolean"
+                  default: false
+        required: true
+      responses:
+        default:
+          description: "default response"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/response"
+```
+
 ### Přesunutí objektu
 ```
   /object/member/move:
@@ -2514,6 +2593,51 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SmartGwtResponse"
+```
+
+### Hromadná editace objektů
+```
+  /object/mods/editorObjects:
+    put:
+      summary: "PUT object/mods/editorObjects"
+      operationId: "updateDescriptionMetadataObjects"
+      requestBody:
+        content:
+          '*/*':
+            schema:
+              properties:
+                pid:
+                  type: "array"
+                  items:
+                    type: "string"
+                partNumber:
+                  type: "string"
+                signatura:
+                  type: "string"
+                sigla:
+                  type: "string"
+                title:
+                  type: "string"
+                subTitle:
+                  type: "string"
+                partName:
+                  type: "string"
+                note:
+                  type: "string"
+                publisher:
+                  type: "string"
+                place:
+                  type: "string"
+                dateIssued:
+                  type: "string"
+        required: true
+      responses:
+        default:
+          description: "default response"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/response"
 ```
 
 ### Přidání závorek k číslu strany
@@ -4684,12 +4808,14 @@ paths:
         schema:
           type: "string"
       responses:
-        "200":
-          description: "OK"
+        default:
+          description: "Catalog search result. An empty entry array means that no records were found. Catalog failures use catalog.connection-failed, catalog.remote-error, catalog.transformation-failed, or catalog.search-failed error keys."
           content:
             application/json:
               schema:
-                $ref: "#/components/schemas/MetadataList"
+                oneOf:
+                - $ref: "#/components/schemas/metadataCatalogEntries"
+                - $ref: "#/components/schemas/catalogErrorResponse"
 ```
 
 ### Zobrazení profilů importu
