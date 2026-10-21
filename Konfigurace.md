@@ -830,23 +830,14 @@ import.text_ocr.file.charset=UTF-8
 
 ## PERO ##
 
-Od verze 4.1.1 ProArc dovoluje přegenerovat ALTO a OCR pro již existující strany v Uložišti. Je k tomu potřeba do souboru proarc.cfg při dat následující blok konfigurace a změnit v něm cestu k souboru pero.py (Aby šel skript spustit, je potřeba mít nainstalovaný python 3, balíčky pip, pil, requests a requests_toolbelt. Skript k zaslání od @SykoraLukas).
-
-```properties
-# (4.1.1) Generator OCR
-import.ocr_generator.processor=peroCmd
-processor.peroCmd.exec=python3
-processor.peroCmd.arg=/opt/pero/pero-ocr.py
-processor.peroCmd.timeout=1800000
-processor.peroCmd.key=*****
-```
-
 Od verze 4.3.1 ProArc dovoluje přegenerovat ALTO a OCR pro již existující strany v Uložišti. Je k tomu potřeba do souboru proarc.cfg při dat následující blok konfigurace. Již se neuvyužívá script, jako ve starších verzích.
 
 ```properties
 # (4.3.1) Generator OCR
 import.ocr_generator.processor=peroCmd
 processor.peroCmd.key=*****
+processor.peroCmd.timeout={{timeout}} - optional (default 10 minus, hodnota je udavana v ms)
+processor.peroCmd.url={{url}} - optional (default https://pero-ocr.fit.vutbr.cz/api/)
 ```
 
 
