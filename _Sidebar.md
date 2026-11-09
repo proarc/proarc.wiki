@@ -3,6 +3,7 @@
 * [Instalace s JAVOU 21](Instalace)
 * [Instalace s JAVOU 8](Instalace-(původní))
 * [Konfigurace systému](Konfigurace)
+* [Přihlášení přes Keycloak](Keycloak)
 * [Zálohování ProArcu](Zálohování)
 
 ***

@@ -3,6 +3,12 @@ Obě pole slouží k filtrování objektů v Hledání.
 
 
 
+## Přihlášení přes Keycloak ##
+
+V režimu `authenticators=keycloak` se uživatel přihlašuje přes Keycloak a musí mít realm roli `proarc`. Místní účet v ProArcu musí existovat před prvním přihlášením; automaticky se propojí podle jednoznačného e-mailu a následně se identifikuje dvojicí issuer a subject (`iss`, `sub`). Organizace, aplikační role a další oprávnění se nadále nastavují v ProArcu. Heslo spravuje Keycloak.
+
+Postup přepnutí, přípravu správce a řešení chyb propojení popisuje [Přihlášení přes Keycloak](Keycloak).
+
 ## Pole Organizace ##
 ### Vyplnění hodnoty ###
 V nabídce je seznam organizací, které systém používají. Pokud organizace není uvedena, je možné doplnit název, který neobsahuje bílé znaky a pomlčku. 

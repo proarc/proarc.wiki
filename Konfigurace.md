@@ -1,5 +1,6 @@
 # Obsah #
 * [Konfigurace systému](#konfigurace-syst%C3%A9mu)
+* [Přihlášení a Keycloak](#přihlášení-a-keycloak)
 * [Úložiště Fedora Commons](#%C3%9Alo%C5%BEi%C5%A1t%C4%9B-fedora-commons)
 * [Uložiště Akubra a Solr](#Akubra-a-Solr)
 * [Propojení do nového klienta](#nový-klient)
@@ -48,9 +49,17 @@ Po spuštění aplikačního serveru se v adresáři `$PROARC_HOME` vytvoří so
 
 **Číslo v závorkách** znamená verzi, od které lze nastavení použít.
 
+Nastavení na této stránce bylo ověřeno proti větvi `master` k verzi 5.1.5 (commit `ff1c9fd99`). U starších instalací ověřte dostupnost nastavení v šabloně a zdrojovém kódu příslušné verze.
+
+## Přihlášení a Keycloak ##
+
+Výchozí místní přihlášení používá `authenticators=proarc`. Verze 5.1.5 podporuje také `authenticators=keycloak`; vždy se nastavuje právě jedna hodnota. Postup přípravy realmu, klienta, rolí, propojení místních účtů a úplný přehled `keycloak.*` properties je na stránce [Přihlášení přes Keycloak](Keycloak).
+
 ## Úložiště Fedora Commons ##
 
 Parametry pro připojení k úložišti Fedora.
+
+Tato část platí pro starší verze podporující Fedoru. Verze 5.1.5 používá úložiště Akubra a hodnotu `proarc.storage=FEDORA` již nepodporuje.
 ```properties
 fedora.client.url=http://localhost:8080/fedora
 fedora.client.username=fedoraAdmin
@@ -59,11 +68,9 @@ fedora.client.password=fedoraAdmin
 
 ## Akubra a Solr ##
 
-Pokud chcete používat uložiště AKUBRA, je nutné v konfigurační souboru změnit hodnotu na `AKUBRA`. (Defaultně je používaná hodnota FEDORA)
+Verze 5.1.5 používá úložiště Akubra, které je nastavené již ve výchozí šabloně. Ve starší konfiguraci případně změňte hodnotu `proarc.storage` na `AKUBRA`.
 ```
-## This is main property for storage definition. Possible values are Fedora and Akubra.
-# Value "FEDORA" needs Fedora common instalation and value "AKUBRA" needs Solr as an index.
-# Default value is FEDORA
+# Úložiště aplikace; aktuální výchozí hodnota je AKUBRA.
 proarc.storage=AKUBRA
 ```
 
@@ -1164,6 +1171,18 @@ Objekt uvidí jak uživatel (role use), tak uživatelé s rolí admin a superAdm
 # search.filter.processor=false 
 ```
 
+Další dvě volby z konfigurace vyhledávání:
+
+```properties
+# Při filtrování podle zpracovatele zahrnout také objekty přiřazené všem.
+search.filter.allowAllForProcessor=false
+
+# Nastavení vyhledávání bez rozšiřujících polí organizace, zpracovatel a stav.
+search.filter.withoutExtensionFields=false
+```
+
+Obě hodnoty mají v šabloně i v `SearchOptions` výchozí hodnotu `false`. `search.filter.processor` má v šabloně verze 5.1.5 hodnotu `true`, i když samotná Java třída při chybějícím klíči používá `false`. V této verzi se další dvě volby načítají do `SearchOptions`, ale jejich gettery nejsou použité při vyhledávání; nespoléhejte proto na ně jako na omezení přístupu.
+
 ## Další properties z Java tříd ##
 
 Následující properties jsou načítané přímo Java třídami. Některé z nich nejsou uvedené v `proarc.properties`, ale lze je nastavit v `proarc.cfg` nebo v souboru importního profilu. Zápis `<id>` označuje uživatelsky zvolený identifikátor instance, profilu, zařízení nebo úlohy.
@@ -1174,9 +1193,16 @@ Následující properties jsou načítané přímo Java třídami. Některé z n
 # Režim aplikace. CZ vyžaduje URN:NBN, SK nepovažuje chybějící URN:NBN za chybu.
 proarc.app.state=CZ
 
-# Seznam autentizátorů. Aktuálně podporovaná hodnota je proarc.
+# Právě jeden režim přihlášení: proarc nebo keycloak.
 authenticators=proarc
+
+# Výchozí adresář pro zakládání domovských složek nových uživatelů.
+proarc.users.home=${proarc.home}/users
 ```
+
+Úplný popis režimu `keycloak` a souvisejících properties je v [návodu pro Keycloak](Keycloak). Změna `proarc.users.home` nepřesouvá již existující uživatelské adresáře.
+
+Properties `proarc.version`, `proarc.build.revision` a `proarc.build.timestamp` dodává sestavení aplikace. Používají se také pro identifikaci verze v exportu; při běžné konfiguraci je nepřepisujte.
 
 ### Zařízení ###
 
@@ -1190,6 +1216,14 @@ device.<id>.otherUuid=device:001001002,device:001001003
 ```
 
 ### Další nastavení katalogů ###
+
+Od verze 5.1.4 určuje `catalog.update.models` seznam modelů, u kterých je povolen ruční zápis do katalogu i aktualizace při exportu. Jde o společné nastavení v `proarc.cfg`, nikoli o vlastnost jednoho katalogu. Výchozí hodnota aktuální šablony je:
+
+```properties
+catalog.update.models=model:ndkperiodical,model:ndkmonographtitle,model:ndkmonographvolume,model:ndkmusicdocument,model:ndkphonographcylinder,model:ndkaudiodisc,model:ndkdigitalaudio,model:ndkmap,model:ndksheetmusic,model:ndkgraphic,model:oldprintgraphics,model:oldprintmonographtitle,model:oldprintmonographvolume
+```
+
+Vlastní seznam výchozí hodnotu nahrazuje. Prázdné `catalog.update.models=` zakáže aktualizace pro všechny modely. Povolení modelu nenahrazuje oprávnění uživatele k zápisu ani konfiguraci cílového katalogu. Účinný seznam poskytuje také REST endpoint `GET <api>/rest/v1/export/catalogUpdateModels`.
 
 Autoritní katalogy používají stejný princip jako bibliografické katalogy:
 
@@ -1296,6 +1330,13 @@ profile.<id>.file=profile.cfg
 ### Další nastavení exportu ###
 
 ```properties
+# Zachovat informace o ICC profilu v technických metadatech MIX při NDK exportu.
+export.ndk.mix.iccProfile=true
+```
+
+Výchozí hodnota je `true`. Při `false` se ICC profil odstraní z exportovaných MIX metadat pro RAW a archivní obrazovou kopii; obrazové soubory se tím nemění.
+
+```properties
 # K4 export: vynechané datastreamy, jejich přejmenování a nový vlastník objektu.
 export.kramerius4.excludeDatastreamId=AUDIT,RAW,PRIVATE_NOTE,NDK_ARCHIVAL,NDK_USER
 export.kramerius4.rename.<datastreamId>=<krameriusDatastreamId>
@@ -1327,6 +1368,8 @@ cejsh.mods_xsl.path=
 # Podrobnější logování CEJSH exportu.
 cejsh.debug=false
 ```
+
+Klíč `cejsh.journals.path` je v `CejshConfig` pouze deklarovaný a jeho načítání je zakomentované. Pro konfiguraci seznamu časopisů používejte již popsaný `export.cejsh_crossref.journals.path`.
 
 ### Řízení externích procesů ###
 

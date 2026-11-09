@@ -3,6 +3,10 @@ Dokumentace API pro aplikaci ProArc vygenerovaná pomocí Intellij IDEA ve form�
 
 # Základní info
 
+Způsob autentizace nasazeného API zjistíte z veřejného `GET <api>/auth/config`. Režim `proarc` používá místní přihlášení a session; režim `keycloak` vyžaduje access token v hlavičce `Authorization: Bearer <access_token>` pro `/rest/*` a `/isLogged`. Podrobnosti, změny login/logout endpointů a chybové odpovědi uvádí [Přihlášení přes Keycloak](Keycloak).
+
+Interaktivní dokumentace odpovídající nasazené verzi je dostupná na `<api>/swagger/`; v režimu Keycloak se do dialogu `Authorize` vkládá token bez prefixu `Bearer`.
+
 ```properties
 openapi: "3.0.3"
 info:
