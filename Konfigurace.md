@@ -3,6 +3,7 @@
 * [Přihlášení a Keycloak](#přihlášení-a-keycloak)
 * [Úložiště Fedora Commons](#%C3%9Alo%C5%BEi%C5%A1t%C4%9B-fedora-commons)
 * [Uložiště Akubra a Solr](#Akubra-a-Solr)
+* [Využití disků serveru](#využití-disků-serveru)
 * [Propojení do nového klienta](#nový-klient)
 * [Katalogy s metadaty](#katalogy-s-metadaty)
   * [Registr digitalizace](#registr-digitalizace)
@@ -95,6 +96,19 @@ Od verze 4.1.3 je nutné nakonfigurovat adresu, kde běží logovací solr + jeh
 ```
 solrLogHost=http://localhost:8983/solr/loggingCore
 ```
+
+## Využití disků serveru ##
+
+Aktuální kapacitu a obsazenost disků i jejich historii dodává externí sběrač. Postup pro Linux a Windows, plánování měření, Docker a zobrazení v klientovi popisuje stránka [Využití disků serveru](Využití-disků-serveru).
+
+V `proarc.cfg` lze změnit cesty ke vstupním souborům; výchozí hodnoty jsou:
+
+```properties
+statistics.serverUsage.actualFile=server-usage-actual.json
+statistics.serverUsage.historicalFile=server-usage-historical.json
+```
+
+Relativní cesty se vyhodnocují vůči konfiguračnímu adresáři `PROARC_HOME`, lze použít i absolutní cesty. Sběrač zapisuje pevné názvy souborů do zvoleného výstupního adresáře. API soubory pouze čte; pravidelné měření je nutné nastavit samostatně.
 
 ## Odložené procesy ##
 
