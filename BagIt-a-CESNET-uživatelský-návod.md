@@ -23,7 +23,7 @@ Obrázky níže jsou vysvětlující schémata, nikoli snímky obrazovky. Názvy
 
 Hlášení **„Export byl naplánován“** znamená zařazení do fronty. Teprve průběh procesů ukazuje, zda byl balíček vytvořen a odeslán.
 
-![Postup od výběru dokumentu přes export a BagIt po kontrolu archivace](images/bagit-cesnet/postup.png)
+<img width="1440" height="660" alt="postup" src="https://github.com/user-attachments/assets/f4ecef52-ffb9-48c3-b4b3-73c8d248de49" />
 
 Token při zahájení exportu vyplňovat nemusíte. Export a vytvoření BagIt mohou proběhnout i bez něj. Pokud server nemá použitelný token pro přenos, odeslání přejde do stavu **Čeká na token CESNET**; postup je níže.
 
@@ -58,7 +58,7 @@ Zdrojové soubory ve složce zůstávají zachovány. ProArc sem ukládá histor
 
 **Akce spustí všechny přenosy čekající na token, včetně dávek ostatních uživatelů a dávek mimo aktuální filtr.** Export ani vytvoření BagIt balíčků se neopakují. Akce vyžaduje zvláštní oprávnění, proto ji běžný uživatel nemusí vidět.
 
-![Čekání na token a uvolnění všech čekajících přenosů pověřenou obsluhou](images/bagit-cesnet/token.png)
+<img width="1440" height="660" alt="token" src="https://github.com/user-attachments/assets/864055a0-4027-4f37-be52-9b678824b530" />
 
 ProArc uchovává token pouze v paměti serveru, nejvýše osm hodin. Po restartu serveru je nutné jej vložit znovu. CESNET může token odmítnout i dříve; v takovém případě použijte nový platný token.
 
@@ -74,7 +74,7 @@ ProArc uchovává token pouze v paměti serveru, nejvýše osm hodin. Po restart
 | Uloženo a ověřeno (`STORED`) | CESNET potvrdil uložení a ověření balíčku. |
 | Archivace selhala (`FAILED`) | Zkontrolujte podrobnosti procesu a předejte je správci. |
 
-![Rozdíl mezi odeslaným balíčkem a potvrzenou archivací](images/bagit-cesnet/stavy.png)
+<img width="1440" height="660" alt="stavy" src="https://github.com/user-attachments/assets/d0f6e543-24de-4301-83ad-546f80dbb99c" />
 
 V administrativních metadatech dokumentu najdete oddíl **Informace o archivaci** s ID balíčku, stavem a časy odeslání a archivace. Ve vyhledávání lze zobrazit sloupce **ID balíčku LTP** a **Stav LTP** a použít odpovídající filtry. Pokud je nevidíte, zkontrolujte nastavení zobrazených sloupců.
 
