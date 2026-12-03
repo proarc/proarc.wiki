@@ -1,5 +1,3 @@
-# BagIt a CESNET – uživatelský návod
-
 Platí pro **ProArc API 5.1.8 a klienta 2.5.9**. [Nastavení pro administrátory](BagIt-a-CESNET-administratorsky-navod).
 
 **BagIt** zabalí dokumenty a přidá kontrolní součty pro ověření souborů. **CESNET LTP** slouží k jejich dlouhodobému uložení. Můžete vytvořit jen BagIt balíček, nebo jej také odeslat do CESNETu. Balení i komunikaci nyní zajišťuje přímo Java na serveru.
