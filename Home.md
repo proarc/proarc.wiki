@@ -35,6 +35,7 @@ Systém v současnosti podporuje popis a zpracování:
 - Tvorba nového ALTO/OCR pomocí [Projektu PERO OCR](https://pero-ocr.fit.vutbr.cz/index).
 - Převod PDF dokumentů do archivního formátu PDF/A.
 - Doplnění odkazu na digitalizovaný dokument do knihovního katalogu.
+- BagIt a CESNET (API 5.1.8 / klient 2.5.9): [uživatelský návod s obrázky](BagIt-a-CESNET-uzivatelsky-navod) · [nastavení a provoz pro administrátory](BagIt-a-CESNET-administratorsky-navod).
 - Volitelná barevnost aplikace.
 
 ## Technologie

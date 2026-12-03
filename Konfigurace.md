@@ -963,48 +963,37 @@ Pro export Crossref/Cejsh je potřeba nakonfigurovat cestu k souboru, který obs
 ```
 
 ### BAGIT export ###
-Pro balíčky NDK a Archive je možné kromě klasického balíčky vytvořit i rozšířený BAGIT balíček. Požadována je instalace pythonu s rozšířením pip a balíčkem bagit. Možné instalovat podle [návodu na Cesnetu](https://du.cesnet.cz/cs/navody/ltp/start). Poté je potřeba do konfigurace doplnit:
-``` properties
-#------------------------------ Nastaveni post procesoru pro Bagit
-## (4.0) pro process BAGIT v NDK a Archive exportu
-## Nastavení postprocesoru po klasickém exportu
+Od API **5.1.8** lze BagIt vytvářet přímo v Javě, včetně velkých souborů. Python ani pomocný skript nejsou pro tento režim potřeba. Podrobný postup, cílové adresáře a přechod ze starších instalací popisuje [administrátorský návod BagIt a CESNET](BagIt-a-CESNET-administratorsky-navod).
+
+```properties
+export.bagit.mode=java
 export.bagit_post_processor.processor=bagit
-
-## tyto parametry jsou neměnné a vycházení z dokumentace BAGIt (https://du.cesnet.cz/cs/navody/ltp/start)
-processor.bagit.exec=python
-processor.bagit.arg=-m
-processor.bagit.arg=bagit
-processor.bagit.arg=--md5
-
-## cesta, kam se maji po uspesnem exportu presunout soubory
-## pokud je vyplnena, soubory se presunou, pokud neni soubory zustavaji ve svem puvodnim umisteni
-export.bagit.path=/temp/ProArc/autoImport/bagit/
+# Volitelné cílové adresáře; upravte podle své instalace.
+export.bagit.path=/data/proarc/bagit
+export.bagitFoxml.path=/data/proarc/bagit-foxml
 ```
 
-Kvůli velkým balíčkům je nutné používat pro spuštění externí proces. Zůstává klasická konfigurace pro BAgit export, ale místo spuštění pod Javou se příkaz, uloží do skriptu a ten se spustí (Tento skrip je nutné vytvořit ručně a nastavit mu oprávnění na to, aby se dal spouštět). Pokud je cesta vyplněna a soubor existuje, automaticky se proces spouští externě, pokud cesta není nebo výsledný soubor neexistuje, spouští se proces pod Javou.
+Režimy `external` a `script` zachovávají možnost použít externí nástroje přes `processor.bagit.*`. **Při přechodu nastavte `export.bagit.mode=java` výslovně v `proarc.cfg`:** pokud režim není uveden a v uživatelské konfiguraci zůstane neprázdný `export.bagit.scriptPath`, zvolí se z důvodu kompatibility režim `script`.
 
-``` properties
-## (4.0.6)
-## cesta ke skriptu
-# protoze bagit nezvlada zpracovat velke balicky primo pod Javou, je nutne spustit separatne jako externi proces
-export.bagit.scriptPath=${proarc.home}/bagit.sh
-```
+Samostatný BagIt zachová ZIPy k předání. U exportu s odesláním do CESNETu se místní ZIPy a `.sums` po úspěšném přenosu odstraní; při čekání nebo chybě zůstanou pro pokračování. Importní složky se zpracovávají v `${proarc.home}/temp/ltpCesnet` a jejich původní data zůstávají zachována.
 
 ### Upload Bagit balíku do LTP Cesnetu ###
-ProArc podporuje přímý import Bagit balíčku přímo do Ltp Cesnetu. Nejprve je nutné si stáhnout a nainstalovat python script (https://github.com/CESNET/ltp-api-client-lib). Poté je nutné definovat exec pro spuštění pythonu a uvést cestu k nainstalované python knihovně. Mezi nutnými parametry je group token - stejný bez doby expirace. Kromě něj je při použití klienta nutné při každém exportu doplnit token pro autentizaci (token vydrží jen 6 hodin a proto není nutné ho ukládat do konfigurace). Poté se ze všech parametrů složí příkaz, který se uloží do skriptu a ten se spustí (Vysvětlení: nelze spustit příkaz pro nahrání přímo z javy, protože je potřeba předat parametry v uvozovkách, ale java to takto nedovolí spustit, proto je to řešeno pomocí využití skriptu. Tento skrip je nutné vytvořit ručně a nastavit mu oprávnění na to, aby se dal spouštět).
+Od API **5.1.8** probíhá komunikace s CESNET LTP API v2 přímo v Javě. Starý Python klient a spouštěcí skript se nepoužívají.
 
-``` properties
-## (4.0.3) pro upload Bagit balíèku do Ltp Cesnetu
-## Nastavení postprocesoru zabalení do Bagit balíèku
-export.ltp_cesnet_post_processor.processor=ltpCesnet
-
-## tyto parametry jsou nemenne a vychazeji z dokumentace Ltp Cesnet (https://github.com/CESNET/ltp-api-client-lib)
-processor.ltpCesnet.exec=python3
-processor.ltpCesnet.arg=/opt/ltpCesnet/ltp-api-client-lib/ltp_api_client.py
-
-export.ltpCesnet.groupToken=[token skupiny]
-export.ltpCesnet.scriptPath=/opt/ltpCesnet/upload/cesnetLtpUpload.sh
+```properties
+export.ltpCesnet.enable=true
+export.ltpCesnet.apiUrl=https://ltp.cesnet.cz/api
+export.ltpCesnet.groupToken=DOPLNTE_TOKEN_SKUPINY
+export.ltpCesnet.catalogId=
+export.ltpCesnet.connectTimeout=30000
+export.ltpCesnet.readTimeout=300000
+export.ltpCesnet.check.enabled=true
+export.ltpCesnet.check.schedule=0 0 3 ? * SUN
 ```
+
+Výchozí stav je `export.ltpCesnet.enable=false`. Aplikační token uživatele se zadává za běhu; server jej uchovává pouze v paměti nejvýše osm hodin. Export a BagIt mohou proběhnout bez tokenu, přenos pak čeká ve stavu `WAITING_CESNET_TOKEN`. Pověřená obsluha může platným tokenem uvolnit **všechny** čekající přenosy.
+
+Podmínky oprávnění, konfiguraci klienta, kontrolu archivace a volitelný zápis do Verbis najdete v [administrátorském návodu](BagIt-a-CESNET-administratorsky-navod). Postup práce popisuje [uživatelský návod s obrázky](BagIt-a-CESNET-uzivatelsky-navod). Oba návody jsou ověřeny proti API 5.1.8 a klientovi 2.5.9.
 
 ## Instance Krameria ##
 
