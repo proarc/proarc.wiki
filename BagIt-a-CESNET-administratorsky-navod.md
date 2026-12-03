@@ -1,5 +1,3 @@
-# BagIt a CESNET – administrátorský návod
-
 Platí pro **ProArc API 5.1.8 a klienta 2.5.9**. [Uživatelský postup s obrázky](BagIt-a-CESNET-uzivatelsky-navod).
 
 ProArc vytváří BagIt přímo v Javě a komunikuje s CESNET LTP přes API v2. Pro tento režim nepotřebuje Python, knihovnu `bagit`, Python klienta CESNETu ani spouštěcí shellové skripty. Starší externí režimy BagIt zůstávají dostupné.
