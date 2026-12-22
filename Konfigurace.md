@@ -37,6 +37,7 @@
 * [Pero](#pero)
 * [URN:NBN](#urnnbn)
 * [Exporty](#exporty)
+  * [Souborová oprávnění exportů](#souborová-oprávnění-exportů)
 * [Instance Krameria](#instance-krameria)
 * [Metadata MODS](#metadata)
 * [Workflow](#workflow)
@@ -902,6 +903,33 @@ urnnbn.resolver.knav-test.passwd=***
 ```
 
 ## Exporty ##
+
+### Souborová oprávnění exportů ###
+
+Od verze **5.0.17** lze v souboru `$PROARC_HOME/proarc.cfg` nastavit POSIX oprávnění exportovaných adresářů a souborů. Nastavení souvisí s [issue #1948](https://github.com/proarc/proarc/issues/1948).
+
+| Parametr | Výchozí hodnota | Význam |
+| --- | --- | --- |
+| `export.permissions.directory` | `755` (`rwxr-xr-x`) | Oprávnění adresářů exportního balíčku včetně jeho kořenového adresáře. |
+| `export.permissions.file` | `644` (`rw-r--r--`) | Oprávnění souborů uvnitř exportního balíčku. |
+
+Pokud parametry neuvedete, zůstává zachováno dosavadní chování: adresáře mají oprávnění `755` a soubory `644`. Každý parametr lze změnit samostatně; neuvedený parametr si ponechá výchozí hodnotu.
+
+Pro umožnění zápisu členům skupiny nastavte:
+
+```properties
+export.permissions.directory=775
+export.permissions.file=664
+```
+
+Vlastník i skupina pak mohou soubory číst a upravovat a v adresářích vytvářet a odstraňovat položky. Ostatním zůstává čtení souborů a čtení a průchod adresáři. Pro přístup pouze vlastníka a skupiny lze použít `770` pro adresáře a `660` pro soubory.
+
+Hodnota musí obsahovat **přesně tři osmičkové číslice** (`0`–`7`), například `755`, `775` nebo `664`. Zápis `0755`, symbolický zápis `rwxr-xr-x`, prázdná hodnota ani speciální bity (např. `2775` pro setgid) nejsou podporovány. Neplatná hodnota kteréhokoli parametru zablokuje přípravu exportu; chybová zpráva obsahuje název parametru a neplatnou hodnotu.
+
+Oprávnění se nastavují rekurzivně při dokončování exportu, také při přejmenování chybového balíčku na `error_*`. Nastavení používají exporty NDK, archivní, Kramerius/FOXML, CEJSH, Crossref a export datastreamů. Symbolické odkazy se přeskakují. Změna konfigurace zpětně neupravuje již hotové exporty.
+
+Nastavení mění pouze přístupová práva, nikoli vlastníka nebo skupinu. Pro společnou práci musí správce zajistit odpovídající skupinu exportovaných souborů a průchod nadřazenými adresáři. Nadřazené adresáře mimo exportní balíček se tímto nastavením nemění.
+
 ### K4 export ###
 
 Při exportu hierarchie digitálních objektů lze nastavit přístup k daným objektům.
